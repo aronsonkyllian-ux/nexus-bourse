@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T19:33:13+01:00",
+ "ts": "2026-11-29T19:33:44+01:00",
  "fx_eurusd": 1.0938525199890137,
  "quotes": {
   "ADA-USD": {
-   "price": 0.1466,
+   "price": 0.1467,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
@@ -15,11 +15,11 @@
    "symbol": "ADA-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.1466,
+   "price": 0.1467,
    "fx": 1.0938525199890137,
-   "pnl_eur": -2.07,
-   "pnl_pct": -0.84,
-   "value_eur": 244.69,
+   "pnl_eur": -1.9,
+   "pnl_pct": -0.77,
+   "value_eur": 244.86,
    "entry": 0.1471,
    "stop": 0.1463,
    "tp1": 0.1479,
@@ -34,7 +34,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.143617,
+   "vwap": 0.143625,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 0.143617,
+   "vwap": 0.143625,
    "bars": [
     {
      "t": 1795906800,
@@ -1924,8 +1924,8 @@
      "o": 0.147,
      "h": 0.1473,
      "l": 0.1466,
-     "c": 0.1466,
-     "v": 373231.2
+     "c": 0.1467,
+     "v": 544316.8
     }
    ],
    "src": "ticker",
