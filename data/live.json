@@ -1,16 +1,16 @@
 {
- "ts": "2026-11-29T14:29:00+01:00",
+ "ts": "2026-11-29T14:29:34+01:00",
  "fx_eurusd": 1.0938525199890137,
  "quotes": {
   "ETH-USD": {
-   "price": 1652.63,
+   "price": 1653.91,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 71.58,
+   "price": 71.68,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
@@ -22,11 +22,11 @@
    "symbol": "ETH-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 1652.63,
+   "price": 1653.91,
    "fx": 1.0938525199890137,
-   "pnl_eur": -1.98,
-   "pnl_pct": -0.81,
-   "value_eur": 243.54,
+   "pnl_eur": -1.79,
+   "pnl_pct": -0.73,
+   "value_eur": 243.73,
    "entry": 1657.75,
    "stop": 1648.0579,
    "tp1": 1667.4421,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 1634.458496,
+   "vwap": 1634.500804,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -51,11 +51,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 71.58,
+   "price": 71.68,
    "fx": 1.0938525199890137,
-   "pnl_eur": -1.15,
-   "pnl_pct": -0.73,
-   "value_eur": 155.8,
+   "pnl_eur": -0.94,
+   "pnl_pct": -0.6,
+   "value_eur": 156.02,
    "entry": 71.75,
    "stop": 71.315,
    "tp1": 72.185,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 70.394287,
+   "vwap": 70.396151,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "ETH-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 1634.458496,
+   "vwap": 1634.500804,
    "bars": [
     {
      "t": 1795906800,
@@ -1472,8 +1472,8 @@
      "o": 1657.75,
      "h": 1666.8,
      "l": 1651.39,
-     "c": 1654.12,
-     "v": 4806.3876
+     "c": 1653.85,
+     "v": 5061.6748
     }
    ],
    "src": "ticker",
@@ -1482,7 +1482,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 70.394287,
+   "vwap": 70.396151,
    "bars": [
     {
      "t": 1795906800,
@@ -2873,8 +2873,8 @@
      "o": 71.74,
      "h": 72.11,
      "l": 71.56,
-     "c": 71.6,
-     "v": 34384.255
+     "c": 71.66,
+     "v": 35472.673
     }
    ],
    "src": "ticker",
