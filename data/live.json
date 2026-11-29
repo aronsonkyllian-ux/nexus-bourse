@@ -1,23 +1,23 @@
 {
- "ts": "2026-11-29T14:44:06+01:00",
+ "ts": "2026-11-29T14:44:41+01:00",
  "fx_eurusd": 1.0938525199890137,
  "quotes": {
   "ETH-USD": {
-   "price": 1654.7,
+   "price": 1653.74,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 71.53,
+   "price": 71.48,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "BTC-USD": {
-   "price": 59571.79,
+   "price": 59580.94,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
@@ -29,11 +29,11 @@
    "symbol": "ETH-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 1654.7,
+   "price": 1653.74,
    "fx": 1.0938525199890137,
-   "pnl_eur": -1.67,
-   "pnl_pct": -0.68,
-   "value_eur": 243.85,
+   "pnl_eur": -1.82,
+   "pnl_pct": -0.74,
+   "value_eur": 243.7,
    "entry": 1657.75,
    "stop": 1648.0579,
    "tp1": 1667.4421,
@@ -48,7 +48,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 1635.231772,
+   "vwap": 1635.234476,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -58,11 +58,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 71.53,
+   "price": 71.48,
    "fx": 1.0938525199890137,
-   "pnl_eur": -1.26,
-   "pnl_pct": -0.8,
-   "value_eur": 155.7,
+   "pnl_eur": -1.37,
+   "pnl_pct": -0.87,
+   "value_eur": 155.59,
    "entry": 71.75,
    "stop": 71.315,
    "tp1": 72.185,
@@ -77,7 +77,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 70.436352,
+   "vwap": 70.436581,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -87,11 +87,11 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 59571.79,
+   "price": 59580.94,
    "fx": 1.0938525199890137,
    "pnl_eur": -0.24,
-   "pnl_pct": -0.88,
-   "value_eur": 27.16,
+   "pnl_pct": -0.87,
+   "value_eur": 27.17,
    "entry": 59802.89,
    "stop": 59490.2332,
    "tp1": 60115.5468,
@@ -106,7 +106,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 59140.502382,
+   "vwap": 59140.705657,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -117,7 +117,7 @@
   "ETH-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 1635.231772,
+   "vwap": 1635.234476,
    "bars": [
     {
      "t": 1795906800,
@@ -1532,8 +1532,8 @@
      "o": 1654.14,
      "h": 1656.0,
      "l": 1652.55,
-     "c": 1654.7,
-     "v": 1135.1724
+     "c": 1653.62,
+     "v": 1175.8872
     }
    ],
    "src": "ticker",
@@ -1542,7 +1542,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 70.436352,
+   "vwap": 70.436581,
    "bars": [
     {
      "t": 1795906800,
@@ -2957,8 +2957,8 @@
      "o": 71.53,
      "h": 71.59,
      "l": 71.45,
-     "c": 71.53,
-     "v": 5923.127
+     "c": 71.48,
+     "v": 6275.706
     }
    ],
    "src": "ticker",
@@ -2967,7 +2967,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 59140.502382,
+   "vwap": 59140.705657,
    "bars": [
     {
      "t": 1795906800,
@@ -4382,8 +4382,8 @@
      "o": 59642.45,
      "h": 59666.23,
      "l": 59546.7,
-     "c": 59583.09,
-     "v": 90.66789
+     "c": 59580.93,
+     "v": 95.3513
     }
    ],
    "src": "ticker",
