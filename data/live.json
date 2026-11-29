@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T18:02:21+01:00",
+ "ts": "2026-11-29T18:02:55+01:00",
  "fx_eurusd": 1.0938525199890137,
  "quotes": {
   "LINK-USD": {
-   "price": 9.23,
+   "price": 9.232,
    "fx": 1.0938525199890137,
    "src": "ticker",
    "delay_min": 0,
@@ -22,11 +22,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 9.23,
+   "price": 9.232,
    "fx": 1.0938525199890137,
-   "pnl_eur": -2.52,
-   "pnl_pct": -1.02,
-   "value_eur": 243.18,
+   "pnl_eur": -2.46,
+   "pnl_pct": -1.0,
+   "value_eur": 243.23,
    "entry": 9.279,
    "stop": 9.212,
    "tp1": 9.346,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 9.178689,
+   "vwap": 9.178698,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -70,7 +70,7 @@
    "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.143402,
+   "vwap": 0.143403,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 9.178689,
+   "vwap": 9.178698,
    "bars": [
     {
      "t": 1795906800,
@@ -1816,8 +1816,8 @@
      "o": 9.232,
      "h": 9.237,
      "l": 9.228,
-     "c": 9.23,
-     "v": 1095.07
+     "c": 9.232,
+     "v": 1277.1
     }
    ],
    "src": "ticker",
@@ -1826,7 +1826,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-11-29T00:00:00+01:00",
-   "vwap": 0.143402,
+   "vwap": 0.143403,
    "bars": [
     {
      "t": 1795906800,
@@ -3562,7 +3562,7 @@
      "h": 0.146,
      "l": 0.1457,
      "c": 0.1458,
-     "v": 321520.7
+     "v": 327682.1
     }
    ],
    "src": "ticker",
