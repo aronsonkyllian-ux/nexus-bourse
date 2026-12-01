@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-01T03:35:01+01:00",
+ "ts": "2026-12-01T03:36:27+01:00",
  "fx_eurusd": 1.089561939239502,
  "quotes": {
   "DOGE-USD": {
-   "price": 0.06013,
+   "price": 0.06043,
    "fx": 1.089561939239502,
    "src": "ticker",
    "delay_min": 0,
@@ -15,26 +15,26 @@
    "symbol": "DOGE-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.06013,
+   "price": 0.06043,
    "fx": 1.089561939239502,
-   "pnl_eur": -1.07,
-   "pnl_pct": -0.43,
-   "value_eur": 245.47,
+   "pnl_eur": 0.08,
+   "pnl_pct": 0.06,
+   "value_eur": 123.35,
    "entry": 0.06009,
-   "stop": 0.0598,
+   "stop": 0.060176999999999994,
    "tp1": 0.060379999999999996,
    "tp2": 0.060814999999999994,
    "target": 0.060814999999999994,
-   "shares": 4459.1161,
-   "notional_eur": 245.92,
-   "entry_cost_eur": 0.6148,
+   "shares": 2229.5581,
+   "notional_eur": 122.96,
+   "entry_cost_eur": 0.3074,
    "cost_side": 0.0005,
    "opened_at": "2026-12-01T03:25:55+01:00",
    "use_partial": true,
-   "tp1_done": false,
+   "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.059547,
+   "vwap": 0.059567,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "DOGE-USD": {
    "interval": "5m",
    "session_start": "2026-12-01T00:00:00+01:00",
-   "vwap": 0.059547,
+   "vwap": 0.059567,
    "bars": [
     {
      "t": 1796079600,
@@ -390,6 +390,14 @@
      "l": 0.06012,
      "c": 0.06013,
      "v": 2750914.0
+    },
+    {
+     "t": 1796092500,
+     "o": 0.06012,
+     "h": 0.06044,
+     "l": 0.06012,
+     "c": 0.06041,
+     "v": 2979457.0
     }
    ],
    "src": "ticker",
