@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-02T16:05:10+01:00",
+ "ts": "2026-12-02T16:07:17+01:00",
  "fx_eurusd": 1.0860122442245483,
  "quotes": {
   "INGA.AS": {
-   "price": 28.110000610351562,
+   "price": 28.15999984741211,
    "fx": 1.0,
    "src": "yahoo",
    "delay_min": 15,
@@ -15,26 +15,26 @@
    "symbol": "INGA.AS",
    "name": null,
    "market": "EU",
-   "price": 28.110000610351562,
+   "price": 28.15999984741211,
    "fx": 1.0,
-   "pnl_eur": 2.37,
-   "pnl_pct": 0.34,
-   "value_eur": 700.93,
+   "pnl_eur": 1.11,
+   "pnl_pct": 0.32,
+   "value_eur": 350.39,
    "entry": 27.875,
-   "stop": 27.652,
+   "stop": 27.9419,
    "tp1": 28.098,
    "tp2": 28.432499999999997,
    "target": 28.432499999999997,
-   "shares": 24.9975,
-   "notional_eur": 696.81,
-   "entry_cost_eur": 1.7484,
+   "shares": 12.4988,
+   "notional_eur": 348.4,
+   "entry_cost_eur": 0.8742,
    "cost_side": 0.0005,
    "opened_at": "2026-12-02T10:25:42+01:00",
    "use_partial": true,
-   "tp1_done": false,
+   "tp1_done": true,
    "src": "yahoo",
    "delay_min": 15,
-   "vwap": 27.875666,
+   "vwap": 27.87869,
    "fees": {
     "pct_of_value": 0.05,
     "min_per_order": 1.25,
@@ -50,7 +50,7 @@
   "INGA.AS": {
    "interval": "5m",
    "session_start": "2026-12-02T09:00:00+01:00",
-   "vwap": 27.875666,
+   "vwap": 27.87869,
    "bars": [
     {
      "t": 1796198400,
@@ -710,11 +710,11 @@
     },
     {
      "t": 1796223000,
-     "o": 28.110001,
-     "h": 28.110001,
+     "o": 28.115,
+     "h": 28.16,
      "l": 28.110001,
-     "c": 28.110001,
-     "v": 0.0
+     "c": 28.16,
+     "v": 19075.0
     }
    ],
    "src": "yahoo",
