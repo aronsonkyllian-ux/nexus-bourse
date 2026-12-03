@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-03T17:39:25+01:00",
+ "ts": "2026-12-03T17:39:59+01:00",
  "fx_eurusd": 1.0816657543182373,
  "quotes": {
   "XRP-USD": {
-   "price": 0.8851,
+   "price": 0.8852,
    "fx": 1.0816657543182373,
    "src": "ticker",
    "delay_min": 0,
@@ -15,11 +15,11 @@
    "symbol": "XRP-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.8851,
+   "price": 0.8852,
    "fx": 1.0816657543182373,
-   "pnl_eur": -2.46,
-   "pnl_pct": -1.06,
-   "value_eur": 229.48,
+   "pnl_eur": -2.43,
+   "pnl_pct": -1.05,
+   "value_eur": 229.5,
    "entry": 0.8909,
    "stop": 0.8806,
    "tp1": 0.9012,
@@ -34,7 +34,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.885196,
+   "vwap": 0.885197,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "XRP-USD": {
    "interval": "5m",
    "session_start": "2026-12-03T00:00:00+01:00",
-   "vwap": 0.885196,
+   "vwap": 0.885197,
    "bars": [
     {
      "t": 1796252400,
@@ -1740,8 +1740,8 @@
      "o": 0.8859,
      "h": 0.8873,
      "l": 0.8845,
-     "c": 0.8849,
-     "v": 950877.5
+     "c": 0.8851,
+     "v": 1050869.7
     }
    ],
    "src": "ticker",
