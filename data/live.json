@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-04T02:07:35+01:00",
+ "ts": "2026-12-04T02:08:12+01:00",
  "fx_eurusd": 1.0810810327529907,
  "quotes": {
   "DOGE-USD": {
-   "price": 0.05735,
+   "price": 0.05746,
    "fx": 1.0810810327529907,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "LINK-USD": {
-   "price": 8.699,
+   "price": 8.715,
    "fx": 1.0810810327529907,
    "src": "ticker",
    "delay_min": 0,
@@ -22,11 +22,11 @@
    "symbol": "DOGE-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.05735,
+   "price": 0.05746,
    "fx": 1.0810810327529907,
-   "pnl_eur": -0.37,
-   "pnl_pct": -0.16,
-   "value_eur": 229.25,
+   "pnl_eur": 0.07,
+   "pnl_pct": 0.03,
+   "value_eur": 229.69,
    "entry": 0.05718,
    "stop": 0.0568,
    "tp1": 0.05756,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.056822,
+   "vwap": 0.056823,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -51,11 +51,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 8.699,
+   "price": 8.715,
    "fx": 1.0810810327529907,
-   "pnl_eur": -0.38,
-   "pnl_pct": -0.17,
-   "value_eur": 228.32,
+   "pnl_eur": 0.04,
+   "pnl_pct": 0.02,
+   "value_eur": 228.74,
    "entry": 8.67,
    "stop": 8.624,
    "tp1": 8.716,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 8.651558,
+   "vwap": 8.651863,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "DOGE-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 0.056822,
+   "vwap": 0.056823,
    "bars": [
     {
      "t": 1796338800,
@@ -286,10 +286,10 @@
     {
      "t": 1796346300,
      "o": 0.0571,
-     "h": 0.05735,
+     "h": 0.05741,
      "l": 0.05709,
-     "c": 0.05735,
-     "v": 1058822.0
+     "c": 0.05741,
+     "v": 1186583.0
     }
    ],
    "src": "ticker",
@@ -298,7 +298,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 8.651558,
+   "vwap": 8.651863,
    "bars": [
     {
      "t": 1796338800,
@@ -503,10 +503,10 @@
     {
      "t": 1796346300,
      "o": 8.671,
-     "h": 8.7,
+     "h": 8.719,
      "l": 8.671,
-     "c": 8.7,
-     "v": 2038.76
+     "c": 8.717,
+     "v": 2726.77
     }
    ],
    "src": "ticker",
