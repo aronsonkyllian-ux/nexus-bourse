@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-04T14:31:43+01:00",
+ "ts": "2026-12-04T14:32:21+01:00",
  "fx_eurusd": 1.0808473825454712,
  "quotes": {
   "DTE.DE": {
@@ -10,14 +10,14 @@
    "market": "EU"
   },
   "ETH-USD": {
-   "price": 1589.65,
+   "price": 1588.28,
    "fx": 1.0808473825454712,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "BTC-USD": {
-   "price": 52393.98,
+   "price": 52247.36,
    "fx": 1.0808473825454712,
    "src": "ticker",
    "delay_min": 0,
@@ -63,11 +63,11 @@
    "symbol": "ETH-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 1589.65,
+   "price": 1588.28,
    "fx": 1.0808473825454712,
-   "pnl_eur": 0.02,
-   "pnl_pct": 0.01,
-   "value_eur": 225.19,
+   "pnl_eur": -0.17,
+   "pnl_pct": -0.08,
+   "value_eur": 225.0,
    "entry": 1581.57,
    "stop": 1570.2729,
    "tp1": 1592.8671,
@@ -82,7 +82,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 1575.230694,
+   "vwap": 1575.229437,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -92,11 +92,11 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 52393.98,
+   "price": 52247.36,
    "fx": 1.0808473825454712,
-   "pnl_eur": 0.07,
-   "pnl_pct": 0.03,
-   "value_eur": 222.43,
+   "pnl_eur": -0.55,
+   "pnl_pct": -0.25,
+   "value_eur": 221.8,
    "entry": 52116.61,
    "stop": 51640.3546,
    "tp1": 52592.8654,
@@ -111,7 +111,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 51684.278794,
+   "vwap": 51684.884479,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -649,7 +649,7 @@
   "ETH-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 1575.230694,
+   "vwap": 1575.229437,
    "bars": [
     {
      "t": 1796338800,
@@ -2048,8 +2048,8 @@
      "o": 1581.57,
      "h": 1597.0,
      "l": 1577.43,
-     "c": 1590.27,
-     "v": 11450.5462
+     "c": 1587.51,
+     "v": 12274.1984
     }
    ],
    "src": "ticker",
@@ -2058,7 +2058,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 51684.278794,
+   "vwap": 51684.884479,
    "bars": [
     {
      "t": 1796338800,
@@ -3457,8 +3457,8 @@
      "o": 52116.6,
      "h": 52762.34,
      "l": 51986.25,
-     "c": 52362.11,
-     "v": 1045.94933
+     "c": 52230.7,
+     "v": 1168.44471
     }
    ],
    "src": "ticker",
