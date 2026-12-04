@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-04T15:28:47+01:00",
+ "ts": "2026-12-04T15:29:24+01:00",
  "fx_eurusd": 1.08236825466156,
  "quotes": {
   "DTE.DE": {
-   "price": 27.670000076293945,
+   "price": 27.68000030517578,
    "fx": 1.0,
    "src": "yahoo",
    "delay_min": 15,
    "market": "EU"
   },
   "ETH-USD": {
-   "price": 1587.32,
+   "price": 1588.6,
    "fx": 1.08236825466156,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "DOGE-USD": {
-   "price": 0.05625,
+   "price": 0.05626,
    "fx": 1.08236825466156,
    "src": "ticker",
    "delay_min": 0,
@@ -29,11 +29,11 @@
    "symbol": "DTE.DE",
    "name": null,
    "market": "EU",
-   "price": 27.670000076293945,
+   "price": 27.68000030517578,
    "fx": 1.0,
-   "pnl_eur": 0.67,
-   "pnl_pct": 0.1,
-   "value_eur": 671.49,
+   "pnl_eur": 0.91,
+   "pnl_pct": 0.14,
+   "value_eur": 671.73,
    "entry": 27.5,
    "stop": 27.28,
    "tp1": 27.72,
@@ -48,7 +48,7 @@
    "tp1_done": false,
    "src": "yahoo",
    "delay_min": 15,
-   "vwap": 27.548117,
+   "vwap": 27.548155,
    "fees": {
     "pct_of_value": 0.05,
     "min_per_order": 1.25,
@@ -63,11 +63,11 @@
    "symbol": "ETH-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 1587.32,
+   "price": 1588.6,
    "fx": 1.08236825466156,
-   "pnl_eur": -0.73,
-   "pnl_pct": -0.33,
-   "value_eur": 224.11,
+   "pnl_eur": -0.55,
+   "pnl_pct": -0.25,
+   "value_eur": 224.29,
    "entry": 1586.64,
    "stop": 1573.2193,
    "tp1": 1600.0607000000002,
@@ -82,7 +82,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 1576.015644,
+   "vwap": 1576.02286,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -92,11 +92,11 @@
    "symbol": "DOGE-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.05625,
+   "price": 0.05626,
    "fx": 1.08236825466156,
-   "pnl_eur": -1.15,
-   "pnl_pct": -0.51,
-   "value_eur": 223.42,
+   "pnl_eur": -1.11,
+   "pnl_pct": -0.49,
+   "value_eur": 223.46,
    "entry": 0.05633,
    "stop": 0.0558,
    "tp1": 0.056859999999999994,
@@ -111,7 +111,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.056013,
+   "vwap": 0.056014,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -122,7 +122,7 @@
   "DTE.DE": {
    "interval": "5m",
    "session_start": "2026-12-04T09:00:00+01:00",
-   "vwap": 27.548117,
+   "vwap": 27.548155,
    "bars": [
     {
      "t": 1796371200,
@@ -721,7 +721,7 @@
      "o": 27.65,
      "h": 27.68,
      "l": 27.65,
-     "c": 27.67,
+     "c": 27.68,
      "v": 20882.0
     }
    ],
@@ -737,7 +737,7 @@
   "ETH-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 1576.015644,
+   "vwap": 1576.02286,
    "bars": [
     {
      "t": 1796338800,
@@ -2222,10 +2222,10 @@
     {
      "t": 1796394300,
      "o": 1586.97,
-     "h": 1589.0,
+     "h": 1589.36,
      "l": 1586.6,
-     "c": 1587.05,
-     "v": 954.7969
+     "c": 1588.84,
+     "v": 1191.1737
     }
    ],
    "src": "ticker",
@@ -2234,7 +2234,7 @@
   "DOGE-USD": {
    "interval": "5m",
    "session_start": "2026-12-04T00:00:00+01:00",
-   "vwap": 0.056013,
+   "vwap": 0.056014,
    "bars": [
     {
      "t": 1796338800,
@@ -3721,8 +3721,8 @@
      "o": 0.0562,
      "h": 0.05629,
      "l": 0.0562,
-     "c": 0.05625,
-     "v": 1318434.0
+     "c": 0.05628,
+     "v": 1693597.0
     }
    ],
    "src": "ticker",
