@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-05T08:08:14+01:00",
+ "ts": "2026-12-05T08:08:51+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "BTC-USD": {
-   "price": 44871.86,
+   "price": 44871.21,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 57.58,
+   "price": 57.63,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -22,7 +22,7 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 44871.86,
+   "price": 44871.21,
    "fx": 1.0829542875289917,
    "pnl_eur": -1.59,
    "pnl_pct": -0.73,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 44508.581924,
+   "vwap": 44508.760404,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -51,11 +51,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 57.58,
+   "price": 57.63,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.43,
-   "pnl_pct": -0.65,
-   "value_eur": 217.94,
+   "pnl_eur": -1.25,
+   "pnl_pct": -0.57,
+   "value_eur": 218.13,
    "entry": 57.67,
    "stop": 57.0689,
    "tp1": 58.271100000000004,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 56.386179,
+   "vwap": 56.386562,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 44508.581924,
+   "vwap": 44508.760404,
    "bars": [
     {
      "t": 1796425200,
@@ -864,8 +864,8 @@
      "o": 44881.38,
      "h": 45095.36,
      "l": 44861.84,
-     "c": 44875.51,
-     "v": 192.92241
+     "c": 44877.96,
+     "v": 219.20661
     }
    ],
    "src": "ticker",
@@ -874,7 +874,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 56.386179,
+   "vwap": 56.386562,
    "bars": [
     {
      "t": 1796425200,
@@ -1657,8 +1657,8 @@
      "o": 57.56,
      "h": 57.78,
      "l": 57.55,
-     "c": 57.58,
-     "v": 21731.037
+     "c": 57.62,
+     "v": 23250.9
     }
    ],
    "src": "ticker",
