@@ -1,30 +1,30 @@
 {
- "ts": "2026-12-05T09:27:25+01:00",
+ "ts": "2026-12-05T09:28:42+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "BTC-USD": {
-   "price": 44865.72,
+   "price": 44890.79,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 57.46,
+   "price": 57.44,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "ADA-USD": {
-   "price": 0.1222,
+   "price": 0.1223,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "XRP-USD": {
-   "price": 0.7485,
+   "price": 0.7495,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -36,11 +36,11 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 44865.72,
+   "price": 44890.79,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.62,
-   "pnl_pct": -0.75,
-   "value_eur": 214.89,
+   "pnl_eur": -1.5,
+   "pnl_pct": -0.69,
+   "value_eur": 215.01,
    "entry": 44977.78,
    "stop": 44557.0954,
    "tp1": 45398.4646,
@@ -55,7 +55,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 44534.223556,
+   "vwap": 44534.491314,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -65,11 +65,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 57.46,
+   "price": 57.44,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.89,
-   "pnl_pct": -0.86,
-   "value_eur": 217.48,
+   "pnl_eur": -1.96,
+   "pnl_pct": -0.9,
+   "value_eur": 217.41,
    "entry": 57.67,
    "stop": 57.0689,
    "tp1": 58.271100000000004,
@@ -84,7 +84,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 56.449611,
+   "vwap": 56.450147,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -94,11 +94,11 @@
    "symbol": "ADA-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.1222,
+   "price": 0.1223,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.8,
-   "pnl_pct": -0.82,
-   "value_eur": 217.38,
+   "pnl_eur": -1.63,
+   "pnl_pct": -0.74,
+   "value_eur": 217.56,
    "entry": 0.1226,
    "stop": 0.1214,
    "tp1": 0.12380000000000001,
@@ -113,7 +113,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.118842,
+   "vwap": 0.118843,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -123,11 +123,11 @@
    "symbol": "XRP-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.7485,
+   "price": 0.7495,
    "fx": 1.0829542875289917,
-   "pnl_eur": -0.09,
-   "pnl_pct": -0.08,
-   "value_eur": 108.75,
+   "pnl_eur": 0.05,
+   "pnl_pct": 0.05,
+   "value_eur": 108.89,
    "entry": 0.7454,
    "stop": 0.74732,
    "tp1": 0.7517999999999999,
@@ -142,7 +142,7 @@
    "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.717791,
+   "vwap": 0.717809,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -153,7 +153,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 44534.223556,
+   "vwap": 44534.491314,
    "bars": [
     {
      "t": 1796425200,
@@ -1063,9 +1063,9 @@
      "t": 1796459100,
      "o": 44863.99,
      "h": 44945.57,
-     "l": 44828.01,
-     "c": 44857.21,
-     "v": 105.65653
+     "l": 44826.01,
+     "c": 44894.25,
+     "v": 154.73208
     }
    ],
    "src": "ticker",
@@ -1074,7 +1074,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 56.449611,
+   "vwap": 56.450147,
    "bars": [
     {
      "t": 1796425200,
@@ -1985,8 +1985,8 @@
      "o": 57.49,
      "h": 57.51,
      "l": 57.4,
-     "c": 57.43,
-     "v": 11652.547
+     "c": 57.44,
+     "v": 14860.602
     }
    ],
    "src": "ticker",
@@ -1995,7 +1995,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 0.118842,
+   "vwap": 0.118843,
    "bars": [
     {
      "t": 1796425200,
@@ -2906,8 +2906,8 @@
      "o": 0.1225,
      "h": 0.1226,
      "l": 0.1221,
-     "c": 0.1222,
-     "v": 370942.1
+     "c": 0.1224,
+     "v": 403768.5
     }
    ],
    "src": "ticker",
@@ -2916,7 +2916,7 @@
   "XRP-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 0.717791,
+   "vwap": 0.717809,
    "bars": [
     {
      "t": 1796425200,
@@ -3825,10 +3825,10 @@
     {
      "t": 1796459100,
      "o": 0.7485,
-     "h": 0.7495,
+     "h": 0.7496,
      "l": 0.748,
-     "c": 0.7484,
-     "v": 168573.9
+     "c": 0.7495,
+     "v": 306956.9
     }
    ],
    "src": "ticker",
