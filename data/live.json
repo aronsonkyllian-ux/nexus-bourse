@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-05T07:58:54+01:00",
+ "ts": "2026-12-05T07:59:32+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "BTC-USD": {
-   "price": 44973.23,
+   "price": 44923.28,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 57.6,
+   "price": 57.59,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -22,11 +22,11 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 44973.23,
+   "price": 44923.28,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.1,
-   "pnl_pct": -0.51,
-   "value_eur": 215.41,
+   "pnl_eur": -1.34,
+   "pnl_pct": -0.62,
+   "value_eur": 215.17,
    "entry": 44977.78,
    "stop": 44557.0954,
    "tp1": 45398.4646,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 44505.238171,
+   "vwap": 44505.450099,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -51,11 +51,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 57.6,
+   "price": 57.59,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.36,
-   "pnl_pct": -0.62,
-   "value_eur": 218.01,
+   "pnl_eur": -1.4,
+   "pnl_pct": -0.64,
+   "value_eur": 217.98,
    "entry": 57.67,
    "stop": 57.0689,
    "tp1": 58.271100000000004,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 56.374428,
+   "vwap": 56.374574,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 44505.238171,
+   "vwap": 44505.450099,
    "bars": [
     {
      "t": 1796425200,
@@ -847,9 +847,9 @@
      "t": 1796453700,
      "o": 45105.89,
      "h": 45110.53,
-     "l": 44922.27,
-     "c": 44941.92,
-     "v": 229.25771
+     "l": 44921.14,
+     "c": 44957.2,
+     "v": 254.95296
     }
    ],
    "src": "ticker",
@@ -858,7 +858,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-12-05T00:00:00+01:00",
-   "vwap": 56.374428,
+   "vwap": 56.374574,
    "bars": [
     {
      "t": 1796425200,
@@ -1625,8 +1625,8 @@
      "o": 57.86,
      "h": 57.86,
      "l": 57.55,
-     "c": 57.61,
-     "v": 16112.26
+     "c": 57.59,
+     "v": 16837.629
     }
    ],
    "src": "ticker",
