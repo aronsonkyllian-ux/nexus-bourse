@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T08:50:17+01:00",
+ "ts": "2026-12-06T08:51:18+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "ETH-USD": {
-   "price": 1401.79,
+   "price": 1399.44,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -15,26 +15,26 @@
    "symbol": "ETH-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 1401.79,
+   "price": 1399.44,
    "fx": 1.0829542875289917,
-   "pnl_eur": 0.74,
-   "pnl_pct": 0.35,
-   "value_eur": 216.01,
+   "pnl_eur": 0.19,
+   "pnl_pct": 0.18,
+   "value_eur": 107.89,
    "entry": 1389.99,
-   "stop": 1380.7896,
+   "stop": 1392.75012,
    "tp1": 1399.1904,
    "tp2": 1412.991,
    "target": 1412.991,
-   "shares": 0.1673,
-   "notional_eur": 214.73,
-   "entry_cost_eur": 0.5368,
+   "shares": 0.08370000000000001,
+   "notional_eur": 107.43,
+   "entry_cost_eur": 0.2686,
    "cost_side": 0.0005,
    "opened_at": "2026-12-06T06:25:56+01:00",
    "use_partial": true,
-   "tp1_done": false,
+   "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 1366.948226,
+   "vwap": 1367.049251,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "ETH-USD": {
    "interval": "5m",
    "session_start": "2026-12-06T00:00:00+01:00",
-   "vwap": 1366.948226,
+   "vwap": 1367.049251,
    "bars": [
     {
      "t": 1796511600,
@@ -898,10 +898,10 @@
     {
      "t": 1796543400,
      "o": 1402.59,
-     "h": 1402.89,
-     "l": 1401.25,
-     "c": 1401.86,
-     "v": 225.7928
+     "h": 1403.19,
+     "l": 1398.73,
+     "c": 1399.21,
+     "v": 904.1748
     }
    ],
    "src": "ticker",
