@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T05:38:43+01:00",
+ "ts": "2026-12-06T05:39:16+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "LINK-USD": {
-   "price": 7.429,
+   "price": 7.43,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -15,11 +15,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 7.429,
+   "price": 7.43,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.6,
-   "pnl_pct": -0.74,
-   "value_eur": 214.65,
+   "pnl_eur": -1.57,
+   "pnl_pct": -0.73,
+   "value_eur": 214.68,
    "entry": 7.447,
    "stop": 7.4015,
    "tp1": 7.4925,
@@ -34,7 +34,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 7.372239,
+   "vwap": 7.372593,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-06T00:00:00+01:00",
-   "vwap": 7.372239,
+   "vwap": 7.372593,
    "bars": [
     {
      "t": 1796511600,
@@ -586,10 +586,10 @@
     {
      "t": 1796531700,
      "o": 7.411,
-     "h": 7.429,
+     "h": 7.433,
      "l": 7.408,
-     "c": 7.429,
-     "v": 3637.54
+     "c": 7.43,
+     "v": 7247.25
     }
    ],
    "src": "ticker",
