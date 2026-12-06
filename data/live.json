@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T09:46:56+01:00",
+ "ts": "2026-12-06T09:47:30+01:00",
  "fx_eurusd": 1.0829542875289917,
  "quotes": {
   "SOL-USD": {
-   "price": 59.1,
+   "price": 59.09,
    "fx": 1.0829542875289917,
    "src": "ticker",
    "delay_min": 0,
@@ -15,11 +15,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 59.1,
+   "price": 59.09,
    "fx": 1.0829542875289917,
-   "pnl_eur": -1.08,
-   "pnl_pct": -0.5,
-   "value_eur": 214.83,
+   "pnl_eur": -1.11,
+   "pnl_pct": -0.52,
+   "value_eur": 214.79,
    "entry": 59.1,
    "stop": 58.7271,
    "tp1": 59.4729,
@@ -34,7 +34,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 58.639291,
+   "vwap": 58.639419,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -45,7 +45,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-12-06T00:00:00+01:00",
-   "vwap": 58.639291,
+   "vwap": 58.639419,
    "bars": [
     {
      "t": 1796511600,
@@ -988,8 +988,8 @@
      "o": 59.08,
      "h": 59.14,
      "l": 59.06,
-     "c": 59.08,
-     "v": 2172.168
+     "c": 59.09,
+     "v": 2821.013
     }
    ],
    "src": "ticker",
