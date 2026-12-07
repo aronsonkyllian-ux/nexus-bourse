@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-07T01:58:43+01:00",
+ "ts": "2026-12-07T01:59:25+01:00",
  "fx_eurusd": 1.0827198028564453,
  "quotes": {
   "LINK-USD": {
-   "price": 7.526,
+   "price": 7.515,
    "fx": 1.0827198028564453,
    "src": "ticker",
    "delay_min": 0,
@@ -17,14 +17,14 @@
    "market": "CRYPTO"
   },
   "BTC-USD": {
-   "price": 46200.03,
+   "price": 46164.14,
    "fx": 1.0827198028564453,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "XRP-USD": {
-   "price": 0.7692,
+   "price": 0.7684,
    "fx": 1.0827198028564453,
    "src": "ticker",
    "delay_min": 0,
@@ -36,11 +36,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 7.526,
+   "price": 7.515,
    "fx": 1.0827198028564453,
-   "pnl_eur": -1.96,
-   "pnl_pct": -0.91,
-   "value_eur": 213.17,
+   "pnl_eur": -2.27,
+   "pnl_pct": -1.06,
+   "value_eur": 212.86,
    "entry": 7.559,
    "stop": 7.5189,
    "tp1": 7.5991,
@@ -55,7 +55,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 7.537488,
+   "vwap": 7.536843,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -84,7 +84,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.12851,
+   "vwap": 0.128511,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -94,11 +94,11 @@
    "symbol": "BTC-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 46200.03,
+   "price": 46164.14,
    "fx": 1.0827198028564453,
-   "pnl_eur": -3.07,
-   "pnl_pct": -1.45,
-   "value_eur": 208.56,
+   "pnl_eur": -3.23,
+   "pnl_pct": -1.53,
+   "value_eur": 208.4,
    "entry": 46640.63,
    "stop": 46359.4368,
    "tp1": 46921.82319999999,
@@ -113,7 +113,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 46404.775632,
+   "vwap": 46402.674509,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -123,11 +123,11 @@
    "symbol": "XRP-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.7692,
+   "price": 0.7684,
    "fx": 1.0827198028564453,
-   "pnl_eur": -2.57,
-   "pnl_pct": -1.21,
-   "value_eur": 210.14,
+   "pnl_eur": -2.79,
+   "pnl_pct": -1.31,
+   "value_eur": 209.92,
    "entry": 0.7748,
    "stop": 0.7708,
    "tp1": 0.7788,
@@ -142,7 +142,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.771034,
+   "vwap": 0.771001,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -153,7 +153,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 7.537488,
+   "vwap": 7.536843,
    "bars": [
     {
      "t": 1796598000,
@@ -343,9 +343,9 @@
      "t": 1796604900,
      "o": 7.543,
      "h": 7.543,
-     "l": 7.521,
-     "c": 7.525,
-     "v": 16472.4
+     "l": 7.517,
+     "c": 7.517,
+     "v": 17155.33
     }
    ],
    "src": "ticker",
@@ -354,7 +354,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.12851,
+   "vwap": 0.128511,
    "bars": [
     {
      "t": 1796598000,
@@ -546,7 +546,7 @@
      "h": 0.1287,
      "l": 0.1285,
      "c": 0.1285,
-     "v": 51955.0
+     "v": 134693.2
     }
    ],
    "src": "ticker",
@@ -555,7 +555,7 @@
   "BTC-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 46404.775632,
+   "vwap": 46402.674509,
    "bars": [
     {
      "t": 1796598000,
@@ -745,9 +745,9 @@
      "t": 1796604900,
      "o": 46403.51,
      "h": 46423.62,
-     "l": 46194.26,
-     "c": 46194.26,
-     "v": 133.64734
+     "l": 46155.97,
+     "c": 46174.97,
+     "v": 151.91764
     }
    ],
    "src": "ticker",
@@ -756,7 +756,7 @@
   "XRP-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.771034,
+   "vwap": 0.771001,
    "bars": [
     {
      "t": 1796598000,
@@ -946,9 +946,9 @@
      "t": 1796604900,
      "o": 0.7722,
      "h": 0.7722,
-     "l": 0.7691,
-     "c": 0.7693,
-     "v": 352959.2
+     "l": 0.7681,
+     "c": 0.7684,
+     "v": 430757.5
     }
    ],
    "src": "ticker",
