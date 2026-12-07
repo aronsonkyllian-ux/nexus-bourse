@@ -28,3 +28,4 @@ a{color:var(--acc)}
 svg.spark{width:100%;height:42px;margin-top:6px}
 .foot{padding:16px;text-align:center}
 .warn{border-color:var(--o)}
+.grp{font-weight:650;font-size:13px;margin:10px 0 2px;color:var(--acc)}
