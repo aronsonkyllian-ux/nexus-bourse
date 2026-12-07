@@ -1,0 +1,34 @@
+[
+ {
+  "date": "2026-12-07",
+  "etfs": {
+   "CW8.PA": "green",
+   "PE500.PA": "green",
+   "PANX.PA": "orange",
+   "PCEU.PA": "green",
+   "ESE.PA": "green",
+   "MEUD.PA": "green",
+   "EWLD.PA": "green"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "QNST",
+   "RPC",
+   "CMBT",
+   "OVS",
+   "CVC",
+   "SBH",
+   "ACEL",
+   "EDP",
+   "BOBS",
+   "SON",
+   "ARDT",
+   "RED",
+   "COLD",
+   "DRH"
+  ]
+ }
+]

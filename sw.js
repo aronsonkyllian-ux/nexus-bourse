@@ -1,23 +1,6 @@
-/* Équipe Nexus — service worker : coque hors ligne (cache d'abord), données en réseau d'abord. */
-const V = "nexus-v11";
-const SHELL = ["./", "index.html", "style.css", "app.js", "vendor/lightweight-charts.js", "manifest.json", "icons/icon-192.png", "icons/icon-512.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
-self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
-});
-self.addEventListener("fetch", e => {
-  const req = e.request; if (req.method !== "GET") return;
-  const url = new URL(req.url);
-  if (url.pathname.endsWith("/data/nexus.json") || url.pathname.endsWith("/live.json")) {  // données : réseau d'abord
-    e.respondWith(fetch(req).then(r => { const c = r.clone(); caches.open(V).then(x => x.put(req, c)); return r; })
-      .catch(() => caches.match(req, { ignoreSearch: true })));
-    return;
-  }
-  if (url.origin === location.origin || url.host.includes("fonts.g")) {   // coque : cache, mise à jour en arrière-plan
-    e.respondWith(caches.match(req).then(hit => {
-      const net = fetch(req).then(r => { if (r && (r.ok || r.type === "opaque")) { const c = r.clone(); caches.open(V).then(x => x.put(req, c)); } return r; })
-        .catch(() => hit || (req.mode === "navigate" ? caches.match("index.html") : undefined));
-      return hit || net;
-    }));
-  }
-});
+// Radar Invest : réseau d'abord (les données changent chaque jour), cache en secours hors ligne.
+// Remplace l'ancien service worker Nexus : on vide tous les anciens caches.
+const C="radar-invest-v2";
+self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>c.addAll(["./","index.html","style.css?v=2","app.js?v=2","manifest.json"])).catch(()=>{}))});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp)).catch(()=>{});return r}).catch(()=>caches.match(e.request)))});
