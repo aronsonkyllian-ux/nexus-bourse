@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-07T14:36:51+01:00",
+ "updated_at": "2026-12-07T14:40:28+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -14,7 +14,7 @@
    "last": 22.68,
    "chg5d": 3.3
   },
-  "eurusd": 1.0874,
+  "eurusd": 1.0878,
   "fng_crypto": {
    "value": 6,
    "label": "Extreme Fear"
@@ -33,14 +33,14 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA ou compte-titres) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 697.6,
+   "price": 697.43,
    "currency": "EUR",
    "sma50": 703.5,
    "sma200": 671.54,
-   "perf_1m": 0.8,
-   "perf_3m": 1.8,
-   "perf_12m": 14.9,
-   "perf_5d": -0.2,
+   "perf_1m": 0.7,
+   "perf_3m": 1.7,
+   "perf_12m": 14.8,
+   "perf_5d": -0.3,
    "from_52w_high": -3.0,
    "from_3m_high": -3.0,
    "spark": [
@@ -173,7 +173,7 @@
     708.86,
     711.2,
     703.91,
-    697.6
+    697.43
    ],
    "signal": "buy",
    "signal_label": "🟢 Acheter",
@@ -254,7 +254,7 @@
    },
    "light": "green",
    "blocked_by": null,
-   "reason": "Petite baisse favorable : -3.0 % sous le plus haut 3 mois, -0.8 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite.",
+   "reason": "Petite baisse favorable : -3.0 % sous le plus haut 3 mois, -0.9 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite.",
    "news": [
     {
      "title": "ETF : collecte historique de 53 milliards d’euros en novembre 2026, les investisseurs en redemandent - FranceTransactions.com",
@@ -379,7 +379,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-07T07:17:21.009811+00:00",
-  "age_h": 6.3,
+  "age_h": 6.4,
   "stale": false,
   "items": [
    {
@@ -419,7 +419,7 @@
    "fng": 6,
    "regime": "chute"
   },
-  "eth_eur": 1341.94,
+  "eth_eur": 1337.78,
   "vetoes": [
    "V1 régime de marché = chute (BTC) : variation 7 j -19.8 % (≤ -10 %); nouveau plus bas 30 j il y a 1 j (40787.1)",
    "V3 hack ≥ 100 M$ : « $293M Kelp DAO Hack Wipes $8B From Aave's TVL - CoinMarketCap »",
@@ -460,7 +460,7 @@
    "name": "Amundi MSCI World (CW8)",
    "signal": "buy",
    "label": "🟢 Acheter",
-   "reason": "Petite baisse favorable : -3.0 % sous le plus haut 3 mois, -0.8 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite."
+   "reason": "Petite baisse favorable : -3.0 % sous le plus haut 3 mois, -0.9 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite."
   }
  ],
  "stocks": {
@@ -477,7 +477,7 @@
     "sector": "Transportation",
     "price": 18.18,
     "currency": "USD",
-    "price_eur": 16.72,
+    "price_eur": 16.71,
     "market_cap_musd": 743.0,
     "pe": 6.8,
     "target_upside_pct": 34.0,
@@ -765,14 +765,14 @@
     "exchange": "MIL",
     "country": "Luxembourg",
     "sector": "Transportation",
-    "price": 7.77,
+    "price": 7.76,
     "currency": "EUR",
-    "price_eur": 7.77,
+    "price_eur": 7.76,
     "market_cap_musd": 999.0,
     "pe": 8.1,
     "target_upside_pct": 44.0,
-    "perf_3m": 1.5,
-    "perf_12m": 46.2,
+    "perf_3m": 1.4,
+    "perf_12m": 46.0,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/MIL-DIS/",
@@ -962,8 +962,8 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 44.8,
-    "sma50": 8.3337,
+    "rsi": 44.4,
+    "sma50": 8.3335,
     "sma200": 7.7954,
     "reco_mark": 1.0,
     "target_price": 11.2019,
@@ -1872,11 +1872,6 @@
       "date": "2026-12-02T21:44:23+00:00"
      },
      {
-      "title": "ECA Fund proposes selling 28,547 Pitney Bowes (PBI) shares valued at $434,199. - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZDdHdm1QaVRucnh5R2ZoY0NHeG1jSU9XZld3TmpMU0hyS1FKUVZETnkxSVUxd1l3NjFtUHY2UHFMOHQ5cWtWRC1XMUcyeXFFWWY3QnNKQ2tfUmNyWGtvaGp5R1U3cmQ5Y3RJWFk5TkU0NW9uWmx1WXpVOFBvZWFrNmZZanpLSnhGRnBQNnp3bDczalVrYmx4dWFvSQ?oc=5",
-      "date": "2026-12-01T23:01:20+00:00"
-     },
-     {
       "title": "Understanding Momentum Shifts in (PBI) - Stock Traders Daily",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFZLdGdiZ01hRjBvbzhEVXRSdTBwOEtsUHIwWXNmWkZ5Q1ZFQWRFeEgta1lnLXdIQnBfN25EbTFjdVI3WUxZS1JZRFFQbDZTNFp2QW1iZWNmeERuQVhHV1VCVm5GZF93bDhDZnJHRlNIdEdhNnMzOXNLX1ZWQ3JoaVJlMWpfMWRkY3R4ZVJBOVh1c001TWROUm0xTUsyekVnNHNjN1QzMk93Qk9IN0g3R1hpb3pCeDQ?oc=5",
       "date": "2026-12-05T05:46:02+00:00"
@@ -1890,6 +1885,11 @@
       "title": "Diebold Nixdorf, Incorporated (DBD) stock price, news, quote and history - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ydkthLUtFN0pCTW9sVHpQNmFLWTFSdnRNTVdweG5QOTFGX3VGY1FWM2VTcXM4dElQaWpoQzVVZkxnMGlFY0VfTGxDdHhXclVG?oc=5",
       "date": "2026-12-05T01:42:24+00:00"
+     },
+     {
+      "title": "Pitney Bowes Inc. (PBI) Dividend History, Yield & Ex-Date - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PdkQ0emNnZXNYNlozNm9JbVJvSlFhQU0xX0RySG1zQ1ZfUXQtb0VydEpMM0xBbmdnUnN4bVJlOTRFNi1ZXzNMbDJmR19oekN1STMtYkJ5Y1Z0bHFFWklR?oc=5",
+      "date": "2026-12-05T15:38:54+00:00"
      }
     ],
     "reddit": null,
@@ -2814,9 +2814,9 @@
       "date": "2026-12-02T09:38:03+00:00"
      },
      {
-      "title": "Cricut officer sells $3,601 in company stock - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkFsTTZlUnpjN0VSbmRmMVByODV3SGVFZ1NYT3hHcnZacFVfRVoybUtCWEJQd3k0cm5fd0ZHZl9WcVB1UzNubXpuNDdfVTJnUEw3M0NyaDlHV2tSMnIxZFdaV2dyVUpEVjR3QlRtREI3cGo1SXpWcEVNUTZtZlNKZzdBVEhGSWVlanVRbHYxZ1U2azAyNk5PNnBGQWFFdFRpelEyZ210UFl6akE?oc=5",
-      "date": "2026-12-01T05:46:02+00:00"
+      "title": "Cricut officer sells $3,601 in company stock By Investing.com - Investing.com Nigeria",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZkpDQlN0WEc0djFoU0kyajZQSnBCaGdUdFJOMk55cTVueHNEM2Z4ZjVRRWkzTFV6bWZ4UmhmVl8wOXAtNVk3UTJLU253WndENDJkRTg4a1pUVkNOalBoTjdKOE5hUEhXeHFIdFo4a2xnS24zNFl0ZjZCbVZaYjI1UkxYLVpLUGtBeEY4eUR4dDdNc0dXTDVQcVNDTi1iOVdTR3YxMi1n?oc=5",
+      "date": "2026-12-01T05:38:01+00:00"
      },
      {
       "title": "Have Insiders Sold Cricut Shares Recently? - Simply Wall St",
@@ -3500,8 +3500,8 @@
     "light": "orange",
     "blocked_by": "qualite",
     "reason": "Surveiller — Qualité pas assez solide (1/4 critères).",
-    "rsi": 44.9,
-    "sma50": 11.0879,
+    "rsi": 44.8,
+    "sma50": 11.0878,
     "sma200": 10.2772,
     "reco_mark": 1.71,
     "target_price": 12.7156,
@@ -3647,7 +3647,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "73ᵉ centile"
+       "value": "72ᵉ centile"
       }
      ],
      "sentiment": [
@@ -3722,8 +3722,8 @@
     "light": "orange",
     "blocked_by": "qualite",
     "reason": "Surveiller — Qualité pas assez solide (1/4 critères).",
-    "rsi": 45.2,
-    "sma50": 11.1237,
+    "rsi": 45.1,
+    "sma50": 11.1236,
     "sma200": 10.4079,
     "reco_mark": 1.87,
     "target_price": 13.2409,
@@ -3753,7 +3753,7 @@
     "market_cap_musd": 18025.0,
     "pe": 14.1,
     "target_upside_pct": 19.0,
-    "perf_3m": -6.1,
+    "perf_3m": -6.2,
     "perf_12m": 5.8,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
@@ -3839,7 +3839,7 @@
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "pass",
-       "value": "PEG 0.58 (croiss. 24 %)"
+       "value": "PEG 0.57 (croiss. 24 %)"
       },
       {
        "id": "marge_secu",
@@ -3944,8 +3944,8 @@
     "light": "orange",
     "blocked_by": "qualite",
     "reason": "Surveiller — Qualité pas assez solide (1/4 critères).",
-    "rsi": 43.7,
-    "sma50": 3.5737,
+    "rsi": 43.6,
+    "sma50": 3.5736,
     "sma200": 3.3558,
     "reco_mark": 1.94,
     "target_price": 4.1564,
@@ -3961,11 +3961,6 @@
       "title": "L’IBEX 35 marque le pas à la veille du rapport sur l’emploi américain - Zonebourse",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUk1GVURvakVOLTVfcEE2UWR4WmMtYlljLWtqNWNHMFRiU0w5Mjc3MlNlR2ROREwyTHpLYXdzUlRMSDVReG1ZbkNibDVicTlSU253WTU5dE9CZWNNbll0eHlhVktlZGtPU3ZleXlaYm9EMG9jMFdmZldpbEpKTkE0MTZ3aGd5c1pvZ0NmT1dKZGx5ckNKTDVucm44N1RPTDdJOVBEZmp3WHJQcGphcVFMaHpCWjBUT2o0VWNwcVJweFdXeHRTdW03WXB6b1A?oc=5",
       "date": "2026-12-03T08:13:35+00:00"
-     },
-     {
-      "title": "Les actions européennes accusent une légère baisse en novembre sur fond d’inquiétudes liées à l’IA ; les élections espagnoles au centre de l’attention - Zonebourse Suisse",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjYyNGZPeTlFTWU0MXVXVTQ5b2pjak54d0E5MG5wZHZkWTRzeS1EMDMtbTJhZGhFRWdDUHoxMTVZejlwWEV3RnlOcERRX3otTkR3UjdPcFN2eTNzcFdHTktaMGJoMHM3YkFES0JzMnU1M29vYXN1aVRwQnJBbU5CVjkwZEVSUHlSVkJSNmJFdnB1UWZvcndxV1dJT1hHd0syZmNuZFZwZXlQYVNaZHEyUFM4SnBGVWNDQlFHQzNJbXJqUHNUdExHVC0tbEJnVWZETjg0N1VJMzBJX05ZTnF5c091QXpxQWY3VTc0NFNFOA?oc=5",
-      "date": "2026-11-30T17:42:19+00:00"
      }
     ],
     "reddit": null,
@@ -4213,7 +4208,7 @@
     "sector": "Retail Trade",
     "price": 20.95,
     "currency": "USD",
-    "price_eur": 19.27,
+    "price_eur": 19.26,
     "market_cap_musd": 3511.0,
     "pe": 11.2,
     "target_upside_pct": -6.0,
@@ -4459,8 +4454,8 @@
     "market_cap_musd": 959.0,
     "pe": 19.4,
     "target_upside_pct": 6.0,
-    "perf_3m": 30.7,
-    "perf_12m": 23.3,
+    "perf_3m": 30.9,
+    "perf_12m": 23.4,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/MIL-SFL/",
@@ -4650,7 +4645,7 @@
     "light": "orange",
     "blocked_by": "qualite",
     "reason": "Surveiller — Qualité pas assez solide (3/8 critères).",
-    "rsi": 65.3,
+    "rsi": 65.4,
     "sma50": 2.0401,
     "sma200": 1.8121,
     "reco_mark": 1.71,
@@ -4671,7 +4666,7 @@
     "sector": "Non-Energy Minerals",
     "price": 20.9,
     "currency": "USD",
-    "price_eur": 19.22,
+    "price_eur": 19.21,
     "market_cap_musd": 2812.0,
     "pe": 5.1,
     "target_upside_pct": 60.0,
@@ -5129,7 +5124,7 @@
     "sector": "Health Technology",
     "price": 12.97,
     "currency": "USD",
-    "price_eur": 11.93,
+    "price_eur": 11.92,
     "market_cap_musd": 2877.0,
     "pe": 16.7,
     "target_upside_pct": 39.0,
@@ -5829,7 +5824,7 @@
     "sector": "Commercial Services",
     "price": 19.59,
     "currency": "USD",
-    "price_eur": 18.02,
+    "price_eur": 18.01,
     "market_cap_musd": 1122.0,
     "pe": 12.1,
     "target_upside_pct": 28.0,
@@ -6285,11 +6280,6 @@
       "date": "2026-12-02T15:36:10+00:00"
      },
      {
-      "title": "Stocks Are Going 23/5. Is This the End of the Opening Gap? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzhwc0RJRWUwbEJsbjF3ZVFEcHpVM3dQemg3cGhTeGpUdlJsUFItaFpVTVkyMkMySGxINTlCcnV0VTdqWVRuY3ZnNEZYQnViaFNQeC1wbTFTamlKSW9mcDBHNElNRlRJYlJnaGFEYm9UUHVzQUllWFNLUDNqWlZBczd6a0xyU01QanZCXzRfbkRwejJUQVpCTThoUEsxUDV1endmQ0Q4OA?oc=5",
-      "date": "2026-12-02T09:41:09+00:00"
-     },
-     {
       "title": "Is Gap (GAP) Cheap After Earnings And Flat Sales Guidance? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTdPdEZwcWRIQlR1TkxZbk94bGk4TXhqUUMtV3dtNElEb3NTdFlVSEZjb0h5VVlzOEVNNHllT0dpM3J6blNDcXlJcmVzMHFSMFZVd1NsNzdKSGRadWVxUFZYNi11aXRkV1hSd01vT2g2N2RRMWVET3R0aTNwYmc1eEpEY3FQYThJLXh3SEZwNzl2d3BCRGk0?oc=5",
       "date": "2026-12-02T09:07:17+00:00"
@@ -6298,6 +6288,11 @@
       "title": "Gap, Inc. (The) (GAP) Stock Forecasts - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTC10VjRKaHYtS3JMZWNNeUgyY0ZsRkJDRU1GR0pEX3ZjREZqUHhpamNMQWF1X1ptOEpGN0E1UjBQX0trTHFoX0NlUWVCbDFJMXJKVzhoZkZBanRocWREblcwYnV5Y1dzYmhqb2hqUS1uY0R1WGJtRUFrU2xqdEtPRFhDZlZHUzZWaUE?oc=5",
       "date": "2026-12-02T13:43:43+00:00"
+     },
+     {
+      "title": "GAP Jun 2027 16.000 put (GAP270617P00016000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkblZabHBYaF9qdi1kTkphdXlJU0o3LVl3MnUzSmdIQ3VuNzFUb19IbDktMFNXZTRvV1hJdGw4Y2QwV3BnLWFxNG9oazFDaUlQMWdMZGdwdFV4TmxnMldHNTVTN0o?oc=5",
+      "date": "2026-12-02T06:40:23+00:00"
      }
     ],
     "reddit": null,
@@ -6313,7 +6308,7 @@
     "sector": "Finance",
     "price": 21.66,
     "currency": "USD",
-    "price_eur": 19.92,
+    "price_eur": 19.91,
     "market_cap_musd": 2836.0,
     "pe": 2.9,
     "target_upside_pct": 11.0,
@@ -6532,14 +6527,14 @@
       "date": "2026-12-03T00:56:33+00:00"
      },
      {
-      "title": "Form 8K F&G Annuities & Life Inc For: 1 December By Investing.com - Investing.com Canada",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbjZ5bzEzQ3lRMmlPaTVtN3NCX1ZBZzJzQnFnLUEzcm5BcEQ3U2lhUDBqVVdVQ0NKS1pOejZtbjAxMkRlOTZDakFhSE1sb0J0ZGxsU1A5am0zZWxZMEhzaG9iRUxGU2VZYXZCR0NrTzMzWjZwQ3J1M0JZYktFZG1vTGVsLXhpcUsxYjZxVFgtMFpSVDQ4azRnQm5idWxtVURON01fOWlkS0o0QQ?oc=5",
-      "date": "2026-12-01T22:01:38+00:00"
-     },
-     {
       "title": "F&G Annuities & Life grants retention awards to executives - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmJNaDZqTGhobUhFZXNKRjBrZ0h3ajhhWlM0NVA4bFIzYXo3Rmc4RHBBM2liNldhMVJrZWpiWFZYS0N0RFFqemRseE9rbjQ5STBhQVJodkNsS1dyV1ZrTkw0Rm1lX2xDUno1a0RCbGJwUzJpaGtrY0F6V1Q3WVlISi1xYVIwTVJiVUdEelVkOVhrZFJGYWZrYjkwcHhqaTdBdXBUakVHWTRjaTRxV09iUEpn?oc=5",
       "date": "2026-12-01T22:18:22+00:00"
+     },
+     {
+      "title": "Form 8K F&G Annuities & Life Inc For: 1 December By Investing.com - Investing.com Canada",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbjZ5bzEzQ3lRMmlPaTVtN3NCX1ZBZzJzQnFnLUEzcm5BcEQ3U2lhUDBqVVdVQ0NKS1pOejZtbjAxMkRlOTZDakFhSE1sb0J0ZGxsU1A5am0zZWxZMEhzaG9iRUxGU2VZYXZCR0NrTzMzWjZwQ3J1M0JZYktFZG1vTGVsLXhpcUsxYjZxVFgtMFpSVDQ4azRnQm5idWxtVURON01fOWlkS0o0QQ?oc=5",
+      "date": "2026-12-01T22:01:38+00:00"
      }
     ],
     "reddit": null,
@@ -6797,7 +6792,7 @@
     "sector": "Energy Minerals",
     "price": 21.66,
     "currency": "USD",
-    "price_eur": 19.92,
+    "price_eur": 19.91,
     "market_cap_musd": 18167.0,
     "pe": 11.3,
     "target_upside_pct": 32.0,
@@ -7259,7 +7254,7 @@
     "sector": "Health Technology",
     "price": 9.85,
     "currency": "USD",
-    "price_eur": 9.06,
+    "price_eur": 9.05,
     "market_cap_musd": 586.0,
     "pe": 8.2,
     "target_upside_pct": 134.0,
@@ -7465,11 +7460,6 @@
     "altman": 5.32,
     "news": [
      {
-      "title": "Zevra Therapeutics (ZVRA) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15bUNza0ZIdEV5NnVVYU1sNnpUclMzLWJpOUZQYjFYeEsyTll5ckxlb3FweGxYYTNJX3FwdWZaUG9xdkVlcHBYN1ZHS0FnX0IwcHBBVHE0eHhHN3FkTEl3?oc=5",
-      "date": "2026-12-03T23:48:00+00:00"
-     },
-     {
       "title": "Zevra Therapeutics (ZVRA) Stock Could Be Undervalued As Its 94% Run Continues - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNU1VsbGIxc1ZmS25OcldCQzNkMzQ1N1hvc1Vtd1ZsZDNMeWlmQ3l4WHFLNjdKcHU4R2JDU1hJczlJRjA5WDJMY01QRkh4WktuRl9HQllfdUpvdDNQclJkdnlQT0VMTTFzMTBheVpFaEh3aExmdHlpc29ZS1BtUVJLaUFNdGUxMnhGN19ONGcxNFRYaFBINUNVWTl1YkY4b2FBTUY3M0ZuMEhTdnROSkxZSVptUXhpZjVIV1ZBZU9QaW5QYUZJbU5ITzVTNTg3LTA5VDJwT19xS3dMZ01qaXdIa1ZsLUlvSEXSAewBQVVfeXFMTm5ISG1iN1JPdnp3TjlNMTVvMm40X1lVM0hFVklBTWUwM0J1TUVOeHVCOUhKWmhJQTF3OXhxZXlzRGkxdGp3TlJXZWR1OUpTUF9jQUNiTDBXN291YThnR0duZGZhLU4yUVJiRFZTcGFsXzczTEIzLVJkU2ZFcVRiN29lZzVWaEtHb0ZVUVRxVG9ORDVHeGpwWGRHWi1jQXo4ejlqM19KVnVsQ2M4THhxN2VlWEZJVnpxN2FuMWNQMzdGcC1TMl9yT0NnNHEwT1h4SzJReVVRbi1hNTF6OFBIT1RhVEk5OVE3djBZU0o?oc=5",
       "date": "2026-12-07T03:14:18+00:00"
@@ -7488,6 +7478,11 @@
       "title": "Aduro Clean Technologies Inc. (ADUR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xUW8zdHUzcFdhYjRoWkJSQUN5dlk5blBsbnE4d1NnVkZRNEpqdDFOUDdndnktOHFubXdaOTVpNW1JRDQ2dFZReDJNdksyWW45WHc?oc=5",
       "date": "2026-12-04T21:00:01+00:00"
+     },
+     {
+      "title": "Zevra at piper sandler healthcare conference: lean model, big upside By Investing.com - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFNudVVLbXBRREZxMTRZYUUwTzZJVEVPVWhkdi1JQk1lV2E2TEY5SmdlbFJlMFJ4a1E0dk1tb1RDQkx5Q2JIWlpmWGZrdXJRUTdmY3kyZldCNXpqZXlXNHZ6alNfY1Jjd0JBZFJYTWlHNXhST0xYT3dvV2l0ajJSMENmX0J2cWhJVjgzX0QzeFBiM0pBVmpBbkZkTkdlUGR6ZmtkRHI4M2JJckdCc29GLWllaVZzcUpkTXN1T0V2Szd5MTh6YUE?oc=5",
+      "date": "2026-12-02T18:44:14+00:00"
      }
     ],
     "reddit": null,
@@ -7890,5 +7885,5 @@
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found",
   "Stocktwits": "'NoneType' object has no attribute 'get'"
  },
- "duration_s": 44.0
+ "duration_s": 45.0
 }
