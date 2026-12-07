@@ -1,4 +1,4 @@
-const L={green:"Vert",orange:"Orange",red:"Rouge",unknown:"Inconnu"};
+const L={green:"Acheter",orange:"Attendre",red:"Krach",unknown:"Inconnu",catchup:"Rattrapage"};
 const R={tendance:"Tendance",valeur:"Valeur",sentiment:"Sentiment",risque:"Veto risque"};
 const RS={qualite:"Qualité",tendance:"Tendance",valeur:"Valeur",sentiment:"Sentiment",risque:"Veto risque"};
 const GRP={qualite:"Qualité (Piotroski, Buffett, Greenblatt, Lynch, O'Neil)",valeur:"Valeur (Greenblatt, Graham, Lynch)",tendance:"Tendance (O'Neil)",sentiment:"Sentiment",smart:"Smart money (bonus, jamais seul)"};
@@ -10,14 +10,14 @@ function roles(rs,RR){RR=RR||R;return `<div class="roles">${Object.keys(RR).filt
 function spark(v){if(!v||v.length<5)return"";const a=v.filter(x=>x!=null),mn=Math.min(...a),mx=Math.max(...a),w=300,h=42;
  const p=a.map((x,i)=>`${(i/(a.length-1)*w).toFixed(1)},${(h-2-(x-mn)/((mx-mn)||1)*(h-4)).toFixed(1)}`).join(" ");
  const up=a[a.length-1]>=a[0];return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline fill="none" stroke="${up?"#2ea043":"#f85149"}" stroke-width="2" points="${p}"/></svg>`}
-function count(items){const c={green:0,orange:0,red:0};(items||[]).forEach(i=>c[i.light]=(c[i.light]||0)+1);
- return `<div class="summary">${["green","orange","red"].map(k=>`<div class="card"><div class="row" style="justify-content:center">${dot(k)}<span class="big">${c[k]||0}</span></div><div class="sub">${L[k]}</div></div>`).join("")}</div>`}
-function etf(d){const b=d.budget_eur;let h=`<h2>Plan DCA du mois (Trade Republic, PEA)</h2><div class="card"><div class="sub">${esc(d.dca.note)}</div><div style="margin-top:6px">Investi : <b>${fmt(d.dca.invested_pct,0)} %</b> · réserve : <b>${fmt(d.dca.reserve_pct,0)} %</b></div></div>`;
- h+=count(d.etfs);
- for(const e of d.etfs){h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(e.light)}<div><div class="t">${esc(e.name)}</div><div class="sub">${esc(e.ticker)} · ${esc(e.family)}${e.alt_of?` · alternative de ${esc(e.alt_of)}`:""}</div></div><div class="right"><div class="big">${e.dca_pct?fmt(e.dca_pct,0)+" %":"—"}</div><div class="sub">${b&&e.dca_eur?fmt(e.dca_eur,0)+" €":"part DCA"}</div></div></div>
- ${spark(e.spark)}<div class="sub">${fmt(e.price,2)} ${esc(e.currency||"")} · 1 mois ${fmt(e.perf_1m)} % · 12 mois ${fmt(e.perf_12m)} % · ${fmt(e.from_52w_high)} % sous le plus haut</div>
- <div class="reason">${esc(e.reason)}</div><div><span class="pill">Réplication : ${esc(e.replication)}</span><span class="pill">PEA : ${esc(e.pea)}</span>${e.pea_note?`<span class="pill">${esc(e.pea_note)}</span>`:""}</div>${roles(e.roles)}</div>`}
- return h+`<p class="sub">Touchez une carte pour voir le détail des 4 rôles.</p>`}
+function count(items,keys){keys=keys||["green","orange","red"];const c={};(items||[]).forEach(i=>c[i.light]=(c[i.light]||0)+1);
+ return `<div class="summary">${keys.map(k=>`<div class="card"><div class="row" style="justify-content:center">${dot(k)}<span class="big">${c[k]||0}</span></div><div class="sub">${L[k]||k}</div></div>`).join("")}</div>`}
+function etf(d){const shown=(d.etfs||[]).filter(e=>e.show!==false);
+ let h=`<h2>Quand acheter le CW8</h2><div class="card"><div class="sub">Le CW8 contient déjà ~1 500 grandes entreprises du monde (USA, Nasdaq, Europe…) : un seul ETF suffit.</div><div class="sub" style="margin-top:6px">${esc((d.dca&&d.dca.note)||"")}</div></div>`;
+ for(const e of shown){h+=`<div class="card open"><div class="row">${dot(e.light)}<div><div class="t">${esc(e.signal_label||L[e.light]||e.name)}</div><div class="sub">${esc(e.name)} · ${esc(e.ticker)} · ISIN ${esc(e.isin||"")}${e.ter!=null?` · frais ${fmt(e.ter,2)} %/an`:""}</div></div><div class="right"><div class="big">${fmt(e.price,2)}</div><div class="sub">${esc(e.currency||"EUR")}</div></div></div>
+ ${spark(e.spark)}<div class="sub">3 mois ${fmt(e.from_3m_high)} % sous le plus haut · 12 mois ${fmt(e.perf_12m)} % · ${fmt(e.from_52w_high)} % sous le plus haut 52 sem.${e.last_signal?` · dernier signal le ${new Date(e.last_signal).toLocaleDateString("fr-FR")}`:""}</div>
+ <div class="reason">${esc(e.reason)}</div><div><span class="pill">Réplication : ${esc(e.replication)}</span><span class="pill">PEA : ${esc(e.pea)}</span><span class="pill">Trade Republic</span></div>${roles(e.roles)}</div>`}
+ return h}
 function crypto(d){const c=d.crypto;if(!c.available)return `<div class="card warn">${esc(c.note)}</div>`;
  let h=`<div class="card"><div class="sub">Verdicts du radar crypto OKX (mis à jour ${esc(new Date(c.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris"}))}, heure de Paris)${c.stale?" — ⚠️ données de plus de 30 h":""}. Où : ${esc(c.where)}. <a href="${esc(c.site)}">Radar crypto détaillé</a></div>${d.market.fng_crypto?`<div style="margin-top:6px">Fear &amp; Greed crypto : <b>${d.market.fng_crypto.value}</b> (${esc(d.market.fng_crypto.label)})</div>`:""}</div>`;
  for(const i of c.items){h+=`<div class="card open"><div class="row">${dot(i.light)}<div><div class="t">${esc(i.title)}</div><div class="sub">${esc(i.label)}${i.coin?" · "+esc(i.coin):""}</div></div></div><div class="reason">${esc(i.summary)}</div><div class="roles">${(i.reasons||[]).map(t=>`<div class="role">•<div>${esc(t)}</div></div>`).join("")}</div></div>`}
@@ -36,7 +36,9 @@ function watch(s){const w=(s.pipeline&&s.pipeline.smart_money&&s.pipeline.smart_
  if(!sm||!sm.ok)return h+`<div class="sub" style="margin-top:6px">Source 13F indisponible aujourd'hui (inconnu).</div></div>`;
  h+=w.length?w.map(i=>`<div class="role">•<div><b>${esc(i.ticker)}</b> ${esc(i.name)} : ${i.managers.map(m=>esc(m.manager)+" "+fmt(m.pct,1)+" %"+(m.change?" ("+esc(m.change)+")":"")).join(", ")}${i.vetoes.length?` <span class="sub">— veto : ${esc(i.vetoes[0])}</span>`:""}</div></div>`).join(""):`<div class="sub" style="margin-top:6px">Aucune action du filtre n'est détenue par les gestionnaires suivis.</div>`;
  h+=`<div class="sub" style="margin-top:6px">Suivis : ${sm.managers.map(m=>esc(m.name.split(" (")[0])+" "+(m.status==="ok"?"✅":"⚠ "+esc(m.status))).join(" · ")}</div></div>`;return h}
-function method(d){const m=d.method;let h=`<div class="card"><div class="t">Les rôles (la qualité ne s'applique qu'aux actions)</div>${Object.keys(RS).map(k=>`<div class="role">•<div><b>${RS[k]}</b> : ${esc(m[k])}</div></div>`).join("")}<div class="role">•<div><b>Décision</b> : ${esc(m.decision)}</div></div></div>`;
+function method(d){const m=d.method||{};let h="";
+ if(m.etf)h+=`<div class="card"><div class="t">ETF : un seul, le CW8</div><div class="sub">${esc(m.etf)}</div></div>`;
+ h+=`<div class="card"><div class="t">Les rôles (pour les actions)</div>${Object.keys(RS).map(k=>m[k]?`<div class="role">•<div><b>${RS[k]}</b> : ${esc(m[k])}</div></div>`:"").join("")}<div class="role">•<div><b>Décision</b> : ${esc(m.decision)}</div></div></div>`;
  h+=`<div class="card"><div class="t">Sources du jour</div>${Object.entries(d.sources).map(([k,v])=>`<div class="role">${dot(v==="ok"?"green":v==="partiel"?"orange":"red")}<div>${esc(k)} : ${esc(v)}${d.source_errors[k]?` <span class="sub">(${esc(d.source_errors[k])})</span>`:""}</div></div>`).join("")}<div class="sub">Une source en échec passe en « inconnu » ; le radar ne s'arrête jamais pour ça.</div></div>`;
  h+=`<div class="card"><div class="t">Courtiers</div><div class="sub">ETF : ${esc(d.broker.etf)} · Actions : ${esc(d.broker.stocks)} · Crypto : ${esc(d.broker.crypto)}</div></div><div class="card sub">${esc(d.disclaimer)}</div>`;return h}
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button,.tab").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.tab).classList.add("on")});
