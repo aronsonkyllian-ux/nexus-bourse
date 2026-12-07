@@ -1,17 +1,17 @@
 {
- "ts": "2026-12-07T00:59:26+01:00",
- "fx_eurusd": 1.0829542875289917,
+ "ts": "2026-12-07T01:00:05+01:00",
+ "fx_eurusd": 1.08236825466156,
  "quotes": {
   "LINK-USD": {
-   "price": 7.55,
-   "fx": 1.0829542875289917,
+   "price": 7.548,
+   "fx": 1.08236825466156,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "ADA-USD": {
    "price": 0.129,
-   "fx": 1.0829542875289917,
+   "fx": 1.08236825466156,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
@@ -22,11 +22,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 7.55,
-   "fx": 1.0829542875289917,
-   "pnl_eur": -1.33,
-   "pnl_pct": -0.62,
-   "value_eur": 213.8,
+   "price": 7.548,
+   "fx": 1.08236825466156,
+   "pnl_eur": -1.27,
+   "pnl_pct": -0.59,
+   "value_eur": 213.86,
    "entry": 7.559,
    "stop": 7.5189,
    "tp1": 7.5991,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 7.536234,
+   "vwap": 7.536208,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -52,10 +52,10 @@
    "name": null,
    "market": "CRYPTO",
    "price": 0.129,
-   "fx": 1.0829542875289917,
-   "pnl_eur": -1.24,
-   "pnl_pct": -0.58,
-   "value_eur": 213.63,
+   "fx": 1.08236825466156,
+   "pnl_eur": -1.12,
+   "pnl_pct": -0.52,
+   "value_eur": 213.74,
    "entry": 0.1291,
    "stop": 0.1284,
    "tp1": 0.1298,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.1283,
+   "vwap": 0.128302,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 7.536234,
+   "vwap": 7.536208,
    "bars": [
     {
      "t": 1796598000,
@@ -175,9 +175,9 @@
      "t": 1796601300,
      "o": 7.56,
      "h": 7.566,
-     "l": 7.55,
-     "c": 7.55,
-     "v": 3655.05
+     "l": 7.548,
+     "c": 7.548,
+     "v": 3843.69
     }
    ],
    "src": "ticker",
@@ -186,7 +186,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.1283,
+   "vwap": 0.128302,
    "bars": [
     {
      "t": 1796598000,
@@ -281,8 +281,8 @@
      "o": 0.1291,
      "h": 0.1293,
      "l": 0.129,
-     "c": 0.129,
-     "v": 84899.6
+     "c": 0.1291,
+     "v": 92325.9
     }
    ],
    "src": "ticker",
