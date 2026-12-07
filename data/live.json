@@ -1,16 +1,16 @@
 {
- "ts": "2026-12-07T04:13:58+01:00",
+ "ts": "2026-12-07T04:14:36+01:00",
  "fx_eurusd": 1.0822510719299316,
  "quotes": {
   "XRP-USD": {
-   "price": 0.7772,
+   "price": 0.7771,
    "fx": 1.0822510719299316,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "SOL-USD": {
-   "price": 61.46,
+   "price": 61.49,
    "fx": 1.0822510719299316,
    "src": "ticker",
    "delay_min": 0,
@@ -22,11 +22,11 @@
    "symbol": "XRP-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.7772,
+   "price": 0.7771,
    "fx": 1.0822510719299316,
-   "pnl_eur": -1.95,
-   "pnl_pct": -0.92,
-   "value_eur": 210.94,
+   "pnl_eur": -1.98,
+   "pnl_pct": -0.93,
+   "value_eur": 210.91,
    "entry": 0.7804,
    "stop": 0.7742,
    "tp1": 0.7866,
@@ -41,7 +41,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.773439,
+   "vwap": 0.773445,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -51,11 +51,11 @@
    "symbol": "SOL-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 61.46,
+   "price": 61.49,
    "fx": 1.0822510719299316,
-   "pnl_eur": -3.16,
-   "pnl_pct": -1.48,
-   "value_eur": 210.12,
+   "pnl_eur": -3.06,
+   "pnl_pct": -1.43,
+   "value_eur": 210.22,
    "entry": 62.06,
    "stop": 61.4568,
    "tp1": 62.6632,
@@ -70,7 +70,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 61.27583,
+   "vwap": 61.276406,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -81,7 +81,7 @@
   "XRP-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.773439,
+   "vwap": 0.773445,
    "bars": [
     {
      "t": 1796598000,
@@ -488,8 +488,8 @@
      "o": 0.778,
      "h": 0.7781,
      "l": 0.776,
-     "c": 0.7772,
-     "v": 275369.1
+     "c": 0.7771,
+     "v": 325046.6
     }
    ],
    "src": "ticker",
@@ -498,7 +498,7 @@
   "SOL-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 61.27583,
+   "vwap": 61.276406,
    "bars": [
     {
      "t": 1796598000,
@@ -905,8 +905,8 @@
      "o": 61.52,
      "h": 61.52,
      "l": 61.4,
-     "c": 61.47,
-     "v": 11185.362
+     "c": 61.49,
+     "v": 13137.355
     }
    ],
    "src": "ticker",
