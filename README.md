@@ -1,6 +1,6 @@
 # Radar Invest (papier)
 
-Radar quotidien **papier** de Kyllian : ETF du PEA (Trade Republic), verdicts du radar crypto OKX et actions à moins de 20 €.
+Radar quotidien **papier** de Kyllian : ETF du PEA (Trade Republic), verdicts du radar crypto OKX et actions liquides (fractions possibles chez Trade Republic).
 Quatre rôles mécaniques (tendance, valeur, sentiment, veto risque) donnent un feu vert, orange ou rouge.
 Aucun ordre, aucun accès à un compte, ce n'est pas un conseil en investissement.
 

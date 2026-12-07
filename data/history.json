@@ -9,7 +9,11 @@
    "B": "red"
   },
   "stocks_green": [
-   "ASC"
+   "LPG",
+   "VLO",
+   "NUE",
+   "TNK",
+   "MPC"
   ]
  }
 ]
