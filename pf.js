@@ -40,20 +40,36 @@ function pfPros(p){if(!p)return "";
  (p.forum||[]).forEach(f=>{h+=`<div class="role">•<div>${esc(f.text)}${f.url?` <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source||"forum")}</a>`:""}</div></div>`});
  if(p.links&&p.links.length)h+=`<div class="sub" style="margin-top:6px">${p.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ")}</div>`;
  return h+"</div>"}
-function pfLines(){const v=PFS.data.verdicts,hs=PFS.data.holdings;const byT={};(v&&v.lines||[]).forEach(l=>byT[l.ticker]=l);
- const agg={};hs.forEach(h=>{const k=h.ticker;const a=agg[k]||(agg[k]={ticker:k,kind:h.kind,name:h.name,q:0,c:0});a.q+=+h.quantity;a.c+=h.quantity*h.price_eur});
- let h="";const t=v&&v.totals;
- if(t)h+=`<div class="summary"><div class="card"><div class="sub">Investi</div><b>${eur(t.cost_eur,0)}</b></div><div class="card"><div class="sub">Valeur</div><b>${eur(t.value_eur,0)}</b></div><div class="card"><div class="sub">± latent</div><b class="${(t.pnl_eur||0)>=0?"pos":"neg"}">${eur(t.pnl_eur,0)} (${sgn(t.pnl_pct)})</b></div></div>`;
- h+=`<div class="sub" style="margin:6px 4px">${v?"Verdicts du "+new Date(PFS.data.verdicts_at||v.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",dateStyle:"short",timeStyle:"short"})+" (heure de Paris), mêmes règles que le radar.":"Pas encore de verdict : le prochain passage est demain vers 8h."}</div>`;
- const keys=[...(v&&v.lines||[]).map(l=>l.ticker).filter(k=>agg[k]),...Object.keys(agg).filter(k=>!byT[k])];
- for(const k of keys){const a=agg[k],l=byT[k];
-  const kn=a=>({etf:"ETF",crypto:"Crypto (OKX)",stock:"Action"}[a.kind]||a.kind);
-  if(!l){h+=`<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${kn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div></div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;continue}
-  const sLight=(l.sell&&l.sell.light)||"unknown";
-  h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${kn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
+function pfTot(rows){
+ const t={cost_eur:0,value_eur:null,pnl_eur:null,pnl_pct:null};let kc=0,tv=0,known=0;
+ for(const x of rows){const c=+(x.cost||0);t.cost_eur+=c;if(x.value!=null&&isFinite(x.value)){tv+=+x.value;kc+=c;known++}}
+ if(known){t.value_eur=tv+(t.cost_eur-kc);t.pnl_eur=tv-kc;t.pnl_pct=kc?(tv/kc-1)*100:null}
+ return t}
+function pfRowVal(a,l){
+ const cost=(l&&l.cost_eur!=null)?+l.cost_eur:(a?+a.c:0);
+ if(l&&l.value_eur!=null)return {cost,value:+l.value_eur};
+ const spot=a?pfSpot(a.ticker,a.kind):null;
+ if(spot!=null&&a&&a.q)return {cost,value:spot*a.q};
+ return {cost,value:null}}
+function pfSummary(t,title){
+ if(!t)return "";
+ const head=title?`<div class="grp pf-sec">${esc(title)}</div>`:"";
+ const cls=t.pnl_eur==null?"":(t.pnl_eur>=0?"pos":"neg");
+ return head+`<div class="summary"><div class="card"><div class="sub">Investi</div><b>${eur(t.cost_eur,0)}</b></div><div class="card"><div class="sub">Valeur</div><b>${eur(t.value_eur,0)}</b></div><div class="card"><div class="sub">Gain ou perte</div><b class="${cls}">${eur(t.pnl_eur,0)} (${sgn(t.pnl_pct)})</b></div></div>`}
+function pfKn(a){return {etf:"ETF",crypto:"Crypto (OKX)",stock:"Action"}[a.kind]||a.kind}
+function pfCard(k,a,l){
+ if(!l)return `<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div></div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
+ return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
   <div class="reason"><b>Achat : ${esc(l.verdict)}</b></div><div class="sub">${(l.reasons||[]).map(esc).join("<br>")}</div>
   ${pfSell(l.sell)}
   ${l.roles?roles(l.roles,l.kind==="etf"?R:RS):""}${l.checklist?checklist(l):""}${pfPros(l.pros)}</div>`}
+function pfLines(){const v=PFS.data.verdicts,hs=PFS.data.holdings;const byT={};(v&&v.lines||[]).forEach(l=>byT[l.ticker]=l);
+ const agg={};hs.forEach(h=>{const k=h.ticker;const a=agg[k]||(agg[k]={ticker:k,kind:h.kind,name:h.name,q:0,c:0});a.q+=+h.quantity;a.c+=h.quantity*h.price_eur});
+ const keys=[...(v&&v.lines||[]).map(l=>l.ticker).filter(k=>agg[k]),...Object.keys(agg).filter(k=>!byT[k])];
+ const secs=[{title:"Crypto (OKX)",ok:k=>agg[k]&&agg[k].kind==="crypto"},{title:"Actions + ETF (Trade Republic)",ok:k=>agg[k]&&(agg[k].kind==="stock"||agg[k].kind==="etf")}];
+ let h=pfSummary(pfTot(keys.map(k=>pfRowVal(agg[k],byT[k]))),"Tout le portefeuille");
+ h+=`<div class="sub" style="margin:6px 4px">${v?"Verdicts du "+new Date(PFS.data.verdicts_at||v.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",dateStyle:"short",timeStyle:"short"})+" (heure de Paris), mêmes règles que le radar.":"Pas encore de verdict : le prochain passage est demain vers 8h."}</div>`;
+ for(const s of secs){const ks=keys.filter(s.ok);if(!ks.length)continue;h+=pfSummary(pfTot(ks.map(k=>pfRowVal(agg[k],byT[k]))),s.title);for(const k of ks)h+=pfCard(k,agg[k],byT[k])}
  return h}
 function pfForm(){const e=PFS.edit||{};const today=new Date().toISOString().slice(0,10);
  const total=e.id&&e.quantity&&e.price_eur!=null?(Number(e.quantity)*Number(e.price_eur)):"";
@@ -100,7 +116,11 @@ async function pfSave(){const g=id=>document.getElementById(id).value;const u=(P
   p_quantity:+g("f-q"),p_price_eur:unit,p_bought_on:g("f-d"),p_note:g("f-n")||null});PFS.edit=null;await pfLoad()}catch(e){alert("Échec : "+e.message)}}
 async function pfDel(id){if(!confirm("Supprimer cet achat ?"))return;try{await pfRpc("pf_delete",{p_code:PFS.code,p_id:id});await pfLoad()}catch(e){alert("Échec : "+e.message)}}
 function pfEdit(id){PFS.edit=PFS.data.holdings.find(h=>h.id===id);pfRender();document.getElementById("pf-form").scrollIntoView({behavior:"smooth"});pfPru()}
-function pfBuys(){const hs=PFS.data.holdings;if(!hs.length)return "";return `<div class="card"><div class="t">Mes achats</div>${hs.map(h=>`<div class="role"><div style="flex:1"><b>${esc(h.ticker)}</b> · ${fmt(h.quantity,4)} × ${eur(h.price_eur)} · total ${eur(h.quantity*h.price_eur)} · ${new Date(h.bought_on).toLocaleDateString("fr-FR")} · ${esc(h.account)}${h.note?` <span class="sub">(${esc(h.note)})</span>`:""}</div><button class="btn sm ghost" onclick="pfEdit(${h.id})">Modifier</button><button class="btn sm ghost" onclick="pfDel(${h.id})">Supprimer</button></div>`).join("")}</div>`}
+function pfBuys(){const hs=PFS.data.holdings;if(!hs.length)return "";
+ const groups=[["Crypto (OKX)",h=>h.kind==="crypto"],["Actions + ETF (Trade Republic)",h=>h.kind==="stock"||h.kind==="etf"]];
+ const row=h=>`<div class="role"><div style="flex:1"><b>${esc(h.ticker)}</b> · ${fmt(h.quantity,4)} × ${eur(h.price_eur)} · total ${eur(h.quantity*h.price_eur)} · ${new Date(h.bought_on).toLocaleDateString("fr-FR")} · ${esc(h.account)}${h.note?` <span class="sub">(${esc(h.note)})</span>`:""}</div><button class="btn sm ghost" onclick="pfEdit(${h.id})">Modifier</button><button class="btn sm ghost" onclick="pfDel(${h.id})">Supprimer</button></div>`;
+ let inner="";for(const [title,ok] of groups){const g=hs.filter(ok);if(!g.length)continue;inner+=`<div class="grp pf-sec">${esc(title)}</div>`+g.map(row).join("")}
+ return `<div class="card"><div class="t">Mes achats</div>${inner}</div>`}
 function pfRender(){const el=document.getElementById("portfolio");if(!el)return;
  if(!PFS.data){el.innerHTML=pfLock();return}
  el.innerHTML=pfLines()+pfForm()+pfBuys()+`<div class="card sub">Verdicts d'achat : ETF (CW8) 🟢 Acheter ou ⏰ rattrapage = renforcer (achat groupé 40-50 €) ; 🟠 Attendre = conserver sans renforcer ; 🔴 krach = attention, pas de renfort. Actions : 🟢 renforcer seulement si les règles du radar sont au vert et que la ligne pèse ≤ 20 % ; sinon 🟠 conserver ou 🔴 attention. ETH : 🟢 renforcer en 3 tranches ; 🟠 achat mensuel normal seulement ; 🔴 pas de renfort.<br><br>Verdicts de vente (actions) : 🟠 Garder, 🟡 Vendre une partie (1/3), ou 🔴 Tout vendre — règles d'O'Neil, Lynch, Buffett, Weinstein / Minervini (le nom est indiqué à côté). CW8 et ETH : pas de vente de trading, seulement une vraie alerte (ETH au plus haut historique, selon ton plan). Chaque ordre manuel coûte 1 € chez Trade Republic, et les gains du compte-titres sont taxés à 30 %. Papier : aucun ordre n'est passé. <a href="#" onclick="event.preventDefault();localStorage.removeItem(PF.ck);PFS={code:'',data:null,uni:PFS.uni,radar:PFS.radar,edit:null,msg:'Code oublié sur ce téléphone.'};pfRender()">Oublier le code sur ce téléphone</a></div>`;
