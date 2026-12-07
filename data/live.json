@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-07T03:41:32+01:00",
+ "ts": "2026-12-07T03:42:13+01:00",
  "fx_eurusd": 1.0821340084075928,
  "quotes": {
   "LINK-USD": {
-   "price": 7.595,
+   "price": 7.599,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "DOGE-USD": {
-   "price": 0.04937,
+   "price": 0.04938,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "ADA-USD": {
-   "price": 0.1291,
+   "price": 0.1292,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
@@ -29,11 +29,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 7.595,
+   "price": 7.599,
    "fx": 1.0821340084075928,
-   "pnl_eur": -0.09,
-   "pnl_pct": -0.09,
-   "value_eur": 106.24,
+   "pnl_eur": -0.04,
+   "pnl_pct": -0.03,
+   "value_eur": 106.29,
    "entry": 7.567,
    "stop": 7.57957,
    "tp1": 7.6089,
@@ -48,7 +48,7 @@
    "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 7.560714,
+   "vwap": 7.560724,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -58,11 +58,11 @@
    "symbol": "DOGE-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.04937,
+   "price": 0.04938,
    "fx": 1.0821340084075928,
-   "pnl_eur": -1.59,
-   "pnl_pct": -0.75,
-   "value_eur": 211.19,
+   "pnl_eur": -1.55,
+   "pnl_pct": -0.73,
+   "value_eur": 211.23,
    "entry": 0.0495,
    "stop": 0.0491,
    "tp1": 0.04990000000000001,
@@ -87,11 +87,11 @@
    "symbol": "ADA-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.1291,
+   "price": 0.1292,
    "fx": 1.0821340084075928,
-   "pnl_eur": -1.2,
-   "pnl_pct": -0.57,
-   "value_eur": 211.32,
+   "pnl_eur": -1.04,
+   "pnl_pct": -0.49,
+   "value_eur": 211.48,
    "entry": 0.1292,
    "stop": 0.1284,
    "tp1": 0.13000000000000003,
@@ -117,7 +117,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 7.560714,
+   "vwap": 7.560724,
    "bars": [
     {
      "t": 1796598000,
@@ -476,8 +476,8 @@
      "o": 7.599,
      "h": 7.599,
      "l": 7.591,
-     "c": 7.593,
-     "v": 649.14
+     "c": 7.599,
+     "v": 685.16
     }
    ],
    "src": "ticker",
@@ -845,8 +845,8 @@
      "o": 0.04945,
      "h": 0.04945,
      "l": 0.04936,
-     "c": 0.04937,
-     "v": 301505.0
+     "c": 0.04938,
+     "v": 338906.0
     }
    ],
    "src": "ticker",
@@ -1214,8 +1214,8 @@
      "o": 0.1292,
      "h": 0.1292,
      "l": 0.1291,
-     "c": 0.1291,
-     "v": 27645.0
+     "c": 0.1292,
+     "v": 28372.7
     }
    ],
    "src": "ticker",
