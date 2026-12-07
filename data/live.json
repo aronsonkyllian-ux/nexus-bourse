@@ -1,23 +1,23 @@
 {
- "ts": "2026-12-07T03:47:58+01:00",
+ "ts": "2026-12-07T03:48:38+01:00",
  "fx_eurusd": 1.0821340084075928,
  "quotes": {
   "LINK-USD": {
-   "price": 7.601,
+   "price": 7.613,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "DOGE-USD": {
-   "price": 0.04952,
+   "price": 0.04959,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
    "market": "CRYPTO"
   },
   "ADA-USD": {
-   "price": 0.1293,
+   "price": 0.1294,
    "fx": 1.0821340084075928,
    "src": "ticker",
    "delay_min": 0,
@@ -29,11 +29,11 @@
    "symbol": "LINK-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 7.601,
+   "price": 7.613,
    "fx": 1.0821340084075928,
-   "pnl_eur": -0.01,
-   "pnl_pct": -0.01,
-   "value_eur": 106.32,
+   "pnl_eur": 0.16,
+   "pnl_pct": 0.15,
+   "value_eur": 106.49,
    "entry": 7.567,
    "stop": 7.57957,
    "tp1": 7.6089,
@@ -48,7 +48,7 @@
    "tp1_done": true,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 7.561463,
+   "vwap": 7.562386,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -58,11 +58,11 @@
    "symbol": "DOGE-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.04952,
+   "price": 0.04959,
    "fx": 1.0821340084075928,
-   "pnl_eur": -0.95,
-   "pnl_pct": -0.45,
-   "value_eur": 211.83,
+   "pnl_eur": -0.65,
+   "pnl_pct": -0.31,
+   "value_eur": 212.13,
    "entry": 0.0495,
    "stop": 0.0491,
    "tp1": 0.04990000000000001,
@@ -77,7 +77,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.049117,
+   "vwap": 0.04912,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -87,11 +87,11 @@
    "symbol": "ADA-USD",
    "name": null,
    "market": "CRYPTO",
-   "price": 0.1293,
+   "price": 0.1294,
    "fx": 1.0821340084075928,
-   "pnl_eur": -0.87,
-   "pnl_pct": -0.41,
-   "value_eur": 211.64,
+   "pnl_eur": -0.71,
+   "pnl_pct": -0.33,
+   "value_eur": 211.81,
    "entry": 0.1292,
    "stop": 0.1284,
    "tp1": 0.13000000000000003,
@@ -106,7 +106,7 @@
    "tp1_done": false,
    "src": "ticker",
    "delay_min": 0,
-   "vwap": 0.128642,
+   "vwap": 0.128645,
    "fees": {
     "pct_of_value": 0.2,
     "min_per_order": 0.0
@@ -117,7 +117,7 @@
   "LINK-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 7.561463,
+   "vwap": 7.562386,
    "bars": [
     {
      "t": 1796598000,
@@ -482,10 +482,10 @@
     {
      "t": 1796611500,
      "o": 7.602,
-     "h": 7.603,
+     "h": 7.614,
      "l": 7.588,
-     "c": 7.601,
-     "v": 3922.34
+     "c": 7.613,
+     "v": 8555.25
     }
    ],
    "src": "ticker",
@@ -494,7 +494,7 @@
   "DOGE-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.049117,
+   "vwap": 0.04912,
    "bars": [
     {
      "t": 1796598000,
@@ -859,10 +859,10 @@
     {
      "t": 1796611500,
      "o": 0.04947,
-     "h": 0.04953,
+     "h": 0.04958,
      "l": 0.04937,
-     "c": 0.04953,
-     "v": 1295375.0
+     "c": 0.04956,
+     "v": 1717089.0
     }
    ],
    "src": "ticker",
@@ -871,7 +871,7 @@
   "ADA-USD": {
    "interval": "5m",
    "session_start": "2026-12-07T00:00:00+01:00",
-   "vwap": 0.128642,
+   "vwap": 0.128645,
    "bars": [
     {
      "t": 1796598000,
@@ -1236,10 +1236,10 @@
     {
      "t": 1796611500,
      "o": 0.1292,
-     "h": 0.1293,
+     "h": 0.1294,
      "l": 0.1291,
-     "c": 0.1293,
-     "v": 255353.7
+     "c": 0.1294,
+     "v": 302594.1
     }
    ],
    "src": "ticker",
