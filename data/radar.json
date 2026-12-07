@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-07T11:00:31+01:00",
+ "updated_at": "2026-12-07T11:15:44+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -11,10 +11,10 @@
  "budget_eur": null,
  "market": {
   "vix": {
-   "last": 21.54,
-   "chg5d": -1.9
+   "last": 21.87,
+   "chg5d": -0.4
   },
-  "eurusd": 1.0852,
+  "eurusd": 1.0857,
   "fng_crypto": {
    "value": 6,
    "label": "Extreme Fear"
@@ -31,15 +31,15 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 701.87,
+   "price": 701.35,
    "currency": "EUR",
-   "sma50": 703.58,
+   "sma50": 703.57,
    "sma200": 671.56,
-   "perf_1m": 1.4,
-   "perf_3m": 2.4,
-   "perf_12m": 15.6,
-   "perf_5d": 0.4,
-   "from_52w_high": -2.4,
+   "perf_1m": 1.3,
+   "perf_3m": 2.3,
+   "perf_12m": 15.5,
+   "perf_5d": 0.3,
+   "from_52w_high": -2.5,
    "spark": [
     657.86,
     657.4,
@@ -170,7 +170,7 @@
     708.86,
     711.2,
     703.91,
-    701.87
+    701.35
    ],
    "roles": {
     "tendance": {
@@ -180,12 +180,12 @@
     },
     "valeur": {
      "light": "green",
-     "text": "proche de la moyenne 200 j (+4.5 %), -2.4 % sous le plus haut",
+     "text": "proche de la moyenne 200 j (+4.4 %), -2.5 % sous le plus haut",
      "source": "Yahoo chart"
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
+     "text": "VIX 21.87 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -210,7 +210,7 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 53.95,
+   "price": 53.93,
    "currency": "EUR",
    "sma50": 55.52,
    "sma200": 53.19,
@@ -349,7 +349,7 @@
     54.81,
     54.92,
     54.19,
-    53.95
+    53.93
    ],
    "roles": {
     "tendance": {
@@ -364,7 +364,7 @@
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54 ; presse 4 j : 2 titres négatifs / 1 positifs sur 15",
+     "text": "VIX 21.87 ; presse 4 j : 2 titres négatifs / 1 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -389,15 +389,15 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 75.25,
+   "price": 75.06,
    "currency": "EUR",
-   "sma50": 81.06,
+   "sma50": 81.05,
    "sma200": 76.57,
-   "perf_1m": -3.1,
-   "perf_3m": -5.6,
-   "perf_12m": 10.8,
-   "perf_5d": -2.0,
-   "from_52w_high": -14.8,
+   "perf_1m": -3.3,
+   "perf_3m": -5.9,
+   "perf_12m": 10.6,
+   "perf_5d": -2.2,
+   "from_52w_high": -15.0,
    "spark": [
     76.34,
     76.13,
@@ -528,7 +528,7 @@
     77.44,
     78.33,
     75.75,
-    75.25
+    75.06
    ],
    "roles": {
     "tendance": {
@@ -538,12 +538,12 @@
     },
     "valeur": {
      "light": "green",
-     "text": "-14.8 % sous le plus haut 52 sem. : prix d'entrée plus doux",
+     "text": "-15.0 % sous le plus haut 52 sem. : prix d'entrée plus doux",
      "source": "Yahoo chart"
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54 ; presse 4 j : 3 titres négatifs / 0 positifs sur 15",
+     "text": "VIX 21.87 ; presse 4 j : 3 titres négatifs / 0 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -568,7 +568,7 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 40.76,
+   "price": 40.74,
    "currency": "EUR",
    "sma50": 39.85,
    "sma200": 38.85,
@@ -707,7 +707,7 @@
     40.73,
     40.79,
     40.76,
-    40.76
+    40.74
    ],
    "roles": {
     "tendance": {
@@ -722,7 +722,7 @@
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54 ; presse 4 j : 0 titres négatifs / 5 positifs sur 15",
+     "text": "VIX 21.87 ; presse 4 j : 0 titres négatifs / 5 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -747,13 +747,13 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 34.16,
+   "price": 34.14,
    "currency": "EUR",
    "sma50": 34.48,
    "sma200": 32.67,
    "perf_1m": 1.0,
    "perf_3m": 2.6,
-   "perf_12m": 15.2,
+   "perf_12m": 15.1,
    "perf_5d": -0.2,
    "from_52w_high": -3.7,
    "spark": [
@@ -886,7 +886,7 @@
     34.64,
     34.71,
     34.3,
-    34.16
+    34.14
    ],
    "roles": {
     "tendance": {
@@ -896,12 +896,12 @@
     },
     "valeur": {
      "light": "green",
-     "text": "proche de la moyenne 200 j (+4.6 %), -3.7 % sous le plus haut",
+     "text": "proche de la moyenne 200 j (+4.5 %), -3.7 % sous le plus haut",
      "source": "Yahoo chart"
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54",
+     "text": "VIX 21.87",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -1080,7 +1080,7 @@
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54",
+     "text": "VIX 21.87",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -1259,7 +1259,7 @@
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.54",
+     "text": "VIX 21.87",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -1283,7 +1283,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-07T07:17:21.009811+00:00",
-  "age_h": 2.7,
+  "age_h": 3.0,
   "stale": false,
   "items": [
    {
@@ -1340,7 +1340,7 @@
     "sector": "Transportation",
     "price": 18.18,
     "currency": "USD",
-    "price_eur": 16.75,
+    "price_eur": 16.74,
     "market_cap_musd": 743.0,
     "pe": 6.8,
     "target_upside_pct": 34.0,
@@ -1543,14 +1543,14 @@
     "exchange": "MIL",
     "country": "Luxembourg",
     "sector": "Transportation",
-    "price": 7.68,
+    "price": 7.7,
     "currency": "EUR",
-    "price_eur": 7.68,
+    "price_eur": 7.7,
     "market_cap_musd": 999.0,
     "pe": 8.0,
     "target_upside_pct": 46.0,
-    "perf_3m": 0.4,
-    "perf_12m": 44.6,
+    "perf_3m": 0.5,
+    "perf_12m": 44.8,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/MIL-DIS/",
@@ -1750,7 +1750,7 @@
     "sector": "Finance",
     "price": 11.39,
     "currency": "USD",
-    "price_eur": 10.5,
+    "price_eur": 10.49,
     "market_cap_musd": 525.0,
     "pe": 15.4,
     "target_upside_pct": 17.0,
@@ -1953,14 +1953,14 @@
     "exchange": "EURONEXT",
     "country": "Netherlands",
     "sector": "Industrial Services",
-    "price": 14.04,
+    "price": 14.06,
     "currency": "EUR",
-    "price_eur": 14.04,
+    "price_eur": 14.06,
     "market_cap_musd": 4122.0,
     "pe": 15.3,
     "target_upside_pct": 13.0,
-    "perf_3m": 22.0,
-    "perf_12m": 56.3,
+    "perf_3m": 22.2,
+    "perf_12m": 56.5,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/EURONEXT-BAMNB/",
@@ -2052,7 +2052,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "14.0 vs 9.0"
+       "value": "14.1 vs 9.0"
       }
      ],
      "tendance": [
@@ -2160,7 +2160,7 @@
     "sector": "Health Technology",
     "price": 19.1,
     "currency": "USD",
-    "price_eur": 17.6,
+    "price_eur": 17.59,
     "market_cap_musd": 1358.0,
     "pe": 9.6,
     "target_upside_pct": 77.0,
@@ -2365,7 +2365,7 @@
     "sector": "Technology Services",
     "price": 15.05,
     "currency": "USD",
-    "price_eur": 13.87,
+    "price_eur": 13.86,
     "market_cap_musd": 2040.0,
     "pe": 11.6,
     "target_upside_pct": 31.0,
@@ -2775,7 +2775,7 @@
     "sector": "Health Technology",
     "price": 14.76,
     "currency": "USD",
-    "price_eur": 13.6,
+    "price_eur": 13.59,
     "market_cap_musd": 1978.0,
     "pe": 6.4,
     "target_upside_pct": 25.0,
@@ -3185,7 +3185,7 @@
     "sector": "Distribution Services",
     "price": 9.32,
     "currency": "USD",
-    "price_eur": 8.59,
+    "price_eur": 8.58,
     "market_cap_musd": 1941.0,
     "pe": 20.8,
     "target_upside_pct": -40.0,
@@ -3390,7 +3390,7 @@
     "sector": "Producer Manufacturing",
     "price": 20.49,
     "currency": "USD",
-    "price_eur": 18.88,
+    "price_eur": 18.87,
     "market_cap_musd": 4207.0,
     "pe": 11.0,
     "target_upside_pct": 13.0,
@@ -3593,14 +3593,14 @@
     "exchange": "EURONEXT",
     "country": "Netherlands",
     "sector": "Process Industries",
-    "price": 6.32,
+    "price": 6.31,
     "currency": "EUR",
-    "price_eur": 6.32,
+    "price_eur": 6.31,
     "market_cap_musd": 608.0,
     "pe": 10.6,
     "target_upside_pct": 34.0,
-    "perf_3m": 12.3,
-    "perf_12m": 43.6,
+    "perf_3m": 12.1,
+    "perf_12m": 43.4,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/EURONEXT-FFARM/",
@@ -3798,14 +3798,14 @@
     "exchange": "MIL",
     "country": "Italy",
     "sector": "Finance",
-    "price": 10.87,
+    "price": 10.86,
     "currency": "EUR",
-    "price_eur": 10.87,
+    "price_eur": 10.86,
     "market_cap_musd": 35574.0,
     "pe": 9.1,
     "target_upside_pct": 17.0,
-    "perf_3m": -6.0,
-    "perf_12m": 41.8,
+    "perf_3m": -6.1,
+    "perf_12m": 41.6,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/MIL-BMPS/",
@@ -3883,7 +3883,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "pass",
-       "value": "PER 9.1 × 1.3 = 11"
+       "value": "PER 9.1 × 1.2 = 11"
       },
       {
        "id": "peg",
@@ -4003,14 +4003,14 @@
     "exchange": "EURONEXT",
     "country": "Ireland",
     "sector": "Finance",
-    "price": 10.89,
+    "price": 10.91,
     "currency": "EUR",
-    "price_eur": 10.89,
+    "price_eur": 10.91,
     "market_cap_musd": 24120.0,
-    "pe": 11.2,
-    "target_upside_pct": 22.0,
-    "perf_3m": -4.6,
-    "perf_12m": 21.3,
+    "pe": 11.3,
+    "target_upside_pct": 21.0,
+    "perf_3m": -4.4,
+    "perf_12m": 21.5,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/EURONEXT-A5G/",
@@ -4088,7 +4088,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "pass",
-       "value": "PER 11.2 × 1.8 = 20"
+       "value": "PER 11.3 × 1.8 = 20"
       },
       {
        "id": "peg",
@@ -4141,7 +4141,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+22 %"
+       "value": "+21 %"
       },
       {
        "id": "presse",
@@ -4214,8 +4214,8 @@
     "market_cap_musd": 18025.0,
     "pe": 14.2,
     "target_upside_pct": 18.0,
-    "perf_3m": -5.3,
-    "perf_12m": 6.8,
+    "perf_3m": -5.4,
+    "perf_12m": 6.7,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "probable (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/BME-SAB/",
@@ -4353,7 +4353,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "0 nég. / 0 pos."
+       "value": "0 nég. / 1 pos."
       }
      ],
      "smart": [
@@ -4415,7 +4415,7 @@
     "sector": "Finance",
     "price": 19.37,
     "currency": "USD",
-    "price_eur": 17.85,
+    "price_eur": 17.84,
     "market_cap_musd": 995.0,
     "pe": 9.3,
     "target_upside_pct": 24.0,
@@ -4620,7 +4620,7 @@
     "sector": "Retail Trade",
     "price": 20.95,
     "currency": "USD",
-    "price_eur": 19.31,
+    "price_eur": 19.3,
     "market_cap_musd": 3511.0,
     "pe": 11.2,
     "target_upside_pct": -6.0,
@@ -5030,7 +5030,7 @@
     "sector": "Non-Energy Minerals",
     "price": 20.9,
     "currency": "USD",
-    "price_eur": 19.26,
+    "price_eur": 19.25,
     "market_cap_musd": 2812.0,
     "pe": 5.1,
     "target_upside_pct": 60.0,
@@ -5235,7 +5235,7 @@
     "sector": "Consumer Durables",
     "price": 18.49,
     "currency": "USD",
-    "price_eur": 17.04,
+    "price_eur": 17.03,
     "market_cap_musd": 2175.0,
     "pe": 25.9,
     "target_upside_pct": 14.0,
@@ -5645,7 +5645,7 @@
     "sector": "Health Technology",
     "price": 17.87,
     "currency": "USD",
-    "price_eur": 16.47,
+    "price_eur": 16.46,
     "market_cap_musd": 3088.0,
     "pe": 8.5,
     "target_upside_pct": 69.0,
@@ -5850,7 +5850,7 @@
     "sector": "Technology Services",
     "price": 18.36,
     "currency": "USD",
-    "price_eur": 16.92,
+    "price_eur": 16.91,
     "market_cap_musd": 1487.0,
     "pe": 7.9,
     "target_upside_pct": 93.0,
@@ -6055,7 +6055,7 @@
     "sector": "Commercial Services",
     "price": 19.59,
     "currency": "USD",
-    "price_eur": 18.05,
+    "price_eur": 18.04,
     "market_cap_musd": 1122.0,
     "pe": 12.1,
     "target_upside_pct": 28.0,
@@ -6260,7 +6260,7 @@
     "sector": "Retail Trade",
     "price": 21.49,
     "currency": "USD",
-    "price_eur": 19.8,
+    "price_eur": 19.79,
     "market_cap_musd": 7568.0,
     "pe": 6.0,
     "target_upside_pct": 12.0,
@@ -6465,7 +6465,7 @@
     "sector": "Finance",
     "price": 21.66,
     "currency": "USD",
-    "price_eur": 19.96,
+    "price_eur": 19.95,
     "market_cap_musd": 2836.0,
     "pe": 2.9,
     "target_upside_pct": 11.0,
@@ -6670,7 +6670,7 @@
     "sector": "Technology Services",
     "price": 18.73,
     "currency": "USD",
-    "price_eur": 17.26,
+    "price_eur": 17.25,
     "market_cap_musd": 3935.0,
     "pe": 55.0,
     "target_upside_pct": 4.0,
@@ -6875,7 +6875,7 @@
     "sector": "Energy Minerals",
     "price": 21.66,
     "currency": "USD",
-    "price_eur": 19.96,
+    "price_eur": 19.95,
     "market_cap_musd": 18167.0,
     "pe": 11.3,
     "target_upside_pct": 32.0,
@@ -7289,7 +7289,7 @@
     "sector": "Health Technology",
     "price": 9.85,
     "currency": "USD",
-    "price_eur": 9.08,
+    "price_eur": 9.07,
     "market_cap_musd": 586.0,
     "pe": 8.2,
     "target_upside_pct": 134.0,

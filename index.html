@@ -9,7 +9,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <header class="top">
@@ -20,15 +20,19 @@
   <button data-tab="etf" class="on">ETF (PEA)</button>
   <button data-tab="crypto">Crypto</button>
   <button data-tab="stocks">Actions &lt; 20 €</button>
+  <button data-tab="portfolio">Mon portefeuille</button>
   <button data-tab="method">Méthode</button>
 </nav>
 <main id="app">
   <section id="etf" class="tab on"></section>
   <section id="crypto" class="tab"></section>
   <section id="stocks" class="tab"></section>
+  <section id="portfolio" class="tab"></section>
   <section id="method" class="tab"></section>
 </main>
 <footer class="foot muted">Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement. Mise à jour chaque matin vers 8h (heure de Paris).</footer>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=4"></script>
+<script src="pf.js?v=4"></script>
+<script>pfInit()</script>
 </body>
 </html>
