@@ -59,17 +59,26 @@ function pfSummary(t,title){
 function pfKn(a){return {etf:"ETF",crypto:"Crypto (OKX)",stock:"Action"}[a.kind]||a.kind}
 function pfCard(k,a,l){
  if(!l)return `<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div></div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
- return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
+ return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}${l.sector_family?` · ${esc(l.sector_family)}`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
   <div class="reason"><b>Achat : ${esc(l.verdict)}</b></div><div class="sub">${(l.reasons||[]).map(esc).join("<br>")}</div>
   ${pfSell(l.sell)}
   ${l.roles?roles(l.roles,l.kind==="etf"?R:RS):""}${l.checklist?checklist(l):""}${pfPros(l.pros)}</div>`}
+function pfSectors(sc){if(!sc||!(sc.families||[]).length)return "";
+ let h=`<div class="card"><div class="t">Secteurs de ton bloc Trade Republic</div>`;
+ for(const f of sc.families){const pct=f.pct==null?0:Math.max(0,Math.min(100,f.pct));
+  h+=`<div class="secrow"><div class="row"><div>${esc(f.family)} <span class="sub">(${esc((f.tickers||[]).join(", "))})</span></div><div class="right"><b class="${f.over_cap?"warnt":""}">${f.pct==null?"—":fmt(f.pct,0)+" %"}</b></div></div><div class="secbar ${f.over_cap?"over":""}${f.diversified?" div":""}"><i style="width:${pct}%"></i></div></div>`}
+ for(const w of sc.warnings||[])h+=`<div class="reason warnt">${esc(w)}</div>`;
+ const g=sc.screener_greens||[];
+ if(g.length){h+=`<div class="grp">Vertes du radar aujourd'hui</div>`+g.map(x=>`<div class="role"><span>${x.flag?"⚠️":"🟢"}</span><div><b>${esc(x.ticker)}</b> ${esc(x.name||"")} <span class="sub">· ${esc(x.sector_family||"")}</span>${x.flag?`<br><span class="flag">${esc(x.flag)}${x.sector_pct!=null?` (${fmt(x.sector_pct,0)} %)`:""}</span>`:""}</div></div>`).join("")}
+ h+=`<div class="sub" style="margin-top:8px">${esc(sc.note||"")}</div></div>`;
+ return h}
 function pfLines(){const v=PFS.data.verdicts,hs=PFS.data.holdings;const byT={};(v&&v.lines||[]).forEach(l=>byT[l.ticker]=l);
  const agg={};hs.forEach(h=>{const k=h.ticker;const a=agg[k]||(agg[k]={ticker:k,kind:h.kind,name:h.name,q:0,c:0});a.q+=+h.quantity;a.c+=h.quantity*h.price_eur});
  const keys=[...(v&&v.lines||[]).map(l=>l.ticker).filter(k=>agg[k]),...Object.keys(agg).filter(k=>!byT[k])];
  const secs=[{title:"Crypto (OKX)",ok:k=>agg[k]&&agg[k].kind==="crypto"},{title:"Actions + ETF (Trade Republic)",ok:k=>agg[k]&&(agg[k].kind==="stock"||agg[k].kind==="etf")}];
  let h=pfSummary(pfTot(keys.map(k=>pfRowVal(agg[k],byT[k]))),"Tout le portefeuille");
  h+=`<div class="sub" style="margin:6px 4px">${v?"Verdicts du "+new Date(PFS.data.verdicts_at||v.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",dateStyle:"short",timeStyle:"short"})+" (heure de Paris), mêmes règles que le radar.":"Pas encore de verdict : le prochain passage est demain vers 8h."}</div>`;
- for(const s of secs){const ks=keys.filter(s.ok);if(!ks.length)continue;h+=pfSummary(pfTot(ks.map(k=>pfRowVal(agg[k],byT[k]))),s.title);for(const k of ks)h+=pfCard(k,agg[k],byT[k])}
+ for(const s of secs){const ks=keys.filter(s.ok);if(!ks.length)continue;h+=pfSummary(pfTot(ks.map(k=>pfRowVal(agg[k],byT[k]))),s.title);if(s.title.indexOf("Trade Republic")>=0)h+=pfSectors(v&&v.sector_cap);for(const k of ks)h+=pfCard(k,agg[k],byT[k])}
  return h}
 function pfForm(){const e=PFS.edit||{};const today=new Date().toISOString().slice(0,10);
  const total=e.id&&e.quantity&&e.price_eur!=null?(Number(e.quantity)*Number(e.price_eur)):"";
