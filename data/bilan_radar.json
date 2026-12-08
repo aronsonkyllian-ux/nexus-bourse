@@ -108,7 +108,22 @@
    "score": 86,
    "rank": 5,
    "source": "top 5 diversifié (2 max par secteur), 07/12 20:40"
+  },
+  {
+   "ticker": "STNG",
+   "name": "Scorpio Tankers Inc.",
+   "yahoo_symbol": "STNG",
+   "currency": "USD",
+   "first_date": "2026-12-08",
+   "first_time": null,
+   "entry_price": 82.38,
+   "entry_price_eur": 75.81,
+   "cw8_entry_eur": 692.67,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 90,
+   "rank": 3,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-08T13:22:58+01:00"
+ "updated_at": "2026-12-08T23:27:45+01:00"
 }

@@ -1,0 +1,679 @@
+{
+ "title": "Test des règles de vente (papier)",
+ "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
+ "updated_at": "2026-12-08T23:27:45+01:00",
+ "as_of_close": "2026-12-08",
+ "stake_eur_per_pick": 100.0,
+ "rules": {
+  "A": "Règle du radar : acheter à l'entrée, garder ; vendre 1/3 quand la clôture atteint +20 % vs entrée (une seule fois) ; tout vendre quand le verdict de vente du radar est « Tout vendre » (thèse cassée : Piotroski ≤ 3, Altman Z < 1,8 ou qualité au rouge).",
+  "B": "Ta règle +8 % : même entrée ; tout vendre quand la clôture atteint +8 % vs entrée ; tout vendre aussi tout de suite sur « Tout vendre ».",
+  "common": "100 € placés par action et par règle ; le 1 € de frais d'achat est compté en plus, dans le net. Vérification une fois par jour sur la clôture quotidienne (Yahoo), en euros (cours converti au taux EUR/USD du jour). Une position entièrement vendue reste en cash, sans réinvestissement. Dividendes non compris. Frais 1 € par ordre ; impôt 30 % sur les gains réalisés nets de frais de vente, pertes réalisées déduites des gains dans la même règle. « Tout vendre » est vérifié chaque jour à partir du 08/12/2026 (pas d'historique des verdicts avant).",
+  "cw8": "Référence CW8 : 100 € placés dans le CW8 au cours d'entrée CW8 de chaque action du bilan, gardés (1 € de frais d'achat compté dans le net)."
+ },
+ "verdict_dates": {
+  "start": "2026-12-07",
+  "1m": "2027-01-07",
+  "3m": "2027-03-07"
+ },
+ "totals": {
+  "A": {
+   "invested_eur": 900.0,
+   "value_eur": 913.84,
+   "gain_eur": 13.84,
+   "gain_pct": 1.5,
+   "fees_eur": 9.0,
+   "realized_after_fees_eur": 0.0,
+   "tax_eur": 0.0,
+   "net_gain_eur": 4.84,
+   "net_gain_pct": 0.5,
+   "n_sales": 0,
+   "n_open": 9
+  },
+  "B": {
+   "invested_eur": 900.0,
+   "value_eur": 913.84,
+   "gain_eur": 13.84,
+   "gain_pct": 1.5,
+   "fees_eur": 10.0,
+   "realized_after_fees_eur": 8.56,
+   "tax_eur": 2.57,
+   "net_gain_eur": 1.27,
+   "net_gain_pct": 0.1,
+   "n_sales": 1,
+   "n_open": 8
+  },
+  "CW8": {
+   "invested_eur": 900.0,
+   "value_eur": 895.23,
+   "gain_eur": -4.77,
+   "gain_pct": -0.5,
+   "fees_eur": 9.0,
+   "realized_after_fees_eur": 0.0,
+   "tax_eur": 0.0,
+   "net_gain_eur": -13.77,
+   "net_gain_pct": -1.5,
+   "n_sales": 0,
+   "n_open": 9
+  }
+ },
+ "picks": [
+  {
+   "ticker": "ASC",
+   "name": "Ardmore Shipping Corp.",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "11:00",
+   "entry_price": 18.18,
+   "entry_price_eur": 16.75,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 17.91,
+   "pct_vs_entry": 6.9,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "TradingView, recherche directe (hors univers liquide du jour ; étape 1, sans le critère dilution)",
+    "piotroski": 8,
+    "altman": 6.52747263993288,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "TradingView, recherche directe (hors univers liquide du jour ; étape 1, sans le critère dilution)",
+     "piotroski": 8,
+     "altman": 6.52747263993288,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 106.91,
+    "cash_eur": 0.0,
+    "value_eur": 106.91,
+    "gain_eur": 6.91,
+    "gain_pct": 6.9,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 106.91,
+    "cash_eur": 0.0,
+    "value_eur": 106.91,
+    "gain_eur": 6.91,
+    "gain_pct": 6.9,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 701.87,
+    "now_eur": 692.67,
+    "value_eur": 98.69,
+    "gain_eur": -1.31,
+    "gain_pct": -1.3
+   }
+  },
+  {
+   "ticker": "LPG",
+   "name": "Dorian LPG Ltd.",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "14:59",
+   "entry_price": 46.42,
+   "entry_price_eur": 42.69,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 47.2,
+   "pct_vs_entry": 10.6,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 7.0,
+    "altman": 4.16,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 4.16,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 110.56,
+    "cash_eur": 0.0,
+    "value_eur": 110.56,
+    "gain_eur": 10.56,
+    "gain_pct": 10.6,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "vendue",
+    "remaining_frac": 0.0,
+    "open_value_eur": 0.0,
+    "cash_eur": 110.56,
+    "value_eur": 110.56,
+    "gain_eur": 10.56,
+    "gain_pct": 10.6,
+    "realized_gain_eur": 10.56,
+    "realized_after_fees_eur": 8.56,
+    "fees_eur": 2.0,
+    "n_sales": 1,
+    "sales": [
+     {
+      "date": "2026-12-08",
+      "reason": "+8 % atteint : tout vendre",
+      "fraction": 1.0,
+      "fraction_label": "tout",
+      "close_eur": 47.2,
+      "pct_vs_entry": 10.6,
+      "proceeds_eur": 110.56,
+      "cost_eur": 100.0,
+      "gain_eur": 10.56,
+      "gain_after_fees_eur": 8.56,
+      "fee_eur": 2.0
+     }
+    ]
+   },
+   "CW8": {
+    "entry_eur": 697.04,
+    "now_eur": 692.67,
+    "value_eur": 99.37,
+    "gain_eur": -0.63,
+    "gain_pct": -0.6
+   }
+  },
+  {
+   "ticker": "VLO",
+   "name": "Valero Energy Corporation",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "14:59",
+   "entry_price": 356.38,
+   "entry_price_eur": 327.77,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 318.56,
+   "pct_vs_entry": -2.8,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 9.0,
+    "altman": 6.38,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 9.0,
+     "altman": 6.38,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 97.19,
+    "cash_eur": 0.0,
+    "value_eur": 97.19,
+    "gain_eur": -2.81,
+    "gain_pct": -2.8,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 97.19,
+    "cash_eur": 0.0,
+    "value_eur": 97.19,
+    "gain_eur": -2.81,
+    "gain_pct": -2.8,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 697.04,
+    "now_eur": 692.67,
+    "value_eur": 99.37,
+    "gain_eur": -0.63,
+    "gain_pct": -0.6
+   }
+  },
+  {
+   "ticker": "NUE",
+   "name": "Nucor Corporation",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "14:59",
+   "entry_price": 274.16,
+   "entry_price_eur": 252.15,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 242.71,
+   "pct_vs_entry": -3.7,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 8.0,
+    "altman": 5.25,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 5.25,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 96.26,
+    "cash_eur": 0.0,
+    "value_eur": 96.26,
+    "gain_eur": -3.74,
+    "gain_pct": -3.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 96.26,
+    "cash_eur": 0.0,
+    "value_eur": 96.26,
+    "gain_eur": -3.74,
+    "gain_pct": -3.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 697.04,
+    "now_eur": 692.67,
+    "value_eur": 99.37,
+    "gain_eur": -0.63,
+    "gain_pct": -0.6
+   }
+  },
+  {
+   "ticker": "TNK",
+   "name": "Teekay Tankers Ltd Class A",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "14:59",
+   "entry_price": 90.4,
+   "entry_price_eur": 83.14,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 87.05,
+   "pct_vs_entry": 4.7,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 7.0,
+    "altman": 10.81,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 10.81,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 104.7,
+    "cash_eur": 0.0,
+    "value_eur": 104.7,
+    "gain_eur": 4.7,
+    "gain_pct": 4.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 104.7,
+    "cash_eur": 0.0,
+    "value_eur": 104.7,
+    "gain_eur": 4.7,
+    "gain_pct": 4.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 697.04,
+    "now_eur": 692.67,
+    "value_eur": 99.37,
+    "gain_eur": -0.63,
+    "gain_pct": -0.6
+   }
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum Corporation",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "14:59",
+   "entry_price": 376.21,
+   "entry_price_eur": 346.0,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 333.19,
+   "pct_vs_entry": -3.7,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+    "piotroski": 9,
+    "altman": 4.16520298389415,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+     "piotroski": 9,
+     "altman": 4.16520298389415,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 96.3,
+    "cash_eur": 0.0,
+    "value_eur": 96.3,
+    "gain_eur": -3.7,
+    "gain_pct": -3.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 96.3,
+    "cash_eur": 0.0,
+    "value_eur": 96.3,
+    "gain_eur": -3.7,
+    "gain_pct": -3.7,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 697.04,
+    "now_eur": 692.67,
+    "value_eur": 99.37,
+    "gain_eur": -0.63,
+    "gain_pct": -0.6
+   }
+  },
+  {
+   "ticker": "SIG",
+   "name": "Signet Jewelers Limited",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "20:40",
+   "entry_price": 101.91,
+   "entry_price_eur": 93.75,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 94.98,
+   "pct_vs_entry": 1.3,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 7.0,
+    "altman": 3.43,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 3.43,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 101.32,
+    "cash_eur": 0.0,
+    "value_eur": 101.32,
+    "gain_eur": 1.32,
+    "gain_pct": 1.3,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 101.32,
+    "cash_eur": 0.0,
+    "value_eur": 101.32,
+    "gain_eur": 1.32,
+    "gain_pct": 1.3,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 693.81,
+    "now_eur": 692.67,
+    "value_eur": 99.84,
+    "gain_eur": -0.16,
+    "gain_pct": -0.2
+   }
+  },
+  {
+   "ticker": "DFIN",
+   "name": "Donnelley Financial Solutions, Inc.",
+   "currency": "USD",
+   "first_date": "2026-12-07",
+   "first_time": "20:40",
+   "entry_price": 64.62,
+   "entry_price_eur": 59.45,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 59.81,
+   "pct_vs_entry": 0.6,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 8.0,
+    "altman": 4.67,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 4.67,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 100.61,
+    "cash_eur": 0.0,
+    "value_eur": 100.61,
+    "gain_eur": 0.61,
+    "gain_pct": 0.6,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 100.61,
+    "cash_eur": 0.0,
+    "value_eur": 100.61,
+    "gain_eur": 0.61,
+    "gain_pct": 0.6,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 693.81,
+    "now_eur": 692.67,
+    "value_eur": 99.84,
+    "gain_eur": -0.16,
+    "gain_pct": -0.2
+   }
+  },
+  {
+   "ticker": "STNG",
+   "name": "Scorpio Tankers Inc.",
+   "currency": "USD",
+   "first_date": "2026-12-08",
+   "first_time": null,
+   "entry_price": 82.38,
+   "entry_price_eur": 75.81,
+   "last_close_date": "2026-12-08",
+   "last_close_eur": 75.81,
+   "pct_vs_entry": -0.0,
+   "radar_sell_today": {
+    "known": true,
+    "sell_all": false,
+    "source": "liste publique du jour (dossier complet)",
+    "piotroski": 8.0,
+    "altman": 4.94,
+    "quality": "green",
+    "reasons": []
+   },
+   "radar_sell_history": {
+    "2026-12-08": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 4.94,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-08T23:27:45+01:00"
+    }
+   },
+   "A": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 99.99,
+    "cash_eur": 0.0,
+    "value_eur": 99.99,
+    "gain_eur": -0.01,
+    "gain_pct": -0.0,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "B": {
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 99.99,
+    "cash_eur": 0.0,
+    "value_eur": 99.99,
+    "gain_eur": -0.01,
+    "gain_pct": -0.0,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
+   },
+   "CW8": {
+    "entry_eur": 692.67,
+    "now_eur": 692.67,
+    "value_eur": 100.0,
+    "gain_eur": -0.0,
+    "gain_pct": -0.0
+   }
+  }
+ ],
+ "summary": "Test des règles de vente (papier) : A « Règle du radar » +13,84 € brut (+4,84 € net) ; B « Ta règle +8 % » +13,84 € brut (+1,27 € net) ; CW8 −4,77 € brut — sur 9 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+}

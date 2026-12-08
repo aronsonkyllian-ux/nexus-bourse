@@ -44,7 +44,7 @@ function checklist(x){if(!x.checklist)return "";let h=`<div class="roles"><div c
  for(const g of Object.keys(GRP)){const l=x.checklist[g];if(!l||!l.length)continue;h+=`<div class="grp">${GRP[g]}</div>`+l.map(i=>`<div class="role"><span>${ICON[i.status]||"❔"}</span><div>${esc(i.label)}${i.value?` — <b>${esc(i.value)}</b>`:""} <span class="sub">(${esc(i.investor)})</span></div></div>`).join("")}
  return h+"</div>"}
 function stocks(d){const s=d.stocks;if(!s.available)return `<div class="card warn">Le filtre d'actions n'a pas répondu aujourd'hui.</div>`;
- let h=bilan(d.bilan_radar)+`<div class="card"><div class="sub">${esc(s.rules)} ${s.screened} actions passent le filtre aujourd'hui.</div><div class="sub" style="margin-top:6px">Pas de limite de prix par part : Trade Republic permet d'acheter des fractions. Disponibilité : probable pour ces grandes bourses, à vérifier dans l'appli. Vert = à étudier, petite ligne de 5 % max du budget. Ce n'est pas un ordre d'achat.</div></div>`+count(s.items);
+ let h=bilan(d.bilan_radar)+comparatif(d.comparatif_regles)+`<div class="card"><div class="sub">${esc(s.rules)} ${s.screened} actions passent le filtre aujourd'hui.</div><div class="sub" style="margin-top:6px">Pas de limite de prix par part : Trade Republic permet d'acheter des fractions. Disponibilité : probable pour ces grandes bourses, à vérifier dans l'appli. Vert = à étudier, petite ligne de 5 % max du budget. Ce n'est pas un ordre d'achat.</div></div>`+count(s.items);
  for(const x of s.items){h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(x.light)}<div><div class="t">${esc(x.ticker)} · ${esc(x.name)}</div><div class="sub">${esc(x.zone)} · ${esc(x.exchange)} · ${esc(x.sector_family||x.sector||"sans secteur")}</div></div><div class="right"><div class="big">${fmt(x.price,2)}</div><div class="sub">${esc(x.currency||"")} / part${x.currency&&x.currency!=="EUR"?` ≈ ${fmt(x.price_eur,2)} €`:""}</div></div></div>
  ${isinHtml(x.isin,true)}
  <div class="sub">PER ${fmt(x.pe)} · objectif analystes ${x.target_upside_pct==null?"—":(x.target_upside_pct>0?"+":"")+fmt(x.target_upside_pct,0)+" %"} · 3 mois ${fmt(x.perf_3m)} % · 12 mois ${fmt(x.perf_12m)} % · cap. ${fmt(x.market_cap_musd,0)} M$</div>
@@ -81,3 +81,48 @@ fetch("data/radar.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then
  document.getElementById("etf").innerHTML=etf(d);document.getElementById("crypto").innerHTML=crypto(d);document.getElementById("stocks").innerHTML=stocks(d);document.getElementById("method").innerHTML=method(d);
 }).catch(e=>{document.getElementById("updated").textContent="Données indisponibles ("+e+")"});
 if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+
+// Test des règles de vente (papier) : A « Règle du radar » (1/3 à +20 %) vs B « Ta règle +8 % », mêmes actions que le Bilan du radar.
+const eurS=v=>v==null?"—":(v>0?"+":v<0?"−":"")+Number(Math.abs(v)).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
+const dfr=s=>{if(!s)return "—";const [y,m,d]=String(s).slice(0,10).split("-");return `${d}/${m}/${y}`};
+function cmpCard(k,t,title,sub){t=t||{};
+ return `<div class="cmpcard ${k}"><div class="t">${title}</div><div class="sub">${sub}</div>
+ <div class="cmpbig ${pcCls(t.gain_eur)}">${eurS(t.gain_eur)}</div><div class="sub">gain brut ${_frp(t.gain_pct)}</div>
+ <div class="cmprow"><span>Net après frais et impôt</span><b class="${pcCls(t.net_gain_eur)}">${eurS(t.net_gain_eur)} (${_frp(t.net_gain_pct)})</b></div>
+ <div class="cmprow"><span>Investi</span><b>${eur2(t.invested_eur)}</b></div>
+ <div class="cmprow"><span>Valeur actuelle</span><b>${eur2(t.value_eur)}</b></div>
+ <div class="cmprow"><span>Frais (1 €/ordre)</span><b>${eur2(t.fees_eur)}</b></div>
+ <div class="cmprow"><span>Impôt 30 % (gains réalisés)</span><b>${eur2(t.tax_eur)}</b></div>
+ <div class="cmprow"><span>Ventes</span><b>${t.n_sales??"—"}</b></div>
+ <div class="cmprow"><span>Encore ouvertes</span><b>${t.n_open??"—"}</b></div></div>`}
+function _frp(v){return v==null?"—":(v>0?"+":v<0?"−":"")+fmt(Math.abs(v),1)+" %"}
+function stPill(r){if(!r)return "—";const c=r.status==="vendue"?"sold":r.status==="vendue 1/3"?"part":"open";
+ const rg=r.n_sales?`<br><span class="sub">gain réalisé ${eurS(r.realized_gain_eur)}</span>`:"";
+ return `<span class="st ${c}">${esc(r.status)}</span>${rg}`}
+function comparatif(c){if(!c||!(c.picks||[]).length)return "";
+ const T=c.totals||{},V=c.verdict_dates||{},R=c.rules||{};
+ let h=`<h2>Test des règles de vente (papier)</h2><div class="card">
+ <div class="flag">📝 ${esc(c.paper_note||"Ce n'est pas de l'argent réel.")}</div>
+ <div class="sub" style="margin-top:6px">On compare deux façons de vendre, sur les mêmes actions que le Bilan du radar, avec 100 € par action dans chaque règle. On regarde une fois par jour le cours de clôture.</div>
+ <div class="cmpgrid" style="margin-top:10px">${cmpCard("A",T.A,"A · Règle du radar","Garder ; vendre 1/3 à +20 % ; tout vendre si le radar dit « Tout vendre »")}${cmpCard("B",T.B,"B · Ta règle +8 %","Tout vendre à +8 % ; tout vendre aussi si le radar dit « Tout vendre »")}</div>
+ <div class="cmpref">📌 Référence CW8 (même argent, mêmes dates, gardé) : <b class="${pcCls((T.CW8||{}).gain_eur)}">${eurS((T.CW8||{}).gain_eur)}</b> brut (${_frp((T.CW8||{}).gain_pct)}) · net après frais <b class="${pcCls((T.CW8||{}).net_gain_eur)}">${eurS((T.CW8||{}).net_gain_eur)}</b></div>
+ <div class="reason"><b>⏳ Verdict dans 3 mois (vers le ${dfr(V["3m"])})</b> <span class="sub">· 1 mois d'historique à partir du ${dfr(V["1m"])}</span></div>
+ <div class="sub">Clôture utilisée : ${dfr(c.as_of_close)}</div></div>`;
+ h+=`<div class="card"><div class="t">Action par action</div><div class="tblwrap"><table class="cmp"><thead><tr><th>Action</th><th>Entrée</th><th>Depuis</th><th>A · radar</th><th>B · +8 %</th></tr></thead><tbody>`;
+ for(const p of c.picks){
+  h+=`<tr><td><b>${esc(p.ticker)}</b><br><span class="sub">${esc((p.name||"").replace(/[,\s]+(Corp\.?|Corporation|Ltd\.?|Limited|Inc\.?|plc|S\.A\.|SE|AG|NV)(\s.*)?$/i,""))}</span></td>
+  <td>${dfr(p.first_date)}<br><span class="sub">${eur2(p.entry_price_eur)}</span></td>
+  <td class="${pcCls(p.pct_vs_entry)}">${_frp(p.pct_vs_entry)}</td>
+  <td>${stPill(p.A)}</td><td>${stPill(p.B)}</td></tr>`}
+ h+=`</tbody></table></div>`;
+ const sold=[];
+ for(const p of c.picks){for(const k of ["A","B"]){for(const s of ((p[k]||{}).sales||[])){sold.push(`${esc(p.ticker)} (${k}) : ${esc(s.reason)} le ${dfr(s.date)}, clôture ${_frp(s.pct_vs_entry)} vs entrée`)}}}
+ h+=sold.length?`<div class="sub" style="margin-top:6px">Ventes simulées : ${sold.join(" · ")}</div>`:`<div class="sub" style="margin-top:6px">Aucune vente simulée pour l'instant.</div>`;
+ const tv=[...new Set(c.picks.filter(p=>p.radar_sell_today&&p.radar_sell_today.sell_all).map(p=>p.ticker))];
+ const unk=c.picks.filter(p=>!(p.radar_sell_today&&p.radar_sell_today.known)).map(p=>p.ticker);
+ h+=`<div class="sub" style="margin-top:4px">Verdict « Tout vendre » du radar aujourd'hui : ${tv.length?tv.join(", "):"aucune action"}.${unk.length?` Non vérifiable aujourd'hui : ${unk.join(", ")}.`:""}</div></div>`;
+ h+=`<div class="card"><details><summary class="t">Comment ça marche</summary>
+ <div class="role">•<div><b>A</b> : ${esc(R.A||"")}</div></div><div class="role">•<div><b>B</b> : ${esc(R.B||"")}</div></div>
+ <div class="role">•<div>${esc(R.common||"")}</div></div><div class="role">•<div>${esc(R.cw8||"")}</div></div>
+ <div class="sub" style="margin-top:6px">Si le cours dépasse le seuil entre deux clôtures, on vend au cours de clôture du jour (pas pile à +8 % ou +20 %). Papier, information seulement : ce n'est pas un conseil en investissement.</div></details></div>`;
+ return h}
