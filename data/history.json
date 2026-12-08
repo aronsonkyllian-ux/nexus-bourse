@@ -15,5 +15,22 @@
    "SIG",
    "DFIN"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "etfs": {
+   "CW8.PA": "buy"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "NUE",
+   "LPG",
+   "VLO",
+   "SIG",
+   "DFIN"
+  ]
  }
 ]
