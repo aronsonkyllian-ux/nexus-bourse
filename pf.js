@@ -60,6 +60,7 @@ function pfKn(a){return {etf:"ETF",crypto:"Crypto (OKX)",stock:"Action"}[a.kind]
 function pfCard(k,a,l){
  if(!l)return `<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div></div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
  return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}${l.sector_family?` · ${esc(l.sector_family)}`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
+  ${l.kind!=="crypto"&&typeof isinHtml==="function"?isinHtml(l.isin,true):""}
   <div class="reason"><b>Achat : ${esc(l.verdict)}</b></div><div class="sub">${(l.reasons||[]).map(esc).join("<br>")}</div>
   ${pfSell(l.sell)}
   ${l.roles?roles(l.roles,l.kind==="etf"?R:RS):""}${l.checklist?checklist(l):""}${pfPros(l.pros)}</div>`}
@@ -69,7 +70,7 @@ function pfSectors(sc){if(!sc||!(sc.families||[]).length)return "";
   h+=`<div class="secrow"><div class="row"><div>${esc(f.family)} <span class="sub">(${esc((f.tickers||[]).join(", "))})</span></div><div class="right"><b class="${f.over_cap?"warnt":""}">${f.pct==null?"—":fmt(f.pct,0)+" %"}</b></div></div><div class="secbar ${f.over_cap?"over":""}${f.diversified?" div":""}"><i style="width:${pct}%"></i></div></div>`}
  for(const w of sc.warnings||[])h+=`<div class="reason warnt">${esc(w)}</div>`;
  const g=sc.screener_greens||[];
- if(g.length){h+=`<div class="grp">Vertes du radar aujourd'hui</div>`+g.map(x=>`<div class="role"><span>${x.flag?"⚠️":"🟢"}</span><div><b>${esc(x.ticker)}</b> ${esc(x.name||"")} <span class="sub">· ${esc(x.sector_family||"")}</span>${x.flag?`<br><span class="flag">${esc(x.flag)}${x.sector_pct!=null?` (${fmt(x.sector_pct,0)} %)`:""}</span>`:""}</div></div>`).join("")}
+ if(g.length){h+=`<div class="grp">Vertes du radar aujourd'hui</div>`+g.map(x=>`<div class="role"><span>${x.flag?"⚠️":"🟢"}</span><div><b>${esc(x.ticker)}</b> ${esc(x.name||"")} <span class="sub">· ${esc(x.sector_family||"")}</span>${x.isin&&typeof isinHtml==="function"?`<br>${isinHtml(x.isin,false)}`:""}${x.flag?`<br><span class="flag">${esc(x.flag)}${x.sector_pct!=null?` (${fmt(x.sector_pct,0)} %)`:""}</span>`:""}</div></div>`).join("")}
  h+=`<div class="sub" style="margin-top:8px">${esc(sc.note||"")}</div></div>`;
  return h}
 function pfLines(){const v=PFS.data.verdicts,hs=PFS.data.holdings;const byT={};(v&&v.lines||[]).forEach(l=>byT[l.ticker]=l);

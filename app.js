@@ -6,6 +6,15 @@ const ICON={pass:"✅",fail:"❌",unknown:"❔",na:"➖"};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=(v,d=1)=>v==null?"—":Number(v).toLocaleString("fr-FR",{maximumFractionDigits:d});
 const dot=l=>`<span class="dot ${esc(l||"unknown")}"></span>`;
+// Code ISIN + bouton « Copier » (pour retrouver le titre dans la recherche Trade Republic). Sans ISIN validé : rien d'inventé.
+function isinHtml(isin,missing){if(isin)return `<span class="isinrow"><span class="isinlbl">ISIN :</span> <span class="isincode">${esc(isin)}</span><button type="button" class="copybtn" data-copy="${esc(isin)}" aria-label="Copier l'ISIN ${esc(isin)}">📋 Copier</button></span>`;
+ return missing?`<span class="isinrow none">ISIN introuvable – cherche le nom</span>`:""}
+function copyFallback(t){const a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.top="0";a.style.left="0";a.style.opacity="0";document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);let ok=false;try{ok=document.execCommand("copy")}catch(e){}a.remove();return ok}
+function copyText(t){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(t).then(()=>true,()=>copyFallback(t));return Promise.resolve(copyFallback(t))}
+document.addEventListener("click",ev=>{const b=ev.target.closest&&ev.target.closest(".copybtn");if(!b)return;
+ ev.preventDefault();ev.stopPropagation();
+ copyText(b.dataset.copy||"").then(ok=>{const old=b.dataset.label||b.textContent;b.dataset.label=old;b.textContent=ok?"Copié ✓":"Copie impossible";b.classList.toggle("done",ok);
+  clearTimeout(b._t);b._t=setTimeout(()=>{b.textContent=old;b.classList.remove("done")},1800)})},true);
 function roles(rs,RR){RR=RR||R;return `<div class="roles">${Object.keys(RR).filter(k=>rs&&rs[k]).map(k=>`<div class="role">${dot(rs[k].light)}<div><b>${RR[k]}</b> : ${esc(rs[k].text)}${rs[k].source?` <span class="sub">(${esc(rs[k].source)})</span>`:""}</div></div>`).join("")}</div>`}
 
 function prosView(p){if(!p)return "";
@@ -23,7 +32,7 @@ function count(items,keys){keys=keys||["green","orange","red"];const c={};(items
  return `<div class="summary">${keys.map(k=>`<div class="card"><div class="row" style="justify-content:center">${dot(k)}<span class="big">${c[k]||0}</span></div><div class="sub">${L[k]||k}</div></div>`).join("")}</div>`}
 function etf(d){const shown=(d.etfs||[]).filter(e=>e.show!==false);
  let h=`<h2>Quand acheter le CW8</h2><div class="card"><div class="sub">Le CW8 contient déjà ~1 500 grandes entreprises du monde (USA, Nasdaq, Europe…) : un seul ETF suffit.</div><div class="sub" style="margin-top:6px">${esc((d.dca&&d.dca.note)||"")}</div></div>`;
- for(const e of shown){h+=`<div class="card open"><div class="row">${dot(e.light)}<div><div class="t">${esc(e.signal_label||L[e.light]||e.name)}</div><div class="sub">${esc(e.name)} · ${esc(e.ticker)} · ISIN ${esc(e.isin||"")}${e.ter!=null?` · frais ${fmt(e.ter,2)} %/an`:""}</div></div><div class="right"><div class="big">${fmt(e.price,2)}</div><div class="sub">${esc(e.currency||"EUR")}</div></div></div>
+ for(const e of shown){h+=`<div class="card open"><div class="row">${dot(e.light)}<div><div class="t">${esc(e.signal_label||L[e.light]||e.name)}</div><div class="sub">${esc(e.name)} · ${esc(e.ticker)}${e.ter!=null?` · frais ${fmt(e.ter,2)} %/an`:""}</div>${isinHtml(e.isin,true)}</div><div class="right"><div class="big">${fmt(e.price,2)}</div><div class="sub">${esc(e.currency||"EUR")}</div></div></div>
  ${spark(e.spark)}<div class="sub">3 mois ${fmt(e.from_3m_high)} % sous le plus haut · 12 mois ${fmt(e.perf_12m)} % · ${fmt(e.from_52w_high)} % sous le plus haut 52 sem.${e.last_signal?` · dernier signal le ${new Date(e.last_signal).toLocaleDateString("fr-FR")}`:""}</div>
  <div class="reason">${esc(e.reason)}</div><div><span class="pill">Réplication : ${esc(e.replication)}</span><span class="pill">PEA : ${esc(e.pea)}</span><span class="pill">Trade Republic</span></div>${roles(e.roles)}${prosView(e.pros)}</div>`}
  return h}
@@ -37,6 +46,7 @@ function checklist(x){if(!x.checklist)return "";let h=`<div class="roles"><div c
 function stocks(d){const s=d.stocks;if(!s.available)return `<div class="card warn">Le filtre d'actions n'a pas répondu aujourd'hui.</div>`;
  let h=bilan(d.bilan_radar)+`<div class="card"><div class="sub">${esc(s.rules)} ${s.screened} actions passent le filtre aujourd'hui.</div><div class="sub" style="margin-top:6px">Pas de limite de prix par part : Trade Republic permet d'acheter des fractions. Disponibilité : probable pour ces grandes bourses, à vérifier dans l'appli. Vert = à étudier, petite ligne de 5 % max du budget. Ce n'est pas un ordre d'achat.</div></div>`+count(s.items);
  for(const x of s.items){h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(x.light)}<div><div class="t">${esc(x.ticker)} · ${esc(x.name)}</div><div class="sub">${esc(x.zone)} · ${esc(x.exchange)} · ${esc(x.sector_family||x.sector||"sans secteur")}</div></div><div class="right"><div class="big">${fmt(x.price,2)}</div><div class="sub">${esc(x.currency||"")} / part${x.currency&&x.currency!=="EUR"?` ≈ ${fmt(x.price_eur,2)} €`:""}</div></div></div>
+ ${isinHtml(x.isin,true)}
  <div class="sub">PER ${fmt(x.pe)} · objectif analystes ${x.target_upside_pct==null?"—":(x.target_upside_pct>0?"+":"")+fmt(x.target_upside_pct,0)+" %"} · 3 mois ${fmt(x.perf_3m)} % · 12 mois ${fmt(x.perf_12m)} % · cap. ${fmt(x.market_cap_musd,0)} M$</div>
  <div class="reason">${esc(x.reason)}</div><div><span class="pill">${esc(x.account)}</span><span class="pill">Trade Republic : ${esc(x.trade_republic)}</span><a class="pill" href="${esc(x.tv)}" target="_blank" rel="noopener">Graphique</a></div>${roles(x.roles,RS)}${checklist(x)}${x.pros?prosView(x.pros):""}</div>`}
  h+=watch(s);return h}
@@ -49,7 +59,7 @@ function bilan(b){if(!b||!(b.picks||[]).length)return "";
  let h=`<h2>Bilan du radar</h2><div class="card"><div class="sub">${esc(b.note||"")}</div><div class="reason"><b>${esc(b.summary||"")}</b></div>
  <div class="summary" style="margin-top:8px"><div class="card"><div class="sub">Moyenne des choix</div><b class="${pcCls(st.avg_stock_pct)}">${pc(st.avg_stock_pct)}</b></div><div class="card"><div class="sub">CW8 même période</div><b class="${pcCls(st.avg_cw8_pct)}">${pc(st.avg_cw8_pct)}</b></div><div class="card"><div class="sub">Choix qui battent le CW8</div><b>${st.beat_cw8_pct==null?"—":fmt(st.beat_cw8_pct,0)+" %"}</b></div></div></div>`;
  for(const p of b.picks){const s=p.since||{},H=p.horizons||{};
-  h+=`<div class="card"><div class="row"><div><div class="t">${esc(p.ticker)} · ${esc(p.name||"")}</div><div class="sub">Entrée le ${new Date(p.first_date).toLocaleDateString("fr-FR")} · ${fmt(p.entry_price,2)} ${esc(p.currency||"")}${p.entry_price_eur!=null&&p.currency!=="EUR"?` ≈ ${eur2(p.entry_price_eur)}`:""}${p.sector_family?` · ${esc(p.sector_family)}`:""}</div></div><div class="right"><div class="big ${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</div><div class="sub">CW8 ${pc(s.cw8_pct)}</div></div></div>
+  h+=`<div class="card"><div class="row"><div><div class="t">${esc(p.ticker)} · ${esc(p.name||"")}</div>${isinHtml(p.isin,true)}<div class="sub">Entrée le ${new Date(p.first_date).toLocaleDateString("fr-FR")} · ${fmt(p.entry_price,2)} ${esc(p.currency||"")}${p.entry_price_eur!=null&&p.currency!=="EUR"?` ≈ ${eur2(p.entry_price_eur)}`:""}${p.sector_family?` · ${esc(p.sector_family)}`:""}</div></div><div class="right"><div class="big ${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</div><div class="sub">CW8 ${pc(s.cw8_pct)}</div></div></div>
   <div class="sub" style="margin-top:6px">Depuis l'entrée : action <b class="${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</b> · CW8 <b class="${pcCls(s.cw8_pct)}">${pc(s.cw8_pct)}</b>${s.diff_pts!=null?` · écart ${s.diff_pts>0?"+":""}${fmt(s.diff_pts,1)} pts`:""}</div>
   <div class="hz"><div><span class="sub">à 1 mois</span><br>${hz(H["1m"])}</div><div><span class="sub">à 3 mois</span><br>${hz(H["3m"])}</div><div><span class="sub">à 6 mois</span><br>${hz(H["6m"])}</div></div></div>`}
  return h}

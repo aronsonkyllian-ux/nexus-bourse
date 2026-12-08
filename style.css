@@ -45,3 +45,9 @@ svg.spark{width:100%;height:42px;margin-top:6px}
 .secrow{margin:8px 0}.secbar{height:8px;background:#21262d;border-radius:6px;overflow:hidden;margin-top:4px}
 .secbar>i{display:block;height:100%;background:var(--acc)}.secbar.over>i{background:var(--o)}.secbar.div>i{background:var(--u)}
 .flag{display:inline-block;border:1px solid var(--o);color:var(--o);border-radius:999px;padding:1px 8px;font-size:12px;margin-top:4px}
+
+.isinrow{display:inline-flex;align-items:center;flex-wrap:wrap;gap:4px 6px;margin-top:4px;font-size:13px;color:var(--mut)}
+.isinrow.none{font-style:italic}
+.isincode{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;font-weight:650;letter-spacing:.04em;color:var(--txt);user-select:all;-webkit-user-select:all}
+.copybtn{background:#21262d;color:var(--acc);border:1px solid var(--line);border-radius:8px;padding:3px 9px;font-size:12.5px;line-height:1.3;cursor:pointer;touch-action:manipulation}
+.copybtn.done{color:var(--g);border-color:var(--g)}
