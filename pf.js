@@ -73,11 +73,17 @@ function pfSectors(sc){if(!sc||!(sc.families||[]).length)return "";
  if(g.length){h+=`<div class="grp">Vertes du radar aujourd'hui</div>`+g.map(x=>`<div class="role"><span>${x.flag?"⚠️":"🟢"}</span><div><b>${esc(x.ticker)}</b> ${esc(x.name||"")} <span class="sub">· ${esc(x.sector_family||"")}</span>${x.isin&&typeof isinHtml==="function"?`<br>${isinHtml(x.isin,false)}`:""}${x.flag?`<br><span class="flag">${esc(x.flag)}${x.sector_pct!=null?` (${fmt(x.sector_pct,0)} %)`:""}</span>`:""}</div></div>`).join("")}
  h+=`<div class="sub" style="margin-top:8px">${esc(sc.note||"")}</div></div>`;
  return h}
+function pfIsIntel(k,a,l){const tk=String((a&&a.ticker)||(l&&l.ticker)||k||"").toUpperCase().split(":").pop().split(".")[0];
+ const nm=String((a&&a.name)||"")+" "+String((l&&l.name)||"");
+ return tk==="INTC"||/\bintel\b/i.test(nm)}
 function pfLines(){const v=PFS.data.verdicts,hs=PFS.data.holdings;const byT={};(v&&v.lines||[]).forEach(l=>byT[l.ticker]=l);
  const agg={};hs.forEach(h=>{const k=h.ticker;const a=agg[k]||(agg[k]={ticker:k,kind:h.kind,name:h.name,q:0,c:0});a.q+=+h.quantity;a.c+=h.quantity*h.price_eur});
  const keys=[...(v&&v.lines||[]).map(l=>l.ticker).filter(k=>agg[k]),...Object.keys(agg).filter(k=>!byT[k])];
  const secs=[{title:"Crypto (OKX)",ok:k=>agg[k]&&agg[k].kind==="crypto"},{title:"Actions + ETF (Trade Republic)",ok:k=>agg[k]&&(agg[k].kind==="stock"||agg[k].kind==="etf")}];
- let h=pfSummary(pfTot(keys.map(k=>pfRowVal(agg[k],byT[k]))),"Tout le portefeuille");
+ // En-tête : solde Trade Republic (actions + ETF) hors Intel (cadeau, bloqué jusqu’en mars 2027) et hors crypto (OKX).
+ const headKeys=keys.filter(k=>secs[1].ok(k)&&!pfIsIntel(k,agg[k],byT[k]));
+ let h=pfSummary(pfTot(headKeys.map(k=>pfRowVal(agg[k],byT[k]))),"Solde Trade Republic (hors Intel et hors crypto)");
+ h+='<div class="sub" style="margin:6px 4px">Valeur actuelle de tes actions et ETF sur Trade Republic, hors Intel (cadeau, bloqué jusqu’en mars 2027) et hors crypto (OKX). Intel et la crypto restent affichés plus bas.</div>';
  h+=`<div class="sub" style="margin:6px 4px">${v?"Verdicts du "+new Date(PFS.data.verdicts_at||v.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",dateStyle:"short",timeStyle:"short"})+" (heure de Paris), mêmes règles que le radar.":"Pas encore de verdict : le prochain passage est demain vers 8h."}</div>`;
  for(const s of secs){const ks=keys.filter(s.ok);if(!ks.length)continue;h+=pfSummary(pfTot(ks.map(k=>pfRowVal(agg[k],byT[k]))),s.title);if(s.title.indexOf("Trade Republic")>=0)h+=pfSectors(v&&v.sector_cap);for(const k of ks)h+=pfCard(k,agg[k],byT[k])}
  return h}

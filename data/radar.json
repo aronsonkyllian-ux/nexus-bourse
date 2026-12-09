@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-08T23:27:45+01:00",
+ "updated_at": "2026-12-09T01:49:50+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -14,9 +14,9 @@
    "last": 21.83,
    "chg5d": 13.3
   },
-  "eurusd": 1.0867,
+  "eurusd": 1.0862,
   "fng_crypto": {
-   "value": 7,
+   "value": 5,
    "label": "Extreme Fear"
   }
  },
@@ -33,17 +33,18 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA ou compte-titres) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 692.67,
+   "price": 693.81,
    "currency": "EUR",
-   "sma50": 703.29,
-   "sma200": 671.88,
-   "perf_1m": -0.8,
-   "perf_3m": 1.5,
-   "perf_12m": 14.5,
-   "perf_5d": -1.9,
-   "from_52w_high": -3.7,
-   "from_3m_high": -3.7,
+   "sma50": 703.42,
+   "sma200": 671.52,
+   "perf_1m": 0.2,
+   "perf_3m": 1.2,
+   "perf_12m": 14.2,
+   "perf_5d": -0.8,
+   "from_52w_high": -3.5,
+   "from_3m_high": -3.5,
    "spark": [
+    657.86,
     657.4,
     658.04,
     668.46,
@@ -172,14 +173,13 @@
     708.86,
     711.2,
     703.91,
-    693.81,
-    692.67
+    693.81
    ],
    "signal": "buy",
    "signal_label": "🟢 Acheter",
    "last_signal": "2026-12-04",
    "last_signal_kind": "buy",
-   "days_since_signal": 4,
+   "days_since_signal": 3,
    "signal_history": [
     {
      "date": "2025-04-28",
@@ -238,7 +238,7 @@
     },
     "valeur": {
      "light": "green",
-     "text": "petite baisse : -3.7 % sous le plus haut 3 mois",
+     "text": "petite baisse : -3.5 % sous le plus haut 3 mois",
      "source": "Yahoo chart"
     },
     "sentiment": {
@@ -254,7 +254,7 @@
    },
    "light": "green",
    "blocked_by": null,
-   "reason": "Petite baisse favorable : -3.7 % sous le plus haut 3 mois, -1.5 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite.",
+   "reason": "Petite baisse favorable : -3.5 % sous le plus haut 3 mois, -1.4 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite.",
    "news": [
     {
      "title": "Bourse en ligne - investir en bourse - Easybourse",
@@ -274,7 +274,7 @@
     {
      "title": "Tesla dérape en bourse et SpaceX vacille, après l’impasse sur leur projet de fusion - L'Echo",
      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLURQSFFOWC1LbWN2ZzhWQ2pQLVgxeDU5QXhlM3h3YWxseHBzOTZwNktrUUI3ZXZhSVlMUUtMSEpOS2xid0NfeUtUbUg2SVlqVVRlT01zTUhGZjNST1lGd3F0UW9JUFIwX2ZHSmZna3BZci1mLWdXUWNkTm0wZzNNT2kzX2NvWjl6aXVpVUNNdWlyTzJYVEdwTmlCSjJrcm5TcXU4ZXJFXzFOU3FobmI2eldEd0dMM2tab05VYWNvOTNUdmpfUWh0THhvaUw0QXpFNU1IVE52S0lKeDRZVHdCVXZsUk1HWFI0bEpxbzhWZnl1S1k?oc=5",
-     "date": "2026-12-08T20:17:16+00:00"
+     "date": "2026-12-08T21:17:21+00:00"
     },
     {
      "title": "Kenya : la Bourse de Nairobi accueille son premier ETF bancaire local - Financial Afrik",
@@ -314,7 +314,7 @@
      {
       "title": "Tesla dérape en bourse et SpaceX vacille, après l’impasse sur leur projet de fusion - L'Echo",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPLURQSFFOWC1LbWN2ZzhWQ2pQLVgxeDU5QXhlM3h3YWxseHBzOTZwNktrUUI3ZXZhSVlMUUtMSEpOS2xid0NfeUtUbUg2SVlqVVRlT01zTUhGZjNST1lGd3F0UW9JUFIwX2ZHSmZna3BZci1mLWdXUWNkTm0wZzNNT2kzX2NvWjl6aXVpVUNNdWlyTzJYVEdwTmlCSjJrcm5TcXU4ZXJFXzFOU3FobmI2eldEd0dMM2tab05VYWNvOTNUdmpfUWh0THhvaUw0QXpFNU1IVE52S0lKeDRZVHdCVXZsUk1HWFI0bEpxbzhWZnl1S1k?oc=5",
-      "date": "2026-12-08T20:17:16+00:00",
+      "date": "2026-12-08T21:17:21+00:00",
       "source": "Google News"
      },
      {
@@ -379,7 +379,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-08T07:24:28.567854+00:00",
-  "age_h": 15.0,
+  "age_h": 17.4,
   "stale": false,
   "items": [
    {
@@ -419,7 +419,7 @@
    "fng": 7,
    "regime": "chute"
   },
-  "eth_eur": 1318.48,
+  "eth_eur": 1322.25,
   "vetoes": [
    "V1 régime de marché = chute (BTC) : variation 7 j -19.6 % (≤ -10 %); nouveau plus bas 30 j il y a 2 j (40787.1)",
    "V3 choc réglementaire sur un acteur majeur : « Circle wins appeal against CelaCare Technologies over USDC lawsuit - Crypto Briefing »",
@@ -468,7 +468,7 @@
    "name": "Amundi MSCI World (CW8)",
    "signal": "buy",
    "label": "🟢 Acheter",
-   "reason": "Petite baisse favorable : -3.7 % sous le plus haut 3 mois, -1.5 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite."
+   "reason": "Petite baisse favorable : -3.5 % sous le plus haut 3 mois, -1.4 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite."
   }
  ],
  "stocks": {
@@ -488,7 +488,7 @@
     "sector_family": "Matériaux de base",
     "price": 263.76,
     "currency": "USD",
-    "price_eur": 242.72,
+    "price_eur": 242.83,
     "market_cap_musd": 59331.0,
     "pe": 16.8,
     "target_upside_pct": 17.0,
@@ -699,11 +699,6 @@
     "altman": 5.25,
     "news": [
      {
-      "title": "Nucor Corporation (NUE) stock price, news, quote and history - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhcWN2VmlZWTZ3ZXliWUc0X0VicEdvVm0zV0haMUFROXZRR0JhOVI4ZkR1ZVpyLTEtdmY1Rl8tQUpVQmxPSWxIeVB5RW92SVVtdHdvQWluREp5Rk1lR2ZtSQ?oc=5",
-      "date": "2026-12-07T22:17:42+00:00"
-     },
-     {
       "title": "What Really Drove Nucor’s Stock Higher? - Trefis",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdmxSU1BWMlBxeHNLZzAwazQ4Mm1DeUlOci1XTFdOZkJLQWdjdF9YRGhyb3l6WXF5bUVjN18wbHYyRG5zWlhSdW9UUURCdThkczZlOThvQU9lT25FcVRCVmxiVjFtbV83RnNiUHF3Y3FkMVlsZWZma09pSGN6YnJBb2EzZldlS1BkMWhWUFVSNl9aLVlUeGRyUlRTSlFzeW8?oc=5",
       "date": "2026-12-02T16:30:41+00:00"
@@ -719,9 +714,14 @@
       "date": "2026-12-07T07:29:00+00:00"
      },
      {
-      "title": "Nucor (NYSE:NUE) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VURLYlNuUUN2bnB1cXFpZW5nX1V6ZkVkT0xEVnFvZW9POW5kTlpsaVRGV0JDQWsxb0p6U19rYmFzT182dFdsODAtN2EwX2Rnb2xkS1NnZFc3NDZpTWtQWXJ2b1MzSWhoNFNZaTBvQkg?oc=5",
-      "date": "2026-12-04T08:00:00+00:00"
+      "title": "Discipline and Rules-Based Execution in NUE Response - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFMyR2pwTldGSnl1QVB1YUt4V0lHcmZCYlVOWldXUGlHaGQwRy10Z2E3ckhjZFNmU05Zbkw3OS1Oc0hYRW9zT1BlMTBfeG1tck55b194REFWTFBkN3hhb1d6OEpUeG9qdGtUZFkwTlptelBmMTZPLW16WnYtWjl2TnFienZndng5bnlPVU1Xb0p4V05ZcVU3WkZnY3htMTVFZWVVZDNsLWhkV0pSWVhrUVlaSUNYUS1OS0RyX3RYdEE5ZWJaZjVqeGd1N3Y?oc=5",
+      "date": "2026-12-08T13:00:02+00:00"
+     },
+     {
+      "title": "Materials stocks with the highest Strong Buy Quant Ratings heading into year-end - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVBfWW9UY2tEckwyUXNlN1RYdHlxUjVCMFdOSi1oQTdkcjY0UEFMNkRzODhVOEJDNUNvdjI4cDZoT1o3S1d4Q21oazNiY0I2WDYxQTFBMTZUY25wRXotRkVDVEFiSmFqa01ZTV84V05pRUdaN2ZDMkNWX2ItU3V3ZVBrQzA1RGxCYWRYbkJiVVhrdmNxYWlrWm5YbEJvR3djZzkyR0xUTWljZzIyOHROWGI4Z1otUkRhYzF4aEdyckNYRkVfbXN3VGs5V3lnZnpkN0U3cjZCQ2lHNGs?oc=5",
+      "date": "2026-12-03T12:25:48+00:00"
      }
     ],
     "reddit": null,
@@ -743,12 +743,6 @@
      ],
      "news": [
       {
-       "title": "Nucor Corporation (NUE) stock price, news, quote and history - Yahoo Finance UK",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhcWN2VmlZWTZ3ZXliWUc0X0VicEdvVm0zV0haMUFROXZRR0JhOVI4ZkR1ZVpyLTEtdmY1Rl8tQUpVQmxPSWxIeVB5RW92SVVtdHdvQWluREp5Rk1lR2ZtSQ?oc=5",
-       "date": "2026-12-07T22:17:42+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "What Really Drove Nucor’s Stock Higher? - Trefis",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdmxSU1BWMlBxeHNLZzAwazQ4Mm1DeUlOci1XTFdOZkJLQWdjdF9YRGhyb3l6WXF5bUVjN18wbHYyRG5zWlhSdW9UUURCdThkczZlOThvQU9lT25FcVRCVmxiVjFtbV83RnNiUHF3Y3FkMVlsZWZma09pSGN6YnJBb2EzZldlS1BkMWhWUFVSNl9aLVlUeGRyUlRTSlFzeW8?oc=5",
        "date": "2026-12-02T16:30:41+00:00",
@@ -767,9 +761,15 @@
        "source": "Google News"
       },
       {
-       "title": "Nucor (NYSE:NUE) Stock Forecast & Analyst Predictions - Simply Wall St",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VURLYlNuUUN2bnB1cXFpZW5nX1V6ZkVkT0xEVnFvZW9POW5kTlpsaVRGV0JDQWsxb0p6U19rYmFzT182dFdsODAtN2EwX2Rnb2xkS1NnZFc3NDZpTWtQWXJ2b1MzSWhoNFNZaTBvQkg?oc=5",
-       "date": "2026-12-04T08:00:00+00:00",
+       "title": "Discipline and Rules-Based Execution in NUE Response - Stock Traders Daily",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFMyR2pwTldGSnl1QVB1YUt4V0lHcmZCYlVOWldXUGlHaGQwRy10Z2E3ckhjZFNmU05Zbkw3OS1Oc0hYRW9zT1BlMTBfeG1tck55b194REFWTFBkN3hhb1d6OEpUeG9qdGtUZFkwTlptelBmMTZPLW16WnYtWjl2TnFienZndng5bnlPVU1Xb0p4V05ZcVU3WkZnY3htMTVFZWVVZDNsLWhkV0pSWVhrUVlaSUNYUS1OS0RyX3RYdEE5ZWJaZjVqeGd1N3Y?oc=5",
+       "date": "2026-12-08T13:00:02+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Materials stocks with the highest Strong Buy Quant Ratings heading into year-end - TradingView",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOVBfWW9UY2tEckwyUXNlN1RYdHlxUjVCMFdOSi1oQTdkcjY0UEFMNkRzODhVOEJDNUNvdjI4cDZoT1o3S1d4Q21oazNiY0I2WDYxQTFBMTZUY25wRXotRkVDVEFiSmFqa01ZTV84V05pRUdaN2ZDMkNWX2ItU3V3ZVBrQzA1RGxCYWRYbkJiVVhrdmNxYWlrWm5YbEJvR3djZzkyR0xUTWljZzIyOHROWGI4Z1otUkRhYzF4aEdyckNYRkVfbXN3VGs5V3lnZnpkN0U3cjZCQ2lHNGs?oc=5",
+       "date": "2026-12-03T12:25:48+00:00",
        "source": "Google News"
       }
      ],
@@ -844,7 +844,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 346.19,
     "currency": "USD",
-    "price_eur": 318.57,
+    "price_eur": 318.72,
     "market_cap_musd": 96547.0,
     "pe": 7.8,
     "target_upside_pct": 20.0,
@@ -1048,14 +1048,14 @@
     "altman": 6.38,
     "news": [
      {
+      "title": "Valero Energy (VLO) Stock Slides as Market Rises: Facts to Know Before You Trade - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmFBd0xuamhOV19BR0ROaFRwWnVOLVVyVVdLc1lYS25IRnE2TXJySENfQ3V2RVVvUjFSTDZWODJjTjNKR3p1dUJFQm83MnJGc21ZdVVwVWhxWHg1VVVTb3BPREdvM0FhSjFFeE94T1NVS2JCTEtGSDlRSzJldnJPV0NFb1RfWjBnSGtnelZYekpVNUZBOEFTM2duNA?oc=5",
+      "date": "2026-12-08T22:00:02+00:00"
+     },
+     {
       "title": "Valero Energy Gains 101.5% in a Year: Should You Buy the Strength? - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0NTR0NmNnAwR21KbXdTR05nZW43eFBwMlBkZTYySGkxN184bjNHNWxVaVVIQTBtZDJxVEN6akR0TWt4X1plRGk0SUZSOVV6UWhyQWc1MmNzd0JaSTMtdk9faVE0UFZhR19HYWZIZV9oZmVOQVluWTRpR3Z3eXNhRWdFQXAzWVczcWR3RFl3?oc=5",
       "date": "2026-12-03T16:14:00+00:00"
-     },
-     {
-      "title": "Best Growth Stocks to Buy for December 7th - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUW9WYjhpTURMRmxzcGpuUnBEcmtxUFZTNkk0Z1B2cEZOMzlrM3JSbEIxc3BOb3JpOUlaekpLWTJqOXZYX1pyelFOMGtIWU9paE1mNlBiamJ1M2xuREZLeHpPX0t5Mmw4Vi1pN19nWGJiYXNHd1Nvd0hYU01wU2JhbTRvb1BseU0?oc=5",
-      "date": "2026-12-07T08:00:00+00:00"
      },
      {
       "title": "These 10 energy stocks carry the highest Strong Buy ratings before year-end - TradingView",
@@ -1068,9 +1068,9 @@
       "date": "2026-12-07T07:40:00+00:00"
      },
      {
-      "title": "Zacks Investment Research - Globes - Israel Business News",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CZmQ5WGtfcTI5Vk1ZaEZyOTFuaThDZ0pQVWZyb3EyeE9EY2tnOEJ0NDFBSXptU3lzWC1LNXRUZ01BNXM5ZkdVdEE0SXZub1ZjaDJrOW1xYzdYcVFnRDhyZw?oc=5",
-      "date": "2026-12-07T11:50:04+00:00"
+      "title": "Valero Energy (NYSE:VLO) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yUUF2b1VqTGxockFVNk0xQWdFQUxGblJnVVBhVDNISFJkRkJNcld2WWVwQzFtNlEwVU1BdGRjRDJYeDQ5YmxyQ2FuRGxybmR5X1FQbXhVS1BubHB1Nmo0aWNUbDRnYkVlcGp4RzBMUndyWUhGakNJ?oc=5",
+      "date": "2026-12-02T08:00:00+00:00"
      }
     ],
     "reddit": null,
@@ -1092,15 +1092,15 @@
      ],
      "news": [
       {
-       "title": "Valero Energy Gains 101.5% in a Year: Should You Buy the Strength? - Nasdaq",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0NTR0NmNnAwR21KbXdTR05nZW43eFBwMlBkZTYySGkxN184bjNHNWxVaVVIQTBtZDJxVEN6akR0TWt4X1plRGk0SUZSOVV6UWhyQWc1MmNzd0JaSTMtdk9faVE0UFZhR19HYWZIZV9oZmVOQVluWTRpR3Z3eXNhRWdFQXAzWVczcWR3RFl3?oc=5",
-       "date": "2026-12-03T16:14:00+00:00",
+       "title": "Valero Energy (VLO) Stock Slides as Market Rises: Facts to Know Before You Trade - Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVmFBd0xuamhOV19BR0ROaFRwWnVOLVVyVVdLc1lYS25IRnE2TXJySENfQ3V2RVVvUjFSTDZWODJjTjNKR3p1dUJFQm83MnJGc21ZdVVwVWhxWHg1VVVTb3BPREdvM0FhSjFFeE94T1NVS2JCTEtGSDlRSzJldnJPV0NFb1RfWjBnSGtnelZYekpVNUZBOEFTM2duNA?oc=5",
+       "date": "2026-12-08T22:00:02+00:00",
        "source": "Google News"
       },
       {
-       "title": "Best Growth Stocks to Buy for December 7th - Yahoo! Finance Canada",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUW9WYjhpTURMRmxzcGpuUnBEcmtxUFZTNkk0Z1B2cEZOMzlrM3JSbEIxc3BOb3JpOUlaekpLWTJqOXZYX1pyelFOMGtIWU9paE1mNlBiamJ1M2xuREZLeHpPX0t5Mmw4Vi1pN19nWGJiYXNHd1Nvd0hYU01wU2JhbTRvb1BseU0?oc=5",
-       "date": "2026-12-07T08:00:00+00:00",
+       "title": "Valero Energy Gains 101.5% in a Year: Should You Buy the Strength? - Nasdaq",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV0NTR0NmNnAwR21KbXdTR05nZW43eFBwMlBkZTYySGkxN184bjNHNWxVaVVIQTBtZDJxVEN6akR0TWt4X1plRGk0SUZSOVV6UWhyQWc1MmNzd0JaSTMtdk9faVE0UFZhR19HYWZIZV9oZmVOQVluWTRpR3Z3eXNhRWdFQXAzWVczcWR3RFl3?oc=5",
+       "date": "2026-12-03T16:14:00+00:00",
        "source": "Google News"
       },
       {
@@ -1116,17 +1116,17 @@
        "source": "Google News"
       },
       {
-       "title": "Zacks Investment Research - Globes - Israel Business News",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CZmQ5WGtfcTI5Vk1ZaEZyOTFuaThDZ0pQVWZyb3EyeE9EY2tnOEJ0NDFBSXptU3lzWC1LNXRUZ01BNXM5ZkdVdEE0SXZub1ZjaDJrOW1xYzdYcVFnRDhyZw?oc=5",
-       "date": "2026-12-07T11:50:04+00:00",
+       "title": "Valero Energy (NYSE:VLO) Stock Forecast & Analyst Predictions - Simply Wall St",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yUUF2b1VqTGxockFVNk0xQWdFQUxGblJnVVBhVDNISFJkRkJNcld2WWVwQzFtNlEwVU1BdGRjRDJYeDQ5YmxyQ2FuRGxybmR5X1FQbXhVS1BubHB1Nmo0aWNUbDRnYkVlcGp4RzBMUndyWUhGakNJ?oc=5",
+       "date": "2026-12-02T08:00:00+00:00",
        "source": "Google News"
       }
      ],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 6 messages haussiers / 2 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/VLO"
       }
      ],
      "blackrock": {
@@ -1193,7 +1193,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 82.38,
     "currency": "USD",
-    "price_eur": 75.81,
+    "price_eur": 75.84,
     "market_cap_musd": 4208.0,
     "pe": 4.4,
     "target_upside_pct": 32.0,
@@ -1542,7 +1542,7 @@
     "sector_family": "Consommation cyclique",
     "price": 103.22,
     "currency": "USD",
-    "price_eur": 94.98,
+    "price_eur": 95.03,
     "market_cap_musd": 3832.0,
     "pe": 10.9,
     "target_upside_pct": 25.0,
@@ -1748,12 +1748,12 @@
      {
       "title": "Signet Jewelers Limited (SIG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xV2FGZHJ0azNTYzVJUWZSMk1Yb0k1N3ZSTFB0dlhqaHVJSjBZTmoxQk9CSWVXMlhJdWpOdlk3bTQtOWlIVUFPbWI4SFV4Y05v?oc=5",
-      "date": "2026-12-07T22:18:33+00:00"
+      "date": "2026-12-08T19:34:24+00:00"
      },
      {
-      "title": "Signet Jewelers Limited (SIG) stock price, news, quote and history - Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55X3JKa1Z3QldHbXZPX2xFM3o4ajd2b04yN21RVkk0Znl2d1hNV3ZFNkJvRnV6d05mOVV3MW9RcUh1MnVZZ0hZOGpnWm9MVHFT?oc=5",
-      "date": "2026-12-07T17:58:59+00:00"
+      "title": "Signet Jewelers Limited (SIG) stock price, news, quote and history - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBONktfcVMtQTI2UHZfUHAwX2ZBZHhudDNveWhseWpHeDJTWi1Dc1Z0STNJR1lScTZuZmEwUURpcWNfWVhlVUVfNmp1d0V0OWNs?oc=5",
+      "date": "2026-12-08T09:22:04+00:00"
      },
      {
       "title": "Why Is Signet Jewelers Stock Falling Wednesday? - Signet Jewelers (NYSE:SIG) - Benzinga",
@@ -1792,13 +1792,13 @@
       {
        "title": "Signet Jewelers Limited (SIG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xV2FGZHJ0azNTYzVJUWZSMk1Yb0k1N3ZSTFB0dlhqaHVJSjBZTmoxQk9CSWVXMlhJdWpOdlk3bTQtOWlIVUFPbWI4SFV4Y05v?oc=5",
-       "date": "2026-12-07T22:18:33+00:00",
+       "date": "2026-12-08T19:34:24+00:00",
        "source": "Google News"
       },
       {
-       "title": "Signet Jewelers Limited (SIG) stock price, news, quote and history - Yahoo Finance UK",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55X3JKa1Z3QldHbXZPX2xFM3o4ajd2b04yN21RVkk0Znl2d1hNV3ZFNkJvRnV6d05mOVV3MW9RcUh1MnVZZ0hZOGpnWm9MVHFT?oc=5",
-       "date": "2026-12-07T17:58:59+00:00",
+       "title": "Signet Jewelers Limited (SIG) stock price, news, quote and history - Yahoo Finance Australia",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBONktfcVMtQTI2UHZfUHAwX2ZBZHhudDNveWhseWpHeDJTWi1Dc1Z0STNJR1lScTZuZmEwUURpcWNfWVhlVUVfNmp1d0V0OWNs?oc=5",
+       "date": "2026-12-08T09:22:04+00:00",
        "source": "Google News"
       },
       {
@@ -1891,7 +1891,7 @@
     "sector_family": "Technologie",
     "price": 65.0,
     "currency": "USD",
-    "price_eur": 59.81,
+    "price_eur": 59.84,
     "market_cap_musd": 1583.0,
     "pe": 17.1,
     "target_upside_pct": 16.0,
@@ -2110,14 +2110,14 @@
       "date": "2026-12-08T14:05:00+00:00"
      },
      {
-      "title": "DFIN Expands Active Intelligence Across Financial Reporting and Deal Workflows with AI Redaction and Drafting - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2kyRFdjZGtvUmVOb0VYVW1XRmJaUjFxWFVldE5rSmNTM1FiOWVsd3ZFaHpTeVItbzFRcXloUldPcE9WdFpUUkpEeWZGdWdlR3pJMnotaEdCazBlbWFMN3dKNVhEalRnS1JQa2I5cFJiUVhTVG5oSGZzQnozbzQyM1RoekFQMTI2cnc3LTFIbWxuQTBWbFlJVUpBSk01VHI1VjE2cXRfb05Pc3l6ajFzSldVbWM4dWhD?oc=5",
-      "date": "2026-12-08T14:15:39+00:00"
-     },
-     {
       "title": "Top Securitize (SECZ) Competitors 2026 - MarketBeat",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZdnl6VkNWX3lfYmpBSXBoRVRLMEhVX0hubzFpc2ZfeWdXS1gzX1VTRmszeVhWNTlGb1UwejRZemJEbmFkR2FaUnd0QXVuLXlxTjJ0d3pNRkt0SDFvc2pzMDJqajZMZHRzUlNpX0hXc2NkZ1U3ZTFsZXZoNUpfdw?oc=5",
       "date": "2026-12-07T21:31:06+00:00"
+     },
+     {
+      "title": "BofA Securities initiated coverage on Broadridge Financial with a new price target - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZWo0aTcyY21wQUUtck5WOEV2RnpxYnF0ZGljeFA5eENvdmZLZ1pMMUJVRDZDa3BkMGhIVk40Q2VxSXFmZjZqX0hIU0lYWlYzTDNIdldtU0NlMkR1amxsc2YtYjA0ak9wYVhSVUt5R2ZqS1l5dDMwYU45QUNfMzhfRGpjT0wwYUlRMXdBZlpjVmZMQ1liUk13MUstMVhqRE1qNGpNbnFvLUhmRWo0VndDVThn?oc=5",
+      "date": "2026-12-07T12:34:39+00:00"
      }
     ],
     "reddit": null,
@@ -2157,15 +2157,15 @@
        "source": "Google News"
       },
       {
-       "title": "DFIN Expands Active Intelligence Across Financial Reporting and Deal Workflows with AI Redaction and Drafting - Quantisnow",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2kyRFdjZGtvUmVOb0VYVW1XRmJaUjFxWFVldE5rSmNTM1FiOWVsd3ZFaHpTeVItbzFRcXloUldPcE9WdFpUUkpEeWZGdWdlR3pJMnotaEdCazBlbWFMN3dKNVhEalRnS1JQa2I5cFJiUVhTVG5oSGZzQnozbzQyM1RoekFQMTI2cnc3LTFIbWxuQTBWbFlJVUpBSk01VHI1VjE2cXRfb05Pc3l6ajFzSldVbWM4dWhD?oc=5",
-       "date": "2026-12-08T14:15:39+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Top Securitize (SECZ) Competitors 2026 - MarketBeat",
        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZdnl6VkNWX3lfYmpBSXBoRVRLMEhVX0hubzFpc2ZfeWdXS1gzX1VTRmszeVhWNTlGb1UwejRZemJEbmFkR2FaUnd0QXVuLXlxTjJ0d3pNRkt0SDFvc2pzMDJqajZMZHRzUlNpX0hXc2NkZ1U3ZTFsZXZoNUpfdw?oc=5",
        "date": "2026-12-07T21:31:06+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "BofA Securities initiated coverage on Broadridge Financial with a new price target - Quantisnow",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZWo0aTcyY21wQUUtck5WOEV2RnpxYnF0ZGljeFA5eENvdmZLZ1pMMUJVRDZDa3BkMGhIVk40Q2VxSXFmZjZqX0hIU0lYWlYzTDNIdldtU0NlMkR1amxsc2YtYjA0ak9wYVhSVUt5R2ZqS1l5dDMwYU45QUNfMzhfRGpjT0wwYUlRMXdBZlpjVmZMQ1liUk13MUstMVhqRE1qNGpNbnFvLUhmRWo0VndDVThn?oc=5",
+       "date": "2026-12-07T12:34:39+00:00",
        "source": "Google News"
       }
      ],
@@ -2240,7 +2240,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 94.6,
     "currency": "USD",
-    "price_eur": 87.05,
+    "price_eur": 87.09,
     "market_cap_musd": 3283.0,
     "pe": 4.8,
     "target_upside_pct": 17.0,
@@ -2458,7 +2458,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 51.29,
     "currency": "USD",
-    "price_eur": 47.2,
+    "price_eur": 47.22,
     "market_cap_musd": 2204.0,
     "pe": 4.6,
     "target_upside_pct": 6.0,
@@ -2682,9 +2682,9 @@
       "date": "2026-12-07T04:59:06+00:00"
      },
      {
-      "title": "INSW vs STNG stock comparison - side by side - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWkJPREkwWFc5T2l3dTZmSlRZRmlHX0o4cXZiWDB3NzBlMEJlaWRQamd4RUxkbE10U0RWWlc0ZFR5UzQ4MEoxenFSSEQ2bHh3UFZ5Y0YyZjRHeWM?oc=5",
-      "date": "2026-12-08T00:06:08+00:00"
+      "title": "Dorian (LPG) Stock May Be Overvalued As Earnings Durability Faces Scrutiny - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkxVWU9KNWE4cnB1aHd0Vkx2aEMtU2ZqWEM5SWp4TzZiazVJbF83eHA3UjJJdndpczFTUDk4TDZNQ01WeTBteXZ6b1Zlci1yRmd6YXV2cFUxZDVkTkdiUTVlME1rcG5kWGJBdUhTVEZ5WWdkSXpwLTFxVnNKQ2pKelhZZHkyUnUybTFfVTlwbEY1Qm44NmwwbTB3ajY?oc=5",
+      "date": "2026-12-04T07:15:00+00:00"
      }
     ],
     "reddit": null,
@@ -2702,7 +2702,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 212.45,
     "currency": "USD",
-    "price_eur": 195.5,
+    "price_eur": 195.59,
     "market_cap_musd": 417554.0,
     "pe": 15.5,
     "target_upside_pct": 16.0,
@@ -2923,11 +2923,6 @@
       "date": "2026-12-08T17:55:14+00:00"
      },
      {
-      "title": "Chevron Corporation (CVX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50U1ZCbDJSX2EtSEdEOXR5VUVzRU10WVBSM3dQSVAtTnpQWlF6ekRYYWJoZjUwb0dLNW16LUJUYllwTnM3eGl0V2lZR0wxMTgx?oc=5",
-      "date": "2026-12-07T18:21:09+00:00"
-     },
-     {
       "title": "Chevron (NYSE:CVX) - Stock Analysis - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96SzhtZ082UUxKWFA5MkxhUXZRU3hUTWM0bGFyaElHcXZwVF9MZnlUTkRpb1FjVEpMaF9TbG9mUEptWGhNS0N1VEdsckxycUpZeXdBUTNpN3h1OHhJblZsQklTWlBPZw?oc=5",
       "date": "2026-12-03T08:00:00+00:00"
@@ -2936,6 +2931,11 @@
       "title": "Chevron Stock Gains 39.4% YTD: Can the Rally Continue Into 2027? - Zacks Investment Research",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYTZ6b0lJUGpEY1pWRmxRXy1kczN6QTlSS1lCM3Z6V3BtbENES1ZiVzRIMkpvTEczS3M5U2JXUnNsRG5jX0d0RkJ1SkljODVaeFhvTThEblR4YlN4YnFyaHk5VDhjZ0U2TXREWmZoQ3pieER4ek5aTHViVmNBYTBka0h6aTBReFhqSi0xSmF5NFVWQmFaYWJjVVBPbjVkYmdkMDdJ?oc=5",
       "date": "2026-12-04T12:47:24+00:00"
+     },
+     {
+      "title": "Chevron Corporation - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtV3huek5XemZZeDZXTUw0ODZHOEwtbHpMejVrTmNYRFBlT2lUc1FhaDJNcUFJM1U2c2ZxZWpNZUlfSTZqc1I5U183MnMzeGtPaXZpc3NVcG9hUThjdXBDb3N3?oc=5",
+      "date": "2026-12-02T08:00:00+00:00"
      }
     ],
     "reddit": null,
@@ -2953,7 +2953,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 247.11,
     "currency": "USD",
-    "price_eur": 227.39,
+    "price_eur": 227.5,
     "market_cap_musd": 96391.0,
     "pe": 7.9,
     "target_upside_pct": 18.0,
@@ -3197,7 +3197,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 44.69,
     "currency": "USD",
-    "price_eur": 41.12,
+    "price_eur": 41.14,
     "market_cap_musd": 15005.0,
     "pe": 7.3,
     "target_upside_pct": 15.0,
@@ -3401,14 +3401,9 @@
     "altman": 2.21,
     "news": [
      {
-      "title": "APA Corporation (APA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aNHFCUjM2SFFweDR6QWtTRHNaVXRDMjU1LVlpMTFLcHVTbERmWXJmWjdoSHQyVEcyYlNqZ0MyRFY3Z194MWpRRW0wSjVUdzNf?oc=5",
-      "date": "2026-12-07T22:13:18+00:00"
-     },
-     {
-      "title": "APA: APA Corporation Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9TR2JGTW5zTFJJeFZmX19fZnhJRGpKOTZHR1lMV1RKb3VJbHVkZi1KeHB3UTA2MkRnZ2h6ZG9wVEJKNnF6dUQ1cA?oc=5",
-      "date": "2026-12-05T12:46:24+00:00"
+      "title": "Best Value Stocks to Buy for December 3rd - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSDZnUHp2ODBhQUFjV1dzc1F3Nlp1MDhxbEhCbHJVTXJxYktNX3NpTkFUbE5vcThFTnRiY1NKWHE1ZmNSalVBQU1XaEVxei1pVFRNdVpkMXp0SGtQdXJwOXZBaVdZSjl5WDhJczhuSmdnUGpnVkp6Y3BBbWUyRVp1Q183RTdzTUFmNXJoa3VMMXF0cm9ISHE1NmNpNA?oc=5",
+      "date": "2026-12-03T12:53:00+00:00"
      },
      {
       "title": "Best Momentum Stock to Buy for December 3rd - Nasdaq",
@@ -3416,14 +3411,19 @@
       "date": "2026-12-03T14:00:00+00:00"
      },
      {
-      "title": "A 25-cent dividend per APA share is due Feb. 22 - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZU9lQVpWdFhObDBDUDk3ME1XbUF3a2JpZ28zRVk0RDIzcjVfVXBfM2dXa3dKMVZqSkgtNnlyYWdkOEZkWGx2S19hTjFSZG9FOWNtc1RQMFRMaEsxYVBjVnJiX3FVUkpScFV3NVFxVV9XdVNtVFJUZGhKanoyR096bWFqRFV2TlZCMWtTcWZCdnRmN0FrcW9XbTN2OHYyeXdUc0lKbQ?oc=5",
-      "date": "2026-12-08T22:20:00+00:00"
+      "title": "APA Corporation declares cash dividend on common shares - GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3ZBalA5S2dlREdCRENfUWxmWlZER1VBeEJYYUFfZUs3NkhRZFRCbGRtQ1Fld2tpNi1mclFBOTRfcE0wam9wMmF3dU1lVURLZWpfbzRXNVhuU0h4c1E2d20xUjM5aWtHY0lQYVNacUJrd0N3UFZkbnBSSkxZLWJXd1dva3ZqSWV4YmhKOUx6WEsycEU5QTBQSlZVM2RGeVBlV2xoZWxnSkEzallQcXpUc1hqN0tCV0FfX29JdjlXbGVCSk1QaEE?oc=5",
+      "date": "2026-12-08T22:20:25+00:00"
      },
      {
       "title": "Can APA's Gas Trading Business Sustain Its Strong Cash Flow? - TradingView",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2xUa2lhNGVlVjkyb19VeDJHeGxFSnRrWFdwZTlEYkhLc1hoTFVPQlA1WWdOUHlZTjQzOHRuWk1xSzNvRkY4ZUxBZnhvYS1FZHgyTmhlVk02R1hQYVpGd2F6UXU0aEFKMEZETVlHTjFXbmR6ZHVZSjhTaXZ5cE53N1c3VzNHZlpIR3RTNXVsWTJvRzRDbS12aU9lNUpTUFhnUUZFZUs2M2MwSmdpUFRoa2RnelpVdw?oc=5",
       "date": "2026-12-07T13:42:00+00:00"
+     },
+     {
+      "title": "APA Corporation declares cash dividend on common shares - The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN0xGczJKVXVnUDVfYWJXa2F4ZHhkdFYwNnpWVUExUEI4T0NqM1ZUWm1Gd2wtaFhILWQ1U1Y5Qzd5UUdtNXRueWoxVFJ4UFhhaF9fcWNqSWIzMXR1Qm9JcVNxT1JxbEg3T2s2U2MzQlJhdVNlMXBZeWhFSFNKUnR4cXhFVGdnOWplN1Y5QjM1YTZ2VjNCa3pTWGRNLVFpeUhmQUpMZVNDTEQycUJyd0RPXzdnMVBVZUQyQmlMYTBBbVM3WEtmN2pHQdIBzgFBVV95cUxQY3pkTWlXU3J4RnpMWW1xblRPaUZNVDNmZ1d4U2ljNlVMc2pwelRsaWw0ZXBYTTR5N3JPMlFvZzQ2UnR1d3I5dEhHYnBUR0ZkRGFhLUFDUWZlbXRWVVVUWXFtWWpYX2RXaDNoaWVaVlg4MWx2Tm1leThRQkdjenBuanhNWjRJTlRpRDBZcXhZbUJ4NTd3bjhBWmlKM0NPUDVsaUNMQjlBVDI4M25XektFbGpRV0g0b0EtVTR1dm44dWQzUHpjNjdYNzJxcEJJUQ?oc=5",
+      "date": "2026-12-08T22:36:51+00:00"
      }
     ],
     "reddit": null,
@@ -3441,7 +3441,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 109.95,
     "currency": "USD",
-    "price_eur": 101.18,
+    "price_eur": 101.22,
     "market_cap_musd": 5625.0,
     "pe": 5.2,
     "target_upside_pct": 19.0,
@@ -3650,11 +3650,6 @@
       "date": "2026-12-07T13:33:25+00:00"
      },
      {
-      "title": "International Seaways Stock Price Forecast. Should You Buy INSW? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BT2F6STkyN2pOY242dUd0MUlRUlV0bFJJNEpBc0JpcjFqak5IS0ZoTHA5YjRzaTBTZW5nMmNkYnN4b05LRVJiRg?oc=5",
-      "date": "2026-12-04T22:49:24+00:00"
-     },
-     {
       "title": "Earnings Estimates Rising for International Seaways (INSW): Will It Gain? - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUEx3d1FoTDMzaTJfWUx0OW5CdzAyYTR2ZTlQT3JmSGM0N0lvdE1EclRmNzBXbVhEZEx2ZVlFSC1MSXA3QkxOcWJNUmswWS1VQlJEdGQteWxoMVNSU2t6cUVfSmJuaUpfRDRydlpuaXc0OWVhd2VTcUtwWk1WN0RDcjJxMV9qYlo1ZExJRmxhSy1BLWlha3ZPMm1naDhSdw?oc=5",
       "date": "2026-12-03T16:20:00+00:00"
@@ -3668,6 +3663,11 @@
       "title": "International Seaways (NYSE:INSW): High Growth Momentum and a Breakout Setup - ChartMill",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWGU1cG81NFlheHBhYkFGand5X1BoUzZVSEpudGpDcU1oem5zcVNzLVlNYkRieWNsaFBHZXZWTU93N1ZGMXlRcTR1X3pESXppeVZUcGhMM3ZqNThyMDd3OVVPTi1jcm5JQndWYVU3ZC1xcXJGWUlQcHlwajBqdE1yN3dTV3pqQmExYzIwVzRlbjVwc0ktQllkbFh0Ukk3SGJhNUFMbmhiUm5iS3lFejF0MUtkMjctVkthUHBUajJSQWd4dw?oc=5",
       "date": "2026-12-07T11:20:44+00:00"
+     },
+     {
+      "title": "International Seaways CEO sells $2.61 million in company stock By Investing.com - Investing.com South Africa",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZFZwcERINzFRQWtxYjlYUzAzX2ZiM2l3MmlURTVVODFOZVBtamthcVFpVEhyYndEdEhMeng3ZlUwN1JiX1BuOEtvdXNDLW9RaWMwODZvRERadXFVengySEFTeWNXYktsNUNtV1pGNWYyNTVLeVd5eTA2ZG9ta3RBMXFwSWRrSVo5QXhCekJiRFFYWUoxbnBkQVRITFlKdThwV0xzS1E0NlpjRDk0OVlJX0IxYjFWSjV4alVGOGdB?oc=5",
+      "date": "2026-12-08T11:44:55+00:00"
      }
     ],
     "reddit": null,
@@ -3685,7 +3685,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 23.06,
     "currency": "USD",
-    "price_eur": 21.22,
+    "price_eur": 21.23,
     "market_cap_musd": 3718.0,
     "pe": 5.3,
     "target_upside_pct": 20.0,
@@ -3889,14 +3889,9 @@
     "altman": 5.8,
     "news": [
      {
-      "title": "DHT Holdings (DHT) Stock Looks Expensive Even With Strong Earnings - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFg5UGtMS0hMc29OOXVlUGtsRktQNmNVNmF4TFZmME15UmR3bDd3SnJ4ZTVlUy1TLTZDTkl3OUFIV1NpeFhHOXpSWjVQX3JieTRoWmtoTU1QUmJCQlZRaGZoMWN6MGVkYVVwd1h1YlZ5UG1zaDFzRWZwTmNNTUxhYU9CanNuMWs5b3Y0dHhReHFIMmZYSGtlUw?oc=5",
-      "date": "2026-12-08T18:15:08+00:00"
-     },
-     {
-      "title": "Dht Holdings Stock Price Forecast. Should You Buy DHT? - StockInvest.us",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE84Z01VdnhCVk9YNzc5SFpTWVh5WEswQjBDTlFtYU5ER2NoNDZVVUpDM1k2d2s1UExrS2tjZ2xUdTBUMk9uT2w0?oc=5",
-      "date": "2026-12-04T22:48:51+00:00"
+      "title": "DHT Holdings, Inc. (DHT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zcHczNnZSYW15ZWRMeGFIZklIUmhKb1BHYW03RGxFME9OYmxTcWNUR2ZDSFlKbUhKQWt6WFVpVkNxOHFZbnVuVThVSjFhZlpU?oc=5",
+      "date": "2026-12-08T12:12:10+00:00"
      },
      {
       "title": "DHT Holdings, Inc. Acquires 10 VLCC Newbuilding Resales for 16,925,281 Shares and Assumes $991.3 million in Capital Commitments - Nasdaq",
@@ -3907,6 +3902,11 @@
       "title": "DHT Holdings (NYSE:DHT): High Growth Momentum Meets a Breakout Setup - ChartMill",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzVqSF9KeENacEp6U1E1LXM1RHlzd2dlVm83MkptbTRLSHBNU1d4elVoc2lqcG42aWtDZ3BBZF9QaEI2Sk1XRDNBZDZvbHEtVWhPTmw5OHdTQmtacmFFRXNJQ2pnUS1ZcHRKUTM2RVF6YzhDYXlnNDJ0RmlLb3lqZ2xWNGptNVRtTEc4SWIzZVV4SUdNUVVuNjZUNU1fWThVdHZWWWlkcDFGd1lIa21HVl85VFA0Zw?oc=5",
       "date": "2026-12-05T11:00:28+00:00"
+     },
+     {
+      "title": "DHT Holdings (DHT) Stock Looks Expensive Even With Strong Earnings - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSFg5UGtMS0hMc29OOXVlUGtsRktQNmNVNmF4TFZmME15UmR3bDd3SnJ4ZTVlUy1TLTZDTkl3OUFIV1NpeFhHOXpSWjVQX3JieTRoWmtoTU1QUmJCQlZRaGZoMWN6MGVkYVVwd1h1YlZ5UG1zaDFzRWZwTmNNTUxhYU9CanNuMWs5b3Y0dHhReHFIMmZYSGtlUw?oc=5",
+      "date": "2026-12-08T18:15:08+00:00"
      },
      {
       "title": "DHT Holdings (DHT) Stock Could Be Pricey After Strong Earnings And Dividend - Simply Wall St",
@@ -3929,7 +3929,7 @@
     "sector_family": "Consommation de base",
     "price": 34.76,
     "currency": "USD",
-    "price_eur": 31.99,
+    "price_eur": 32.0,
     "market_cap_musd": 1173.0,
     "pe": 10.0,
     "target_upside_pct": 16.0,
@@ -4147,7 +4147,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 87.44,
     "currency": "USD",
-    "price_eur": 80.46,
+    "price_eur": 80.5,
     "market_cap_musd": 14985.0,
     "pe": 4.4,
     "target_upside_pct": 34.0,
@@ -4356,24 +4356,24 @@
       "date": "2026-12-05T14:19:58+00:00"
      },
      {
-      "title": "HF Sinclair Trades at Steep Discount: Is Now the Right Time to Buy? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWJLU2FVUnNEblBIY0U5RDk5VlVldGpNaXJuSUxuWVp0NU1zVTNWbDV1aUhxWElFLTBOa3o4ZDBRb19ZS1hEZ1BTWENMbFFrcGx6SjdLWWNmY1hnN254by1ZWHRYSjRLN3pGLU15TzZCdkVZZjFQR0FqSlNvelNHM29kTjJtNE5fU1AyLTN5TjJIaEtZSEdkczhET3dTbWZ4dXRQVG1sa3BweHBXUUMzQkVsdEhIenVsWE5MOEJn?oc=5",
-      "date": "2026-12-08T14:32:00+00:00"
-     },
-     {
       "title": "HF Sinclair (NYSE:DINO) - Stock Analysis - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xa2NrQmttOUVySlVFdkdkbXJTRkVCWkM2bm0zbjJrVzlaS3FFSzNTZFI0WXRPZnBuM3VUZ0t4NzRZcTQtLU5zbHVRZnVoMGx2anFHR3RBLTd6a0hHNFh6czZuTnVyNXU3bjhKNQ?oc=5",
       "date": "2026-12-06T08:00:00+00:00"
      },
      {
+      "title": "HF Sinclair Trades at Steep Discount: Is Now the Right Time to Buy? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWJLU2FVUnNEblBIY0U5RDk5VlVldGpNaXJuSUxuWVp0NU1zVTNWbDV1aUhxWElFLTBOa3o4ZDBRb19ZS1hEZ1BTWENMbFFrcGx6SjdLWWNmY1hnN254by1ZWHRYSjRLN3pGLU15TzZCdkVZZjFQR0FqSlNvelNHM29kTjJtNE5fU1AyLTN5TjJIaEtZSEdkczhET3dTbWZ4dXRQVG1sa3BweHBXUUMzQkVsdEhIenVsWE5MOEJn?oc=5",
+      "date": "2026-12-08T14:32:00+00:00"
+     },
+     {
+      "title": "At a weighted average of $92.41 a share, Eric Kaysen sold 202 shares of HF Sinclair (DINO). - Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0QxVFQxOXlWRGRxZnNXX2FHV3RiQ3FxQnNjZThmbVJqZjQ4V3h3LUdUMDlzc29NQm10a3V3YmJGR0E0a3VvbVFMajhEZUI5emVPaFFqa0ZRVWk5Q2R5ZzUxbTdTLXRsOWs5bTVYdmRXUFJxMjcxbUR2bUFVeGRLZVQ5TGQ1TktnWVhsRmtxOXpiZmVnamUyTWQ1T3pnbEE2NkRDSEFnVHIybE8xMG5r?oc=5",
+      "date": "2026-12-02T22:59:04+00:00"
+     },
+     {
       "title": "HF Sinclair (DINO) executive Linington gave up 907 shares at $92.17 to cover taxes or an exercise price - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWncxMFREamJBSW83VDJhcW5QUFRBS0NHdHVhN2RHNThuOERMQzZBMkdLR3gxemxBTEVWblBQZ01kNmtjVEJ4N3NQTXV1SnVqcEQ3Z1M4eHVFNEZQTlRsdTZRa25iNmJIcnhmV0FDdXlqQ2FCSVNJV1k3cXRMcWdQSzIzc3NvWnVMT2lFek9OU1YyX2Q4bHVuNlFiTk5TWmY3X1lIdVpwb1Rudkc2QXhsSFFvZFNSX2I2dUJB?oc=5",
       "date": "2026-12-02T08:00:00+00:00"
-     },
-     {
-      "title": "Weekly Recap: Third-quarter profit surge and CEO succession announced - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNnNTY25FY2FMb09rQU9hSWhGd21WeVJ2WjBuTDdTN1NpbjR1RUpXRS1JUjZlLUFOaWNYSHlpNkpzSTVCdm5PVk5DWE9Hc183RDFTajRsbE5wdEo5Uzl5eTYzajFYdms4Nk93V1VDOXp5Vno2WWEtaGQ4ZnRpcTBZaHg5Wmo2TzFrVl96U0FiUUVjRUl6eUFNMENWVG9LUzlrQnliaFJVSTFuU01ZSk84OEc3RzVSMEVVeWpoVFZnWUxJaG5QOVdhU3ZB?oc=5",
-      "date": "2026-12-07T11:00:00+00:00"
      }
     ],
     "reddit": null,
@@ -4391,7 +4391,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 136.75,
     "currency": "USD",
-    "price_eur": 125.84,
+    "price_eur": 125.9,
     "market_cap_musd": 161684.0,
     "pe": 14.4,
     "target_upside_pct": 13.0,
@@ -4600,11 +4600,6 @@
       "date": "2026-12-06T17:32:44+00:00"
      },
      {
-      "title": "ConocoPhillips Stock: Is COP Outperforming the Energy Sector? - Webull",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DRjc1aUJNQ1o4T0ZaWmliTkl5emNvemNMbFk3cmxiZURHc2N2Qlk4ZVJsSmVUdmU0U0RXSjJQNm1SdVJxai0zZEtTeWMxQVlEZDc2Um5SMVU?oc=5",
-      "date": "2026-12-02T00:22:09+00:00"
-     },
-     {
       "title": "Conocophillips Stock Price Forecast. Should You Buy COP? - StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5MdU1Ub0l1OWs1U0NZNVFva1AwRzJPRXhockN3cmN2UWdKQVlWS2Z0b3NwSXk4d2x4OVJ2YVFmNXNVdDZVSmhr?oc=5",
       "date": "2026-12-04T22:45:53+00:00"
@@ -4618,6 +4613,11 @@
       "title": "Is Earnings Beat Altering The Investment Case For ConocoPhillips Stock? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZTN2cnlocnZ1bjl3YlE1SU11NGdNZG13YnZ3d2dHQlV3WkRjM1F0MHNfNlpOdlR1Zml3Z18xOXBxRE5KblJPclpZNVk4dDZqQjBrdERzODBxQUU1aF93YzBVYjNsb1dwNXhGazVIUTlQVk5IMHFuVmJfRzNHLWNpZXdMcnBZWW5FTEIwWlRFdHJsTFNzay14T1RRR0NmNzRfQ0dsMHl3?oc=5",
       "date": "2026-12-02T19:15:08+00:00"
+     },
+     {
+      "title": "How Many Shares of Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends? - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYTNGcWFRWVZHSEVwT0VTb25hWUM1alZfZDlYX3ZwN2lNN0R3d2pVd1EwZEY2bjVlZXdaaTlsR3lWdmhCc0hTNXR3Q1ZHaWZkVHZVZEZxR0I1WmR5ZnhmUjdPLUQxTk9GZ253TWRKd3dOLUpCZVpodGVyQjlRRXdpdVA5el9DUUtXeVRsd3p6YkptcjRfX3pQcEZWZFlYaVBLRV8tcy1EMnU?oc=5",
+      "date": "2026-12-05T21:20:10+00:00"
      }
     ],
     "reddit": null,
@@ -4635,7 +4635,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 59.11,
     "currency": "USD",
-    "price_eur": 54.39,
+    "price_eur": 54.42,
     "market_cap_musd": 7172.0,
     "pe": 2.6,
     "target_upside_pct": 30.0,
@@ -5078,7 +5078,7 @@
     "sma50": 79.914,
     "sma200": 76.4145,
     "reco_mark": 1.5,
-    "target_price": 100.0349,
+    "target_price": 100.0391,
     "piotroski": 8.0,
     "altman": 2.15,
     "news": [
@@ -5088,9 +5088,9 @@
       "date": "2026-12-07T23:00:00+00:00"
      },
      {
-      "title": "TotalEnergies SE: Graphique de cours statique | TTE | FR0000120271 - Zonebourse",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQWN4Q2NWYmtLVVNwNlBrYUZUY3dhQW10UHFsUmJjQ1R5Yi1uME4xTFh0aFB5b0w2MWtCMzFnUnVJVWNHcDlhUWRtQ2t3VkZjYVgzSDFTRDNnZFNHZmM2T1I1SThZcmZMZTRkdkctUTh3ampBZFpLUmduOVkwdmt6OFoybkp1dw?oc=5",
-      "date": "2026-12-04T16:55:00+00:00"
+      "title": "TotalEnergies SE : JP Morgan est neutre sur le titre - Zonebourse Suisse",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFYeDM5TE1jYXJVR29aQmVFVEhuOFZJRXFNZjRoU3ZZWHVWV29xS2k2dFl4cGRpRnh1eW9KcS1kLVVKSTJfVWl2VThBX0s5QzBPaENSNGNnWU5kX0lVVlVocWRpS083ak5KY1JNOTZaVkx1alRHMVI0Q3I0WlY5bEQwQ3ZTbHVmd3dpWEVyRmprOHg5YXg5Ymc4UkNSbDQzd0hwMzRpZnNKbDNJLVdF?oc=5",
+      "date": "2026-12-07T14:03:35+00:00"
      },
      {
       "title": "TotalEnergies SE : Déclaration des Transactions sur Actions Propres - Business Wire",
@@ -5098,14 +5098,14 @@
       "date": "2026-12-08T07:00:00+00:00"
      },
      {
+      "title": "Un an après, les gains limités de la cotation américaine de TotalEnergies - L'Agefi",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWm5weXhVaWlkd2hHdXU1alFOaU1DVUF3dXJCemdaNFJuYTc2aTdhc0Y4OUpoa3Z5RFlEU09nWld1R0xrNnlVZmxsRlFmZ3I0ek1WN2ZyMnNDekxmVldSTGNndllia1M1cThKOTZnRXBFZ3RiNkRDcVgxZk4zZ0pia1hucU42VHNvWWcwNzA2QTNlci01bDNGS2pLblp4TnBVY2hfbFZTUnFiaVpsVnVn?oc=5",
+      "date": "2026-12-08T15:39:39+00:00"
+     },
+     {
       "title": "SBF 120 - Les actions à suivre vendredi: Sanofi, Engie, Dassault Systèmes, Derichebourg - Les Echos",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb0ZsTFBXZk1xQjBQbEhyanIwenllN2pBamMwbUhFdGZDOTRJLTRiY2RVZTZlbDN0NDVkTWtwaWFfT2NaYUdWSHlkWjZ2UDNaZU1TSmw2TXZNUlB5Z3FpbTV6OFFrRU45MUJ5ZDNDNWptWU9CdWxyZF9Ub0ZpMVc3SEg4VGVNZHVVVzA5d29selItMjJTWTRmWUxiamMwLTNxZF9ZTXhjSFVRV1FJVGFyMi0xa1FLMVRyUGVZYUZJOTBvb2U5eDN2bWxBeEcxS201RlRvSUtSTUNaNUFCQjJXdFI3R25JaE1lVXc?oc=5",
       "date": "2026-12-04T07:40:00+00:00"
-     },
-     {
-      "title": "Better Dividend Stock: TotalEnergies vs. Pfizer - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1U0QzdHOHVOSWl4Tk1EZ3ZFWFVSOGE2eHVvMkNaWkk4aWxqUFhhSVNBaVVhR1R5UFZVVWFQSk1JZC05aThuZXprY3NLYzZXaEczeVVPdVltVG1xcVZvQWg3NWFDQ3BHQ1B6RE5UQUV3S2dma0VFNWhCNnV6d0l2bg?oc=5",
-      "date": "2026-12-03T08:00:00+00:00"
      }
     ],
     "reddit": null,
@@ -5123,7 +5123,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 92.25,
     "currency": "NOK",
-    "price_eur": 8.63,
+    "price_eur": 8.61,
     "market_cap_musd": 4882.0,
     "pe": 6.6,
     "target_upside_pct": -88.0,
@@ -5565,7 +5565,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 231.8,
     "currency": "NOK",
-    "price_eur": 21.69,
+    "price_eur": 21.64,
     "market_cap_musd": 3407.0,
     "pe": 5.3,
     "target_upside_pct": -89.0,
@@ -5783,7 +5783,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 51.58,
     "currency": "USD",
-    "price_eur": 47.46,
+    "price_eur": 47.49,
     "market_cap_musd": 11483.0,
     "pe": 5.5,
     "target_upside_pct": 5.0,
@@ -5992,11 +5992,6 @@
       "date": "2026-12-06T15:38:54+00:00"
      },
      {
-      "title": "Frontline plc (FRO.OL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLWG9wS1ZDN0ZhTkxyeGtzWF84SzRkNmZjbnZNd3RYd3VjTGNGWVhLN1FfRThmX2V5LV9VMllNdkE4RDFuM1JaQWpGUkJvZFJJX0M2Uw?oc=5",
-      "date": "2026-12-05T13:43:19+00:00"
-     },
-     {
       "title": "Frontline (FRO) Short Interest & Short Float | Updated Dec 2026 $FRO - MarketBeat",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PaWpKb0lpYzNwX29RWXFQVGFHQXFIRDhESi1HeXg5dWUxV0x2bU1wcUxmc3lMZFpqNXJtWUxsOEtsMVpMdnJMdVBzU0MxSnRzNHhVS2puRktVMGRSVDIycEhmbFphSl9GS2c?oc=5",
       "date": "2026-12-04T08:00:00+00:00"
@@ -6005,6 +6000,11 @@
       "title": "Frontline Ltd. (FRO) stock price, news, quote and history - Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TYmZjSGsyZ185Mjd0cEpjS0ZCM21KWWhHajB5WjJMVkktZGJtWnVjSHZrSndJN2czLWNzOFAxVHBnR3M0eTFXRnNDbEpJSEdsNk1sVWdBZjMzaGgydjdWZA?oc=5",
       "date": "2026-12-06T07:15:25+00:00"
+     },
+     {
+      "title": "FRO vs STNG - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6M1lHSmRXemNHSDh4TWlSZUpqN3ZMaWJndmQ3enRabEgyNXhSV0VVdXYyOWpTRXVfVVpSZUN4YjRlb05Fb2s0c0JiVEt2MzdUdDJaZERLbDhuZw?oc=5",
+      "date": "2026-12-08T00:06:08+00:00"
      },
      {
       "title": "Top Frontline (FRO) Competitors 2026 - MarketBeat",
@@ -6027,7 +6027,7 @@
     "sector_family": "Industrie",
     "price": 324.41,
     "currency": "USD",
-    "price_eur": 298.53,
+    "price_eur": 298.67,
     "market_cap_musd": 9634.0,
     "pe": 19.0,
     "target_upside_pct": 13.0,
@@ -6231,6 +6231,16 @@
     "altman": 6.15,
     "news": [
      {
+      "title": "Acuity Inc. (AYI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QZ2hIYl9jbWpqdUNVOUdTbjZYVzlEZGhEZ1JVbC01b25TVUNwTURDZkFnai1FckVSVnNHVmEtbkVxY0hsallKVTNiSzFMV2J3?oc=5",
+      "date": "2026-12-04T21:35:14+00:00"
+     },
+     {
+      "title": "Can Acuity's $675M Parameter Deal Expand Its Data Center Reach? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDNRSG1XeDR1ZDBOZ2NTYkktb3g5dm50Q3FuRmg4TlQ4ZHBTZ1hienZoclRBUmpKVlM2Q3Q1a25nNDZtT3hHRFNjYmkyY3I5dTVGRDhHaXZXTmtuOGhoNm1zTmRpbkZlalQ4cUhlejl1U2RRX2FCMjhhYlVWQ0FyOWdYazVFV2VjdHVINWRxa2s1QnZtcTFz?oc=5",
+      "date": "2026-12-03T16:06:00+00:00"
+     },
+     {
       "title": "Acuity Inc. (AYI) Stock Forecasts - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEJyY3BfMHBRN2pGV0VIOE1uSjQ1RU9CTHN5VHo1X2ZhQ000OEE5Vm1oQUtMODF3R0k0bEVaRmlSYkgxS19ydWtrUUJ6WFpZOEdubmhPdkNTMGNDUGc3ODJpSTN3alN2ekNsOTVLLUdrdi1PWkllMlUyR296VDlaeldRaUF3UlQyQ3FmWGpYMA?oc=5",
       "date": "2026-12-02T19:26:57+00:00"
@@ -6244,16 +6254,6 @@
       "title": "Weekly Recap: Parameter deal for $675 million and Q1 results date set - TradingView",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNU1IMEV5TUlveXg5dGpjUTZnY2pmbS1EOWV4R2VXVDF0a3lBR1FEUmgtQ3k0aDdRUHNEaVJNTnY1V2ZqOTlQc2ZVbHI1RG1HNDBWa1pfT19vUVczNDJyYXRDRWN0dzkwd01NRU9QNGE1emlCSThnLUwtZjlfZ3UxTzZWRkNJLVZTcnMzZzJiaHZWbVlTQ05vX3VUZDYzNFdWejNZY0h4cV9tSXhQVDlBeVZLalpsaTBfQjNJMXROTjBWeklvY0JJZA?oc=5",
       "date": "2026-12-07T11:00:00+00:00"
-     },
-     {
-      "title": "Can Acuity's $675M Parameter Deal Expand Its Data Center Reach? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT2wwOUhRYlBqbkx0bE5uMzVSV2cwQnhFM3B3MkstbEdoWnVHSUNjUnFCc3pXSlZSWWJIanBoMldnajQwRl9YbTdPOG9MakdOTDVpRzh6S0FDNkw4UHJacjNSQW9Qem16WEhzaGZyZjIwMXRqcVJLSHdfUEltUENXSk1CM1dmWVN4Szd4Y1hSdmZ6RFZnTHRRWmFkN2pBeXpR?oc=5",
-      "date": "2026-12-03T16:06:00+00:00"
-     },
-     {
-      "title": "A proposed stock sale by Acuity (AYI) officer Neil Ashe follows a $7M sale he made on Oct. 28. - Stock Titan",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMkVySUx3MUxpNERxZFpDd1pEQU0taVJSMzhSQXZfX2Qwa203STVUd0R4TmhjYzlVMnZ2aWJRck8xNU1PV1VNb0lOQlFQMDFWUTkycUN4ZUxnS2JobkJGeVRfY3NEaUZodmYybEpHeUljdy1tcmdkMF9udzBTRHl2X2R3WDR3N0gzX1NLRmpLU2trWlk?oc=5",
-      "date": "2026-12-03T21:03:50+00:00"
      }
     ],
     "reddit": null,
@@ -6470,7 +6470,7 @@
     "sma50": 3764.83,
     "sma200": 3402.45,
     "reco_mark": 1.61,
-    "target_price": 58.1051,
+    "target_price": 58.1089,
     "piotroski": 9.0,
     "altman": 2.67,
     "news": [
@@ -7165,7 +7165,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 162.74,
     "currency": "USD",
-    "price_eur": 149.76,
+    "price_eur": 149.83,
     "market_cap_musd": 663853.0,
     "pe": 16.7,
     "target_upside_pct": 13.0,
@@ -7409,7 +7409,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 149.72,
     "currency": "USD",
-    "price_eur": 137.77,
+    "price_eur": 137.84,
     "market_cap_musd": 77627.0,
     "pe": 9.7,
     "target_upside_pct": 13.0,
@@ -7613,14 +7613,9 @@
     "altman": 3.99,
     "news": [
      {
-      "title": "EOG Resources, Inc. (EOG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByeVRlNlB4bWRETVNDVE01UEcydEhDbFo0MFFJRmhaWGVhVlNRazV0SlROVHF5dS0wc09ZMnlyMVRJaHg2bzJ1eDd5bmF6dGFz?oc=5",
-      "date": "2026-12-06T10:10:31+00:00"
-     },
-     {
-      "title": "EOG Resources Inc. stock outperforms competitors despite losses on the day - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSkxncFU1eTN4eHNCc3BxckpOZDNqaWtycks5cEZCY0F5aXE5dW84Z1A3bFJkV0RVdVF4MWIwTE5QbnJlbUs4VjNJWnFWR2d2bTBHMjhYeXpheG81TGFFemg2RGp6YkV3QmNxZzRjQkNDR0dqaXVSSkJtRGZjQUhpZnRMRGZJN0kzcXVHR1ItcFpJeW54MUpDSVNUUVJfNFl6bkRteXlmbUM2VXZmZXFPMndTTzBMa2pNOTVDYk9KcUJ3eE9UUnB2TktGZDZ0QQ?oc=5",
-      "date": "2026-12-03T21:44:00+00:00"
+      "title": "Is EOG Resources Stock Outperforming the S&P 500? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmpWNllzZzh6bHl2Mk1mV2JPQkQ1MXRLT0tNbkRfaHp3eFVNeGFIY0U4WVQ3OWlIcFlGaHJjenBEQi13UXpmRUgtZ0pDN1VRU2RNZzlhb0RIWEU1TDd3OUc1eEhCbWd4TjRPNkhKRENhTVhJQWJHbEdwZGlIaFRrSG0wTVFObjEzWmFoWWx1T2Z6dlZKMGtHS01LWlZTU3c1UHc?oc=5",
+      "date": "2026-12-04T13:44:54+00:00"
      },
      {
       "title": "Here's Why EOG Resources (EOG) is a Strong Momentum Stock - Nasdaq",
@@ -7633,9 +7628,14 @@
       "date": "2026-12-05T00:56:15+00:00"
      },
      {
-      "title": "Is EOG Resources Stock Outperforming the S&P 500? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmpWNllzZzh6bHl2Mk1mV2JPQkQ1MXRLT0tNbkRfaHp3eFVNeGFIY0U4WVQ3OWlIcFlGaHJjenBEQi13UXpmRUgtZ0pDN1VRU2RNZzlhb0RIWEU1TDd3OUc1eEhCbWd4TjRPNkhKRENhTVhJQWJHbEdwZGlIaFRrSG0wTVFObjEzWmFoWWx1T2Z6dlZKMGtHS01LWlZTU3c1UHc?oc=5",
-      "date": "2026-12-04T13:44:54+00:00"
+      "title": "EOG Resources (NYSE:EOG) - Stock Analysis - Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iS3d4OVNqOWo5TWxGTUQwLVdfcFVzaXpwZUFmMW8xMGp0X09tQ3pwZEJva05ZdXN0ZUFUTEI1ajA5aU94X0lOZ2tnUVpJdlF4eWFOdGVHZEhZV08zR0NPM0tXRUJuT1hsTUE5U2JR?oc=5",
+      "date": "2026-12-06T08:00:00+00:00"
+     },
+     {
+      "title": "EOG Resources Looks Undervalued: Should Investors Buy or Wait? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY0RIUmgyWUhfd1BlTmpNUWRpTWJkcUtCTzl0V0MyWDBLY2VlbFRTbzJjN3oxRXdqWGhPeTdlU0otUTJLS2dKVzA3N1BSWnd0NVVBOUt4Q2hiN0J6QnZMb2laeVRUd1VEdWNjZ3ZzZmlRR1diSmZXWHREaGdQUm0tSjZqd1EzOU1qYzB0dF9sRng1bTk4WGJIRVRmaktXMV9pR0hveXJnMEM0QQ?oc=5",
+      "date": "2026-12-04T13:42:00+00:00"
      }
     ],
     "reddit": null,
@@ -7653,7 +7653,7 @@
     "sector_family": "Technologie",
     "price": 46.29,
     "currency": "USD",
-    "price_eur": 42.6,
+    "price_eur": 42.62,
     "market_cap_musd": 7741.0,
     "pe": 13.5,
     "target_upside_pct": 5.0,
@@ -7897,7 +7897,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 87.0,
     "currency": "USD",
-    "price_eur": 80.06,
+    "price_eur": 80.1,
     "market_cap_musd": 3336.0,
     "pe": 4.9,
     "target_upside_pct": 9.0,
@@ -12272,7 +12272,7 @@
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found",
   "Stocktwits": "'NoneType' object has no attribute 'get'"
  },
- "duration_s": 83.0,
+ "duration_s": 103.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -12289,12 +12289,12 @@
     "cw8_entry_eur": 701.87,
     "source": "publication 07/12 11:00 (règles v2, univers < 20 €)",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 17.91,
+    "now_price_eur": 17.92,
     "cw8_now_eur": 692.67,
     "since": {
-     "stock_pct": 6.9,
+     "stock_pct": 7.0,
      "cw8_pct": -1.3,
-     "diff_pts": 8.2
+     "diff_pts": 8.3
     },
     "horizons": {
      "1m": {
@@ -12319,7 +12319,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "MHY0207T1001"
    },
    {
@@ -12334,7 +12334,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 47.2,
+    "now_price_eur": 47.22,
     "cw8_now_eur": 692.67,
     "since": {
      "stock_pct": 10.6,
@@ -12364,7 +12364,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "MHY2106R1100"
    },
    {
@@ -12379,7 +12379,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 318.57,
+    "now_price_eur": 318.72,
     "cw8_now_eur": 692.67,
     "since": {
      "stock_pct": -2.8,
@@ -12409,7 +12409,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "US91913Y1001"
    },
    {
@@ -12424,7 +12424,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Matériaux de base",
-    "now_price_eur": 242.72,
+    "now_price_eur": 242.83,
     "cw8_now_eur": 692.67,
     "since": {
      "stock_pct": -3.7,
@@ -12454,7 +12454,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "US6703461052"
    },
    {
@@ -12469,12 +12469,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 87.05,
+    "now_price_eur": 87.09,
     "cw8_now_eur": 692.67,
     "since": {
-     "stock_pct": 4.7,
+     "stock_pct": 4.8,
      "cw8_pct": -0.6,
-     "diff_pts": 5.3
+     "diff_pts": 5.4
     },
     "horizons": {
      "1m": {
@@ -12499,7 +12499,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "BMG8726X1065"
    },
    {
@@ -12514,7 +12514,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 333.19,
+    "now_price_eur": 333.35,
     "cw8_now_eur": 692.67,
     "since": {
      "stock_pct": -3.7,
@@ -12544,7 +12544,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "US56585A1025"
    },
    {
@@ -12561,12 +12561,12 @@
     "score": 86,
     "rank": 4,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 94.98,
+    "now_price_eur": 95.03,
     "cw8_now_eur": 692.67,
     "since": {
-     "stock_pct": 1.3,
+     "stock_pct": 1.4,
      "cw8_pct": -0.2,
-     "diff_pts": 1.5
+     "diff_pts": 1.6
     },
     "horizons": {
      "1m": {
@@ -12591,7 +12591,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "BMG812761002"
    },
    {
@@ -12608,12 +12608,12 @@
     "score": 86,
     "rank": 5,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 59.81,
+    "now_price_eur": 59.84,
     "cw8_now_eur": 692.67,
     "since": {
-     "stock_pct": 0.6,
+     "stock_pct": 0.7,
      "cw8_pct": -0.2,
-     "diff_pts": 0.8
+     "diff_pts": 0.9
     },
     "horizons": {
      "1m": {
@@ -12638,7 +12638,7 @@
       "diff_pts": null
      }
     },
-    "days": 1,
+    "days": 2,
     "isin": "US25787G1004"
    },
    {
@@ -12655,12 +12655,12 @@
     "score": 90,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 75.81,
+    "now_price_eur": 75.84,
     "cw8_now_eur": 692.67,
     "since": {
-     "stock_pct": -0.0,
+     "stock_pct": 0.0,
      "cw8_pct": 0.0,
-     "diff_pts": -0.0
+     "diff_pts": 0.0
     },
     "horizons": {
      "1m": {
@@ -12685,14 +12685,14 @@
       "diff_pts": null
      }
     },
-    "days": 0,
+    "days": 1,
     "isin": "MHY7542C1306"
    }
   ],
   "stats": {
    "n": 9,
    "n_compared": 9,
-   "avg_stock_pct": 1.5,
+   "avg_stock_pct": 1.6,
    "avg_cw8_pct": -0.5,
    "beat_cw8": 5,
    "beat_cw8_pct": 56,
@@ -12715,52 +12715,52 @@
     "beat_cw8_pct": null
    }
   },
-  "summary": "Bilan du radar : 9 actions suivies ; depuis l'entrée, moyenne +1,5 % contre −0,5 % pour le CW8 ; 5 sur 9 battent le CW8 (56 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "summary": "Bilan du radar : 9 actions suivies ; depuis l'entrée, moyenne +1,6 % contre −0,5 % pour le CW8 ; 5 sur 9 battent le CW8 (56 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
   "added_today": []
  },
  "briefing": {
-  "bilan_radar": "Bilan du radar : 9 actions suivies ; depuis l'entrée, moyenne +1,5 % contre −0,5 % pour le CW8 ; 5 sur 9 battent le CW8 (56 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "bilan_radar": "Bilan du radar : 9 actions suivies ; depuis l'entrée, moyenne +1,6 % contre −0,5 % pour le CW8 ; 5 sur 9 battent le CW8 (56 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
   "comparatif": {
-   "summary": "Test des règles de vente (papier) : A « Règle du radar » +13,84 € brut (+4,84 € net) ; B « Ta règle +8 % » +13,84 € brut (+1,27 € net) ; CW8 −4,77 € brut — sur 9 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
+   "summary": "Test des règles de vente (papier) : A « Règle du radar » +13,48 € brut (+4,48 € net) ; B « Ta règle +8 % » +13,48 € brut (+0,92 € net) ; CW8 −3,47 € brut — sur 9 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
    "verdict_1m_from": "2027-01-07",
    "verdict_3m_from": "2027-03-07",
    "as_of_close": "2026-12-08",
    "A": {
     "invested_eur": 900.0,
-    "value_eur": 913.84,
-    "gain_eur": 13.84,
+    "value_eur": 913.48,
+    "gain_eur": 13.48,
     "gain_pct": 1.5,
     "fees_eur": 9.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 4.84,
+    "net_gain_eur": 4.48,
     "net_gain_pct": 0.5,
     "n_sales": 0,
     "n_open": 9
    },
    "B": {
     "invested_eur": 900.0,
-    "value_eur": 913.84,
-    "gain_eur": 13.84,
+    "value_eur": 913.48,
+    "gain_eur": 13.48,
     "gain_pct": 1.5,
     "fees_eur": 10.0,
-    "realized_after_fees_eur": 8.56,
-    "tax_eur": 2.57,
-    "net_gain_eur": 1.27,
+    "realized_after_fees_eur": 8.51,
+    "tax_eur": 2.55,
+    "net_gain_eur": 0.92,
     "net_gain_pct": 0.1,
     "n_sales": 1,
     "n_open": 8
    },
    "CW8": {
     "invested_eur": 900.0,
-    "value_eur": 895.23,
-    "gain_eur": -4.77,
-    "gain_pct": -0.5,
+    "value_eur": 896.53,
+    "gain_eur": -3.47,
+    "gain_pct": -0.4,
     "fees_eur": 9.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": -13.77,
-    "net_gain_pct": -1.5,
+    "net_gain_eur": -12.47,
+    "net_gain_pct": -1.4,
     "n_sales": 0,
     "n_open": 9
    }
@@ -12769,7 +12769,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-08T23:27:45+01:00",
+  "updated_at": "2026-12-09T01:49:50+01:00",
   "as_of_close": "2026-12-08",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -12786,40 +12786,40 @@
   "totals": {
    "A": {
     "invested_eur": 900.0,
-    "value_eur": 913.84,
-    "gain_eur": 13.84,
+    "value_eur": 913.48,
+    "gain_eur": 13.48,
     "gain_pct": 1.5,
     "fees_eur": 9.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 4.84,
+    "net_gain_eur": 4.48,
     "net_gain_pct": 0.5,
     "n_sales": 0,
     "n_open": 9
    },
    "B": {
     "invested_eur": 900.0,
-    "value_eur": 913.84,
-    "gain_eur": 13.84,
+    "value_eur": 913.48,
+    "gain_eur": 13.48,
     "gain_pct": 1.5,
     "fees_eur": 10.0,
-    "realized_after_fees_eur": 8.56,
-    "tax_eur": 2.57,
-    "net_gain_eur": 1.27,
+    "realized_after_fees_eur": 8.51,
+    "tax_eur": 2.55,
+    "net_gain_eur": 0.92,
     "net_gain_pct": 0.1,
     "n_sales": 1,
     "n_open": 8
    },
    "CW8": {
     "invested_eur": 900.0,
-    "value_eur": 895.23,
-    "gain_eur": -4.77,
-    "gain_pct": -0.5,
+    "value_eur": 896.53,
+    "gain_eur": -3.47,
+    "gain_pct": -0.4,
     "fees_eur": 9.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": -13.77,
-    "net_gain_pct": -1.5,
+    "net_gain_eur": -12.47,
+    "net_gain_pct": -1.4,
     "n_sales": 0,
     "n_open": 9
    }
@@ -12834,7 +12834,7 @@
     "entry_price": 18.18,
     "entry_price_eur": 16.75,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 17.91,
+    "last_close_eur": 17.9,
     "pct_vs_entry": 6.9,
     "radar_sell_today": {
      "known": true,
@@ -12853,16 +12853,16 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 106.91,
+     "open_value_eur": 106.87,
      "cash_eur": 0.0,
-     "value_eur": 106.91,
-     "gain_eur": 6.91,
+     "value_eur": 106.87,
+     "gain_eur": 6.87,
      "gain_pct": 6.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -12873,10 +12873,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 106.91,
+     "open_value_eur": 106.87,
      "cash_eur": 0.0,
-     "value_eur": 106.91,
-     "gain_eur": 6.91,
+     "value_eur": 106.87,
+     "gain_eur": 6.87,
      "gain_pct": 6.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -12886,10 +12886,10 @@
     },
     "CW8": {
      "entry_eur": 701.87,
-     "now_eur": 692.67,
-     "value_eur": 98.69,
-     "gain_eur": -1.31,
-     "gain_pct": -1.3
+     "now_eur": 693.81,
+     "value_eur": 98.85,
+     "gain_eur": -1.15,
+     "gain_pct": -1.1
     }
    },
    {
@@ -12901,8 +12901,8 @@
     "entry_price": 46.42,
     "entry_price_eur": 42.69,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 47.2,
-    "pct_vs_entry": 10.6,
+    "last_close_eur": 47.18,
+    "pct_vs_entry": 10.5,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -12920,17 +12920,17 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 110.56,
+     "open_value_eur": 110.51,
      "cash_eur": 0.0,
-     "value_eur": 110.56,
-     "gain_eur": 10.56,
-     "gain_pct": 10.6,
+     "value_eur": 110.51,
+     "gain_eur": 10.51,
+     "gain_pct": 10.5,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -12941,12 +12941,12 @@
      "status": "vendue",
      "remaining_frac": 0.0,
      "open_value_eur": 0.0,
-     "cash_eur": 110.56,
-     "value_eur": 110.56,
-     "gain_eur": 10.56,
-     "gain_pct": 10.6,
-     "realized_gain_eur": 10.56,
-     "realized_after_fees_eur": 8.56,
+     "cash_eur": 110.51,
+     "value_eur": 110.51,
+     "gain_eur": 10.51,
+     "gain_pct": 10.5,
+     "realized_gain_eur": 10.51,
+     "realized_after_fees_eur": 8.51,
      "fees_eur": 2.0,
      "n_sales": 1,
      "sales": [
@@ -12955,22 +12955,22 @@
        "reason": "+8 % atteint : tout vendre",
        "fraction": 1.0,
        "fraction_label": "tout",
-       "close_eur": 47.2,
-       "pct_vs_entry": 10.6,
-       "proceeds_eur": 110.56,
+       "close_eur": 47.18,
+       "pct_vs_entry": 10.5,
+       "proceeds_eur": 110.51,
        "cost_eur": 100.0,
-       "gain_eur": 10.56,
-       "gain_after_fees_eur": 8.56,
+       "gain_eur": 10.51,
+       "gain_after_fees_eur": 8.51,
        "fee_eur": 2.0
       }
      ]
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 692.67,
-     "value_eur": 99.37,
-     "gain_eur": -0.63,
-     "gain_pct": -0.6
+     "now_eur": 693.81,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -12982,7 +12982,7 @@
     "entry_price": 356.38,
     "entry_price_eur": 327.77,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 318.56,
+    "last_close_eur": 318.44,
     "pct_vs_entry": -2.8,
     "radar_sell_today": {
      "known": true,
@@ -13001,16 +13001,16 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 97.19,
+     "open_value_eur": 97.15,
      "cash_eur": 0.0,
-     "value_eur": 97.19,
-     "gain_eur": -2.81,
+     "value_eur": 97.15,
+     "gain_eur": -2.85,
      "gain_pct": -2.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13021,10 +13021,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 97.19,
+     "open_value_eur": 97.15,
      "cash_eur": 0.0,
-     "value_eur": 97.19,
-     "gain_eur": -2.81,
+     "value_eur": 97.15,
+     "gain_eur": -2.85,
      "gain_pct": -2.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13034,10 +13034,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 692.67,
-     "value_eur": 99.37,
-     "gain_eur": -0.63,
-     "gain_pct": -0.6
+     "now_eur": 693.81,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -13049,8 +13049,8 @@
     "entry_price": 274.16,
     "entry_price_eur": 252.15,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 242.71,
-    "pct_vs_entry": -3.7,
+    "last_close_eur": 242.62,
+    "pct_vs_entry": -3.8,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -13068,17 +13068,17 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 96.26,
+     "open_value_eur": 96.22,
      "cash_eur": 0.0,
-     "value_eur": 96.26,
-     "gain_eur": -3.74,
-     "gain_pct": -3.7,
+     "value_eur": 96.22,
+     "gain_eur": -3.78,
+     "gain_pct": -3.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -13088,11 +13088,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 96.26,
+     "open_value_eur": 96.22,
      "cash_eur": 0.0,
-     "value_eur": 96.26,
-     "gain_eur": -3.74,
-     "gain_pct": -3.7,
+     "value_eur": 96.22,
+     "gain_eur": -3.78,
+     "gain_pct": -3.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -13101,10 +13101,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 692.67,
-     "value_eur": 99.37,
-     "gain_eur": -0.63,
-     "gain_pct": -0.6
+     "now_eur": 693.81,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -13116,7 +13116,7 @@
     "entry_price": 90.4,
     "entry_price_eur": 83.14,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 87.05,
+    "last_close_eur": 87.02,
     "pct_vs_entry": 4.7,
     "radar_sell_today": {
      "known": true,
@@ -13135,16 +13135,16 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 104.7,
+     "open_value_eur": 104.66,
      "cash_eur": 0.0,
-     "value_eur": 104.7,
-     "gain_eur": 4.7,
+     "value_eur": 104.66,
+     "gain_eur": 4.66,
      "gain_pct": 4.7,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13155,10 +13155,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 104.7,
+     "open_value_eur": 104.66,
      "cash_eur": 0.0,
-     "value_eur": 104.7,
-     "gain_eur": 4.7,
+     "value_eur": 104.66,
+     "gain_eur": 4.66,
      "gain_pct": 4.7,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13168,10 +13168,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 692.67,
-     "value_eur": 99.37,
-     "gain_eur": -0.63,
-     "gain_pct": -0.6
+     "now_eur": 693.81,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -13183,7 +13183,7 @@
     "entry_price": 376.21,
     "entry_price_eur": 346.0,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 333.19,
+    "last_close_eur": 333.06,
     "pct_vs_entry": -3.7,
     "radar_sell_today": {
      "known": true,
@@ -13202,16 +13202,16 @@
       "altman": 4.16520298389415,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 96.3,
+     "open_value_eur": 96.26,
      "cash_eur": 0.0,
-     "value_eur": 96.3,
-     "gain_eur": -3.7,
+     "value_eur": 96.26,
+     "gain_eur": -3.74,
      "gain_pct": -3.7,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13222,10 +13222,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 96.3,
+     "open_value_eur": 96.26,
      "cash_eur": 0.0,
-     "value_eur": 96.3,
-     "gain_eur": -3.7,
+     "value_eur": 96.26,
+     "gain_eur": -3.74,
      "gain_pct": -3.7,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13235,10 +13235,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 692.67,
-     "value_eur": 99.37,
-     "gain_eur": -0.63,
-     "gain_pct": -0.6
+     "now_eur": 693.81,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -13250,7 +13250,7 @@
     "entry_price": 101.91,
     "entry_price_eur": 93.75,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 94.98,
+    "last_close_eur": 94.95,
     "pct_vs_entry": 1.3,
     "radar_sell_today": {
      "known": true,
@@ -13269,16 +13269,16 @@
       "altman": 3.43,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 101.32,
+     "open_value_eur": 101.28,
      "cash_eur": 0.0,
-     "value_eur": 101.32,
-     "gain_eur": 1.32,
+     "value_eur": 101.28,
+     "gain_eur": 1.28,
      "gain_pct": 1.3,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13289,10 +13289,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 101.32,
+     "open_value_eur": 101.28,
      "cash_eur": 0.0,
-     "value_eur": 101.32,
-     "gain_eur": 1.32,
+     "value_eur": 101.28,
+     "gain_eur": 1.28,
      "gain_pct": 1.3,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13302,10 +13302,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 692.67,
-     "value_eur": 99.84,
-     "gain_eur": -0.16,
-     "gain_pct": -0.2
+     "now_eur": 693.81,
+     "value_eur": 100.0,
+     "gain_eur": 0.0,
+     "gain_pct": 0.0
     }
    },
    {
@@ -13317,7 +13317,7 @@
     "entry_price": 64.62,
     "entry_price_eur": 59.45,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 59.81,
+    "last_close_eur": 59.79,
     "pct_vs_entry": 0.6,
     "radar_sell_today": {
      "known": true,
@@ -13336,16 +13336,16 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 100.61,
+     "open_value_eur": 100.57,
      "cash_eur": 0.0,
-     "value_eur": 100.61,
-     "gain_eur": 0.61,
+     "value_eur": 100.57,
+     "gain_eur": 0.57,
      "gain_pct": 0.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13356,10 +13356,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 100.61,
+     "open_value_eur": 100.57,
      "cash_eur": 0.0,
-     "value_eur": 100.61,
-     "gain_eur": 0.61,
+     "value_eur": 100.57,
+     "gain_eur": 0.57,
      "gain_pct": 0.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13369,10 +13369,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 692.67,
-     "value_eur": 99.84,
-     "gain_eur": -0.16,
-     "gain_pct": -0.2
+     "now_eur": 693.81,
+     "value_eur": 100.0,
+     "gain_eur": 0.0,
+     "gain_pct": 0.0
     }
    },
    {
@@ -13384,7 +13384,7 @@
     "entry_price": 82.38,
     "entry_price_eur": 75.81,
     "last_close_date": "2026-12-08",
-    "last_close_eur": 75.81,
+    "last_close_eur": 75.78,
     "pct_vs_entry": -0.0,
     "radar_sell_today": {
      "known": true,
@@ -13403,16 +13403,16 @@
       "altman": 4.94,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-08T23:27:45+01:00"
+      "checked_at": "2026-12-09T01:49:50+01:00"
      }
     },
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.99,
+     "open_value_eur": 99.96,
      "cash_eur": 0.0,
-     "value_eur": 99.99,
-     "gain_eur": -0.01,
+     "value_eur": 99.96,
+     "gain_eur": -0.04,
      "gain_pct": -0.0,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13423,10 +13423,10 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.99,
+     "open_value_eur": 99.96,
      "cash_eur": 0.0,
-     "value_eur": 99.99,
-     "gain_eur": -0.01,
+     "value_eur": 99.96,
+     "gain_eur": -0.04,
      "gain_pct": -0.0,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
@@ -13438,11 +13438,11 @@
      "entry_eur": 692.67,
      "now_eur": 692.67,
      "value_eur": 100.0,
-     "gain_eur": -0.0,
-     "gain_pct": -0.0
+     "gain_eur": 0.0,
+     "gain_pct": 0.0
     }
    }
   ],
-  "summary": "Test des règles de vente (papier) : A « Règle du radar » +13,84 € brut (+4,84 € net) ; B « Ta règle +8 % » +13,84 € brut (+1,27 € net) ; CW8 −4,77 € brut — sur 9 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+  "summary": "Test des règles de vente (papier) : A « Règle du radar » +13,48 € brut (+4,48 € net) ; B « Ta règle +8 % » +13,48 € brut (+0,92 € net) ; CW8 −3,47 € brut — sur 9 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
  }
 }
