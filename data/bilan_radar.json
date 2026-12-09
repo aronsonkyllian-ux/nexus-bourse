@@ -123,7 +123,22 @@
    "score": 90,
    "rank": 3,
    "source": "radar"
+  },
+  {
+   "ticker": "SENEA",
+   "name": "Seneca Foods Corporation Class A",
+   "yahoo_symbol": "SENEA",
+   "currency": "USD",
+   "first_date": "2026-12-09",
+   "first_time": null,
+   "entry_price": 35.1,
+   "entry_price_eur": 32.24,
+   "cw8_entry_eur": 696.53,
+   "sector_family": "Consommation de base",
+   "score": 86,
+   "rank": 5,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-09T08:30:15+01:00"
+ "updated_at": "2026-12-09T17:00:50+01:00"
 }

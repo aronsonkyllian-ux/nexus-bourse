@@ -25,15 +25,24 @@ function prosView(p){if(!p)return "";
  (p.forum||[]).forEach(f=>{h+=`<div class="role">•<div>${esc(f.text)}${f.url?` <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.source||"forum")}</a>`:""}</div></div>`});
  if(p.links&&p.links.length)h+=`<div class="sub" style="margin-top:6px">${p.links.map(l=>`<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join(" · ")}</div>`;
  return h+"</div>"}
-function spark(v){if(!v||v.length<5)return"";const a=v.filter(x=>x!=null),mn=Math.min(...a),mx=Math.max(...a),w=300,h=42;
- const p=a.map((x,i)=>`${(i/(a.length-1)*w).toFixed(1)},${(h-2-(x-mn)/((mx-mn)||1)*(h-4)).toFixed(1)}`).join(" ");
- const up=a[a.length-1]>=a[0];return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline fill="none" stroke="${up?"#2ea043":"#f85149"}" stroke-width="2" points="${p}"/></svg>`}
+function spark(v,o){o=o||{};if(!v||v.length<5)return"";const a=v.filter(x=>x!=null),mn=Math.min(...a),mx=Math.max(...a),w=300,h=o.h||42;
+ const p=a.map((x,i)=>(i/(a.length-1)*w).toFixed(1)+","+(h-3-(x-mn)/((mx-mn)||1)*(h-6)).toFixed(1)).join(" ");
+ const up=a[a.length-1]>=a[0],col=up?"#00ff9c":"#ff3b5c",id="sg"+(++SPK);
+ return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true" style="height:${h}px"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".30"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs><polygon fill="url(#${id})" points="0,${h} ${p} ${w},${h}"/><polyline fill="none" stroke="${col}" stroke-width="1.8" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round" points="${p}"/></svg>`}
+let SPK=0;
+// monogramme coloré (pas de logo : aucune source libre fiable sans domaine) + badge de signal
+function mono(t){const k=String(t||"?").split(":").pop().split(".")[0];let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))%360;
+ return `<span class="mono" style="--h:${h}" aria-hidden="true">${esc(k.slice(0,4))}</span>`}
+function badge(l,txt){return `<span class="badge ${esc(l||"unknown")}">${esc(txt||L[l]||l||"—")}</span>`}
+function sp1m(x){if(!x.spark||x.spark.length<5)return "";const a=x.spark,ch=(a[a.length-1]/a[0]-1)*100;
+ return `<div class="sparkrow"><div class="sub">1 mois <b class="${pcCls(ch)}">${pc(ch)}</b></div>${spark(a,{h:38})}</div>`}
+function scoreBar(x){return x.score==null?"":`<div class="meter"><span>Score</span><div class="bar"><i style="width:${Math.max(0,Math.min(100,x.score))}%"></i></div><b>${fmt(x.score,0)}/100</b></div>`}
 function count(items,keys){keys=keys||["green","orange","red"];const c={};(items||[]).forEach(i=>c[i.light]=(c[i.light]||0)+1);
  return `<div class="summary">${keys.map(k=>`<div class="card"><div class="row" style="justify-content:center">${dot(k)}<span class="big">${c[k]||0}</span></div><div class="sub">${L[k]||k}</div></div>`).join("")}</div>`}
 function etf(d){const shown=(d.etfs||[]).filter(e=>e.show!==false);
  let h=`<h2>Quand acheter le CW8</h2><div class="card"><div class="sub">Le CW8 contient déjà ~1 500 grandes entreprises du monde (USA, Nasdaq, Europe…) : un seul ETF suffit.</div><div class="sub" style="margin-top:6px">${esc((d.dca&&d.dca.note)||"")}</div></div>`;
- for(const e of shown){h+=`<div class="card open"><div class="row">${dot(e.light)}<div><div class="t">${esc(e.signal_label||L[e.light]||e.name)}</div><div class="sub">${esc(e.name)} · ${esc(e.ticker)}${e.ter!=null?` · frais ${fmt(e.ter,2)} %/an`:""}</div>${isinHtml(e.isin,true)}${tgtHtml(e.adapted_target,{cur:e.currency})}</div><div class="right"><div class="big">${fmt(e.price,2)}</div><div class="sub">${esc(e.currency||"EUR")}</div></div></div>
- ${spark(e.spark)}<div class="sub">3 mois ${fmt(e.from_3m_high)} % sous le plus haut · 12 mois ${fmt(e.perf_12m)} % · ${fmt(e.from_52w_high)} % sous le plus haut 52 sem.${e.last_signal?` · dernier signal le ${new Date(e.last_signal).toLocaleDateString("fr-FR")}`:""}</div>
+ for(const e of shown){h+=`<div class="card open"><div class="row">${mono(e.ticker)}<div><div class="t">${esc(e.signal_label||L[e.light]||e.name)}</div><div class="sub">${esc(e.name)} · ${esc(e.ticker)}${e.ter!=null?` · frais ${fmt(e.ter,2)} %/an`:""}</div></div><div class="right"><div class="big">${fmt(e.price,2)}</div><div class="sub">${esc(e.currency||"EUR")}</div></div></div>
+ ${isinHtml(e.isin,true)}${tgtHtml(e.adapted_target,{cur:e.currency})}${spark(e.spark,{h:56})}<div class="sub">3 mois ${fmt(e.from_3m_high)} % sous le plus haut · 12 mois ${fmt(e.perf_12m)} % · ${fmt(e.from_52w_high)} % sous le plus haut 52 sem.${e.last_signal?` · dernier signal le ${new Date(e.last_signal).toLocaleDateString("fr-FR")}`:""}</div>
  <div class="reason">${esc(e.reason)}</div><div><span class="pill">Réplication : ${esc(e.replication)}</span><span class="pill">PEA : ${esc(e.pea)}</span><span class="pill">Trade Republic</span></div>${roles(e.roles)}${prosView(e.pros)}</div>`}
  return h}
 function crypto(d){const c=d.crypto;if(!c.available)return `<div class="card warn">${esc(c.note)}</div>`;
@@ -46,8 +55,8 @@ function checklist(x){if(!x.checklist)return "";let h=`<div class="roles"><div c
 function stocks(d){const s=d.stocks;if(!s.available)return `<div class="card warn">Le filtre d'actions n'a pas répondu aujourd'hui.</div>`;
  CMPT={};((d.comparatif_regles||{}).picks||[]).forEach(q=>{if(q.adapted_target_pct!=null)CMPT[q.ticker]={pct:q.adapted_target_pct,vol_pct:q.adapted_vol_pct,months:3,price_eur:q.target_price_eur}});
  let h=bilan(d.bilan_radar)+comparatif(d.comparatif_regles)+`<div class="card"><div class="sub">${esc(s.rules)} ${s.screened} actions passent le filtre aujourd'hui.</div><div class="sub" style="margin-top:6px">Pas de limite de prix par part : Trade Republic permet d'acheter des fractions. Disponibilité : probable pour ces grandes bourses, à vérifier dans l'appli. Vert = à étudier, petite ligne de 5 % max du budget. Ce n'est pas un ordre d'achat.</div></div>`+count(s.items);
- for(const x of s.items){h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(x.light)}<div><div class="t">${esc(x.ticker)} · ${esc(x.name)}</div><div class="sub">${esc(x.zone)} · ${esc(x.exchange)} · ${esc(x.sector_family||x.sector||"sans secteur")}</div></div><div class="right"><div class="big">${fmt(x.price,2)}</div><div class="sub">${esc(x.currency||"")} / part${x.currency&&x.currency!=="EUR"?` ≈ ${fmt(x.price_eur,2)} €`:""}</div></div></div>
- ${isinHtml(x.isin,true)}${tgtHtml(x.adapted_target,{cur:x.currency})}
+ for(const x of s.items){h+=`<div class="card" onclick="this.classList.toggle('open')"><div class="row">${mono(x.ticker)}<div><div class="t">${esc(x.ticker)} · ${esc(x.name)}</div><div class="sub">${esc(x.zone)} · ${esc(x.exchange)} · ${esc(x.sector_family||x.sector||"sans secteur")}</div></div><div class="right"><div class="big">${fmt(x.price,2)}</div><div class="sub">${esc(x.currency||"")} / part${x.currency&&x.currency!=="EUR"?` ≈ ${fmt(x.price_eur,2)} €`:""}</div>${badge(x.light,{green:"À étudier",orange:"Surveiller",red:"Non"}[x.light])}</div></div>
+ ${isinHtml(x.isin,true)}${tgtHtml(x.adapted_target,{cur:x.currency})}${sp1m(x)}${scoreBar(x)}
  <div class="sub">PER ${fmt(x.pe)} · objectif analystes ${x.target_upside_pct==null?"—":(x.target_upside_pct>0?"+":"")+fmt(x.target_upside_pct,0)+" %"} · 3 mois ${fmt(x.perf_3m)} % · 12 mois ${fmt(x.perf_12m)} % · cap. ${fmt(x.market_cap_musd,0)} M$</div>
  <div class="reason">${esc(x.reason)}</div><div><span class="pill">${esc(x.account)}</span><span class="pill">Trade Republic : ${esc(x.trade_republic)}</span><a class="pill" href="${esc(x.tv)}" target="_blank" rel="noopener">Graphique</a></div>${roles(x.roles,RS)}${checklist(x)}${x.pros?prosView(x.pros):""}</div>`}
  h+=watch(s);return h}
@@ -60,14 +69,16 @@ function bilan(b){if(!b||!(b.picks||[]).length)return "";
  let h=`<h2>Bilan du radar</h2><div class="card"><div class="sub">${esc(b.note||"")}</div><div class="reason"><b>${esc(b.summary||"")}</b></div>
  <div class="summary" style="margin-top:8px"><div class="card"><div class="sub">Moyenne des choix</div><b class="${pcCls(st.avg_stock_pct)}">${pc(st.avg_stock_pct)}</b></div><div class="card"><div class="sub">CW8 même période</div><b class="${pcCls(st.avg_cw8_pct)}">${pc(st.avg_cw8_pct)}</b></div><div class="card"><div class="sub">Choix qui battent le CW8</div><b>${st.beat_cw8_pct==null?"—":fmt(st.beat_cw8_pct,0)+" %"}</b></div></div></div>`;
  for(const p of b.picks){const s=p.since||{},H=p.horizons||{};
-  h+=`<div class="card"><div class="row"><div><div class="t">${esc(p.ticker)} · ${esc(p.name||"")}</div>${isinHtml(p.isin,true)}${tgtHtml(CMPT[p.ticker],{note:"depuis le prix d'entrée"})}<div class="sub">Entrée le ${new Date(p.first_date).toLocaleDateString("fr-FR")} · ${fmt(p.entry_price,2)} ${esc(p.currency||"")}${p.entry_price_eur!=null&&p.currency!=="EUR"?` ≈ ${eur2(p.entry_price_eur)}`:""}${p.sector_family?` · ${esc(p.sector_family)}`:""}</div></div><div class="right"><div class="big ${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</div><div class="sub">CW8 ${pc(s.cw8_pct)}</div></div></div>
+  h+=`<div class="card"><div class="row">${mono(p.ticker)}<div><div class="t">${esc(p.ticker)} · ${esc(p.name||"")}</div>${isinHtml(p.isin,true)}<div class="sub">Entrée le ${new Date(p.first_date).toLocaleDateString("fr-FR")} · ${fmt(p.entry_price,2)} ${esc(p.currency||"")}${p.entry_price_eur!=null&&p.currency!=="EUR"?` ≈ ${eur2(p.entry_price_eur)}`:""}${p.sector_family?` · ${esc(p.sector_family)}`:""}</div></div><div class="right"><div class="big ${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</div><div class="sub">CW8 ${pc(s.cw8_pct)}</div></div></div>
+  ${tgtHtml(CMPT[p.ticker],{note:"depuis le prix d'entrée",prog:s.stock_pct})}
   <div class="sub" style="margin-top:6px">Depuis l'entrée : action <b class="${pcCls(s.stock_pct)}">${pc(s.stock_pct)}</b> · CW8 <b class="${pcCls(s.cw8_pct)}">${pc(s.cw8_pct)}</b>${s.diff_pts!=null?` · écart ${s.diff_pts>0?"+":""}${fmt(s.diff_pts,1)} pts`:""}</div>
   <div class="hz"><div><span class="sub">à 1 mois</span><br>${hz(H["1m"])}</div><div><span class="sub">à 3 mois</span><br>${hz(H["3m"])}</div><div><span class="sub">à 6 mois</span><br>${hz(H["6m"])}</div></div></div>`}
  return h}
 function tgtHtml(t,o){o=o||{};if(!t||t.pct==null)return "";
  const p=o.price!=null?o.price:t.price_eur;
  const loc=(o.price==null&&t.price_local!=null&&o.cur&&o.cur!=="EUR")?` (${fmt(t.price_local,2)} ${esc(o.cur)})`:"";
- return `<div class="sub tgt">🎯 Objectif adapté : <b>+${fmt(t.pct,0)} %</b>${p!=null?` → <b>${eur2(p)}</b>${loc}`:""} · délai typique ≈ ${t.months||3} mois (indicatif) · volatilité ${t.vol_pct==null?"—":fmt(t.vol_pct,0)} %/an${o.note?" · "+esc(o.note):""}</div>`}
+ const bar=(o.prog!=null&&t.pct)?`<div class="meter"><span>Chemin vers l'objectif</span><div class="bar ${o.prog<0?"neg":""}"><i style="width:${Math.max(0,Math.min(100,o.prog/t.pct*100)).toFixed(0)}%"></i></div><b class="${o.prog<0?"neg":"pos"}">${pc(o.prog)} / +${fmt(t.pct,0)} %</b></div>`:"";
+ return `<div class="sub tgt">🎯 Objectif adapté : <b>+${fmt(t.pct,0)} %</b>${p!=null?` → <b>${eur2(p)}</b>${loc}`:""} · délai typique ≈ ${t.months||3} mois (indicatif) · volatilité ${t.vol_pct==null?"—":fmt(t.vol_pct,0)} %/an${o.note?" · "+esc(o.note):""}${bar}</div>`}
 let CMPT={};
 const eur2=v=>v==null?"—":Number(v).toLocaleString("fr-FR",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 function watch(s){const sm=s.pipeline&&s.pipeline.smart_money;const w=(sm&&(sm.watch||sm.watch_under_20))||[];
@@ -81,10 +92,11 @@ function method(d){const m=d.method||{};let h="";
  h+=`<div class="card"><div class="t">Les rôles (pour les actions)</div>${Object.keys(RS).map(k=>m[k]?`<div class="role">•<div><b>${RS[k]}</b> : ${esc(m[k])}</div></div>`:"").join("")}<div class="role">•<div><b>Décision</b> : ${esc(m.decision)}</div></div></div>`;
  h+=`<div class="card"><div class="t">Sources du jour</div>${Object.entries(d.sources).map(([k,v])=>`<div class="role">${dot(v==="ok"?"green":v==="partiel"?"orange":"red")}<div>${esc(k)} : ${esc(v)}${d.source_errors[k]?` <span class="sub">(${esc(d.source_errors[k])})</span>`:""}</div></div>`).join("")}<div class="sub">Une source en échec passe en « inconnu » ; le radar ne s'arrête jamais pour ça.</div></div>`;
  h+=`<div class="card"><div class="t">Courtiers</div><div class="sub">ETF : ${esc(d.broker.etf)} · Actions : ${esc(d.broker.stocks)} · Crypto : ${esc(d.broker.crypto)}</div></div><div class="card sub">${esc(d.disclaimer)}</div>`;return h}
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button,.tab").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.tab).classList.add("on")});
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button,.tab").forEach(x=>x.classList.remove("on"));b.classList.add("on");document.getElementById(b.dataset.tab).classList.add("on");const hh=document.getElementById("hero");if(hh)hh.classList.toggle("off",!["etf","portfolio"].includes(b.dataset.tab));window.scrollTo(0,0)});
 fetch("data/radar.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
- document.getElementById("updated").textContent="Mis à jour le "+new Date(d.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",dateStyle:"short",timeStyle:"short"})+" (heure de Paris)";
+ document.getElementById("updated").textContent="MAJ "+new Date(d.updated_at).toLocaleString("fr-FR",{timeZone:"Europe/Paris",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}).replace(",","")+"";
  document.getElementById("etf").innerHTML=etf(d);document.getElementById("crypto").innerHTML=crypto(d);document.getElementById("stocks").innerHTML=stocks(d);document.getElementById("method").innerHTML=method(d);
+RADAR=d;try{tape(d);renderHero()}catch(e){console.error(e)}
 }).catch(e=>{document.getElementById("updated").textContent="Données indisponibles ("+e+")"});
 if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 
@@ -132,3 +144,33 @@ function comparatif(c){if(!c||!(c.picks||[]).length)return "";
  <div class="role">•<div>${esc(R.common||"")}</div></div><div class="role">•<div>${esc(R.cw8||"")}</div></div>
  <div class="sub" style="margin-top:6px">Si le cours dépasse le seuil entre deux clôtures, on vend au cours de clôture du jour (pas pile au seuil). Papier, information seulement : ce n'est pas un conseil en investissement.</div></details></div>`;
  return h}
+
+// ---- bandeau de cours (actions du radar, variation de la dernière séance) et carte « solde » du haut de page
+let RADAR=null;
+function tape(d){const el=document.getElementById("tape");if(!el)return;
+ const chg=a=>a&&a.length>=2?(a[a.length-1]/a[a.length-2]-1)*100:null;
+ const cell=(tk,px,ch)=>`<span><b>${esc(tk)}</b>${px==null?"":fmt(px,2)} ${ch==null?"":`<span class="${ch>=0?"up":"dn"}">${ch>=0?"▲":"▼"}${fmt(Math.abs(ch),2)} %</span>`}</span>`;
+ const e=(d.etfs||[]).find(x=>x.show!==false);
+ const items=[...(d.stocks&&d.stocks.items||[])].filter(x=>x.spark&&x.spark.length>=2).sort((a,b)=>({green:0,orange:1,red:2}[a.light]??3)-({green:0,orange:1,red:2}[b.light]??3));
+ const one=(e?cell("CW8",e.price,chg(e.spark)):"")+items.map(x=>cell(x.ticker,x.price_eur,chg(x.spark))).join("");
+ if(!one)return;el.innerHTML=`<div class="tape-in">${one}${one}</div>`;el.hidden=false}
+function renderHero(){const el=document.getElementById("hero");if(!el||!RADAR)return;const d=RADAR,P=window.HERO_PF;
+ const e=(d.etfs||[]).find(x=>x.show!==false)||{};
+ if(P&&P.value_eur!=null){
+  // Solde Trade Republic hors Intel : calculé ici à partir de tes achats privés ; l'historique reste dans ce téléphone (localStorage), jamais publié.
+  let hist=[];try{hist=JSON.parse(localStorage.getItem("ri_hero_hist")||"[]")}catch(x){}
+  const day=new Date().toISOString().slice(0,10);if(hist.length&&hist[hist.length-1][0]===day)hist[hist.length-1][1]=P.value_eur;else hist.push([day,P.value_eur]);
+  hist=hist.slice(-120);try{localStorage.setItem("ri_hero_hist",JSON.stringify(hist))}catch(x){}
+  const cl=P.pnl_eur>=0?"pos":"neg";
+  const sp=hist.length>=2?spark(hist.map(x=>x[1]),{h:54}):spark((e.spark||[]).slice(-66),{h:54});
+  el.innerHTML=`<div class="lbl">Solde Trade Republic · hors Intel et crypto</div><div class="fig">${fmt(P.value_eur,2)}<small>€</small></div>
+  <div class="chg ${cl}">${eurS(P.pnl_eur)} (${_frp(P.pnl_pct)}) <span class="sub">depuis ton achat</span></div>${sp}
+  <div class="hsub">${hist.length>=2?"Courbe : tes visites sur ce téléphone depuis le "+dfr(hist[0][0])+".":"Courbe de référence : CW8 sur ~3 mois. Ta propre courbe se construit à chaque visite."}</div>`;
+ }else{
+  const n=(d.stocks&&d.stocks.items||[]).filter(x=>x.light==="green").length;
+  const ch=e.perf_1m;
+  el.innerHTML=`<div class="lbl">Marché · CW8 (ETF monde)</div><div class="fig">${fmt(e.price,2)}<small>€</small></div>
+  <div class="chg ${pcCls(ch)}">${ch==null?"":pc(ch)+" sur 1 mois"} <span class="sub">· ${esc(e.signal_label||"")}</span></div>${spark((e.spark||[]).slice(-66),{h:54})}
+  <div class="hsub">${n} action${n>1?"s":""} verte${n>1?"s":""} au radar aujourd'hui.</div>
+  <button type="button" class="lock" onclick="document.querySelector('[data-tab=portfolio]').click();window.scrollTo(0,0)">🔒 Déverrouille « Portefeuille » pour voir ton solde</button>`}
+ el.hidden=false}
