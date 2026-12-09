@@ -57,10 +57,19 @@ function pfSummary(t,title){
  const cls=t.pnl_eur==null?"":(t.pnl_eur>=0?"pos":"neg");
  return head+`<div class="summary"><div class="card"><div class="sub">Investi</div><b>${eur(t.cost_eur,0)}</b></div><div class="card"><div class="sub">Valeur</div><b>${eur(t.value_eur,0)}</b></div><div class="card"><div class="sub">Gain ou perte</div><b class="${cls}">${eur(t.pnl_eur,0)} (${sgn(t.pnl_pct)})</b></div></div>`}
 function pfKn(a){return {etf:"ETF",crypto:"Crypto (OKX)",stock:"Action"}[a.kind]||a.kind}
+function pfTgt(k,a,l){const PRU=l&&l.pru_eur!=null?+l.pru_eur:(a&&a.q?a.c/a.q:null);
+ let t=l&&l.target;
+ if(!t||t.pct==null){const r=PFS.radar||{};const tk=String(k||"").toUpperCase();
+  const e=(r.etfs||[]).find(x=>(x.ticker||"").toUpperCase()===tk||(x.ticker||"").toUpperCase().split(".")[0]===tk.split(".")[0]);
+  const s=((r.stocks&&r.stocks.items)||[]).find(x=>(x.ticker||"").toUpperCase()===tk.split(":").pop());
+  t=(e&&e.adapted_target)||(s&&s.adapted_target)||null}
+ if(!t||t.pct==null||!PRU)return "";
+ const note=pfIsIntel(k,a,l)?"Intel : bloqué jusqu'en mars 2027, pas de vente possible avant":"calculé depuis ton PRU";
+ return tgtHtml({pct:t.pct,vol_pct:t.vol_pct,months:t.months},{price:PRU*(1+t.pct/100),note:note})}
 function pfCard(k,a,l){
- if(!l)return `<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div></div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
+ if(!l)return `<div class="card"><div class="row">${dot("unknown")}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div>${pfTgt(k,a,l)}</div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
  return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${dot(l.light)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}${l.sector_family?` · ${esc(l.sector_family)}`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div><div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
-  ${l.kind!=="crypto"&&typeof isinHtml==="function"?isinHtml(l.isin,true):""}
+  ${l.kind!=="crypto"&&typeof isinHtml==="function"?isinHtml(l.isin,true):""}${l.kind!=="crypto"?pfTgt(k,a,l):""}
   <div class="reason"><b>Achat : ${esc(l.verdict)}</b></div><div class="sub">${(l.reasons||[]).map(esc).join("<br>")}</div>
   ${pfSell(l.sell)}
   ${l.roles?roles(l.roles,l.kind==="etf"?R:RS):""}${l.checklist?checklist(l):""}${pfPros(l.pros)}</div>`}
@@ -139,7 +148,7 @@ function pfBuys(){const hs=PFS.data.holdings;if(!hs.length)return "";
  return `<div class="card"><div class="t">Mes achats</div>${inner}</div>`}
 function pfRender(){const el=document.getElementById("portfolio");if(!el)return;
  if(!PFS.data){el.innerHTML=pfLock();return}
- el.innerHTML=pfLines()+pfForm()+pfBuys()+`<div class="card sub">Verdicts d'achat : ETF (CW8) 🟢 Acheter ou ⏰ rattrapage = renforcer (achat groupé 40-50 €) ; 🟠 Attendre = conserver sans renforcer ; 🔴 krach = attention, pas de renfort. Actions : 🟢 renforcer seulement si les règles du radar sont au vert et que la ligne pèse ≤ 20 % ; sinon 🟠 conserver ou 🔴 attention. ETH : 🟢 renforcer en 3 tranches ; 🟠 achat mensuel normal seulement ; 🔴 pas de renfort.<br><br>Verdicts de vente (actions) : 🟠 Garder, 🟡 Vendre une partie (1/3), ou 🔴 Tout vendre — règles d'O'Neil, Lynch, Buffett, Weinstein / Minervini (le nom est indiqué à côté). CW8 et ETH : pas de vente de trading, seulement une vraie alerte (ETH au plus haut historique, selon ton plan). Chaque ordre manuel coûte 1 € chez Trade Republic, et les gains du compte-titres sont taxés à 30 %. Papier : aucun ordre n'est passé. <a href="#" onclick="event.preventDefault();localStorage.removeItem(PF.ck);PFS={code:'',data:null,uni:PFS.uni,radar:PFS.radar,edit:null,msg:'Code oublié sur ce téléphone.'};pfRender()">Oublier le code sur ce téléphone</a></div>`;
+ el.innerHTML=pfLines()+pfForm()+pfBuys()+`<div class="card sub">Verdicts d'achat : ETF (CW8) 🟢 Acheter ou ⏰ rattrapage = renforcer (achat groupé 40-50 €) ; 🟠 Attendre = conserver sans renforcer ; 🔴 krach = attention, pas de renfort. Actions : 🟢 renforcer seulement si les règles du radar sont au vert et que la ligne pèse ≤ 20 % ; sinon 🟠 conserver ou 🔴 attention. ETH : 🟢 renforcer en 3 tranches ; 🟠 achat mensuel normal seulement ; 🔴 pas de renfort.<br><br>Verdicts de vente (actions) : 🟠 Garder, 🟡 Vendre une partie (1/3) quand le gain atteint l'objectif adapté de chaque titre (affiché sur sa ligne : sa volatilité sur 3 mois, entre 6 % et 30 %), ou 🔴 Tout vendre — règles d'O'Neil, Lynch, Buffett, Weinstein / Minervini (le nom est indiqué à côté). CW8 et ETH : pas de vente de trading, seulement une vraie alerte (ETH au plus haut historique, selon ton plan). Chaque ordre manuel coûte 1 € chez Trade Republic, et les gains du compte-titres sont taxés à 30 %. Papier : aucun ordre n'est passé. <a href="#" onclick="event.preventDefault();localStorage.removeItem(PF.ck);PFS={code:'',data:null,uni:PFS.uni,radar:PFS.radar,edit:null,msg:'Code oublié sur ce téléphone.'};pfRender()">Oublier le code sur ce téléphone</a></div>`;
  pfUni().then(()=>{const dl=document.getElementById("pf-dl");if(dl&&!dl.children.length&&PFS.uni)dl.innerHTML=PFS.uni.map(u=>`<option value="${esc(u.k==="etf"?u.t:u.s)}">${esc(u.n)} · ${esc(u.z)}</option>`).join("");pfPru()});
  pfRadar().then(()=>pfPru())}
 function pfInit(){if(PFS.code){pfRadar();pfLoad()}else pfRender()}

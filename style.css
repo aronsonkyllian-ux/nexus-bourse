@@ -67,3 +67,5 @@ table.cmp th{color:var(--mut);font-weight:600;font-size:12px}
 .st.open{color:var(--acc);border-color:var(--acc)}.st.part{color:#e3b341;border-color:#e3b341}.st.sold{color:var(--mut)}
 details summary{cursor:pointer}
 @media (max-width:380px){.cmpgrid{grid-template-columns:1fr}}
+.cmpgrid .cmpcard.C{grid-column:1/-1;border-top:3px solid #a371f7}
+.tgt{margin-top:4px;color:var(--txt)}
