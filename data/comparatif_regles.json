@@ -1,7 +1,7 @@
 {
  "title": "Test des règles de vente (papier)",
  "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
- "updated_at": "2026-12-09T17:39:13+01:00",
+ "updated_at": "2026-12-09T18:13:46+01:00",
  "as_of_close": "2026-12-08",
  "stake_eur_per_pick": 100.0,
  "rules": {
@@ -58,13 +58,13 @@
   },
   "CW8": {
    "invested_eur": 1000.0,
-   "value_eur": 1001.05,
-   "gain_eur": 1.05,
+   "value_eur": 1000.77,
+   "gain_eur": 0.77,
    "gain_pct": 0.1,
    "fees_eur": 10.0,
    "realized_after_fees_eur": 0.0,
    "tax_eur": 0.0,
-   "net_gain_eur": -8.95,
+   "net_gain_eur": -9.23,
    "net_gain_pct": -0.9,
    "n_sales": 0,
    "n_open": 10
@@ -99,7 +99,7 @@
      "altman": 6.52747263993288,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -150,9 +150,9 @@
    },
    "CW8": {
     "entry_eur": 701.87,
-    "now_eur": 697.11,
-    "value_eur": 99.32,
-    "gain_eur": -0.68,
+    "now_eur": 696.92,
+    "value_eur": 99.29,
+    "gain_eur": -0.71,
     "gain_pct": -0.7
    }
   },
@@ -184,7 +184,7 @@
      "altman": 4.16,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -249,10 +249,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 697.11,
-    "value_eur": 100.01,
-    "gain_eur": 0.01,
-    "gain_pct": 0.0
+    "now_eur": 696.92,
+    "value_eur": 99.98,
+    "gain_eur": -0.02,
+    "gain_pct": -0.0
    }
   },
   {
@@ -283,7 +283,7 @@
      "altman": 6.38,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -334,10 +334,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 697.11,
-    "value_eur": 100.01,
-    "gain_eur": 0.01,
-    "gain_pct": 0.0
+    "now_eur": 696.92,
+    "value_eur": 99.98,
+    "gain_eur": -0.02,
+    "gain_pct": -0.0
    }
   },
   {
@@ -368,7 +368,7 @@
      "altman": 5.25,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -419,10 +419,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 697.11,
-    "value_eur": 100.01,
-    "gain_eur": 0.01,
-    "gain_pct": 0.0
+    "now_eur": 696.92,
+    "value_eur": 99.98,
+    "gain_eur": -0.02,
+    "gain_pct": -0.0
    }
   },
   {
@@ -453,7 +453,7 @@
      "altman": 10.81,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -504,10 +504,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 697.11,
-    "value_eur": 100.01,
-    "gain_eur": 0.01,
-    "gain_pct": 0.0
+    "now_eur": 696.92,
+    "value_eur": 99.98,
+    "gain_eur": -0.02,
+    "gain_pct": -0.0
    }
   },
   {
@@ -538,7 +538,7 @@
      "altman": 4.16520298389415,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -589,10 +589,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 697.11,
-    "value_eur": 100.01,
-    "gain_eur": 0.01,
-    "gain_pct": 0.0
+    "now_eur": 696.92,
+    "value_eur": 99.98,
+    "gain_eur": -0.02,
+    "gain_pct": -0.0
    }
   },
   {
@@ -623,7 +623,7 @@
      "altman": 3.4331876124763,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 26,
@@ -674,10 +674,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 697.11,
-    "value_eur": 100.48,
-    "gain_eur": 0.48,
-    "gain_pct": 0.5
+    "now_eur": 696.92,
+    "value_eur": 100.45,
+    "gain_eur": 0.45,
+    "gain_pct": 0.4
    }
   },
   {
@@ -708,7 +708,7 @@
      "altman": 4.67,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 24,
@@ -759,10 +759,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 697.11,
-    "value_eur": 100.48,
-    "gain_eur": 0.48,
-    "gain_pct": 0.5
+    "now_eur": 696.92,
+    "value_eur": 100.45,
+    "gain_eur": 0.45,
+    "gain_pct": 0.4
    }
   },
   {
@@ -793,7 +793,7 @@
      "altman": 4.94,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-09T17:39:13+01:00"
+     "checked_at": "2026-12-09T18:13:46+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -844,9 +844,9 @@
    },
    "CW8": {
     "entry_eur": 692.67,
-    "now_eur": 697.11,
-    "value_eur": 100.64,
-    "gain_eur": 0.64,
+    "now_eur": 696.92,
+    "value_eur": 100.61,
+    "gain_eur": 0.61,
     "gain_pct": 0.6
    }
   },
@@ -919,12 +919,12 @@
    },
    "CW8": {
     "entry_eur": 696.53,
-    "now_eur": 697.11,
-    "value_eur": 100.08,
-    "gain_eur": 0.08,
+    "now_eur": 696.92,
+    "value_eur": 100.06,
+    "gain_eur": 0.06,
     "gain_pct": 0.1
    }
   }
  ],
- "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +1,05 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+ "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +0,77 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
 }

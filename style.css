@@ -184,3 +184,11 @@ details.fold .sub,details.fold .reason{font-size:12.5px}
 .card.compact .reason{font-size:12.5px}
 details.fold>summary small.foldwhy{display:block;margin-top:3px;font:400 12px var(--sans);letter-spacing:0;text-transform:none;color:var(--mut)}
 details.fold>summary{align-items:flex-start}
+
+/* Filtre d'entrée « on n'achète pas les plus hauts » (v18) */
+h2.wait{color:var(--o)}
+.entry{font-size:13px;margin:6px 0 2px;line-height:1.35}
+.entry.ok{color:var(--g)}
+.entry.wait{color:var(--o);border:1px solid rgba(255,176,32,.45);background:rgba(255,176,32,.07);border-radius:8px;padding:6px 8px}
+.entry.wait .sub{color:var(--mut,#8aa)}
+.right .badge.orange{white-space:normal;text-align:right;line-height:1.25;max-width:100%}

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-09T17:39:13+01:00",
+ "updated_at": "2026-12-09T18:13:46+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -11,10 +11,10 @@
  "budget_eur": null,
  "market": {
   "vix": {
-   "last": 21.28,
-   "chg5d": 15.8
+   "last": 21.61,
+   "chg5d": 17.6
   },
-  "eurusd": 1.0877,
+  "eurusd": 1.0879,
   "fng_crypto": {
    "value": 5,
    "label": "Extreme Fear"
@@ -33,11 +33,11 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA ou compte-titres) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 697.11,
+   "price": 696.92,
    "currency": "EUR",
-   "sma50": 703.19,
+   "sma50": 703.18,
    "sma200": 672.27,
-   "perf_1m": -0.3,
+   "perf_1m": -0.4,
    "perf_3m": 1.2,
    "perf_12m": 15.9,
    "perf_5d": -1.7,
@@ -173,7 +173,7 @@
     703.91,
     693.81,
     692.67,
-    697.11
+    696.92
    ],
    "signal": "buy",
    "signal_label": "🟢 Acheter",
@@ -243,7 +243,7 @@
     },
     "sentiment": {
      "light": "orange",
-     "text": "VIX 21.28 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
+     "text": "VIX 21.61 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -373,7 +373,7 @@
     "vol_pct": 12.5,
     "months": 3,
     "basis": "cours actuel",
-    "price_eur": 738.94
+    "price_eur": 738.74
    }
   }
  ],
@@ -386,7 +386,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-09T07:28:51.741037+00:00",
-  "age_h": 9.2,
+  "age_h": 9.7,
   "stale": false,
   "items": [
    {
@@ -426,7 +426,7 @@
    "fng": 5,
    "regime": "chute"
   },
-  "eth_eur": 1390.76,
+  "eth_eur": 1388.92,
   "vetoes": [
    "V1 régime de marché = chute (BTC) : variation 7 j -21.0 % (≤ -10 %)",
    "V3 hack ≥ 100 M$ : « Bybit CEO Ben Zhou opens up about the emotional toll of the $1.5B hack - Crypto Briefing »",
@@ -481,7 +481,7 @@
   "max_price_eur": null,
   "fractions": true,
   "min_cap": 1000000000,
-  "screened": 2870,
+  "screened": 2871,
   "available": true,
   "items": [
    {
@@ -492,14 +492,14 @@
     "country": "United States",
     "sector": "Non-Energy Minerals",
     "sector_family": "Matériaux de base",
-    "price": 266.04,
+    "price": 266.31,
     "currency": "USD",
-    "price_eur": 244.59,
-    "market_cap_musd": 59844.0,
-    "pe": 16.9,
+    "price_eur": 244.79,
+    "market_cap_musd": 59905.0,
+    "pe": 17.0,
     "target_upside_pct": 16.0,
-    "perf_3m": 4.3,
-    "perf_12m": 68.4,
+    "perf_3m": 4.4,
+    "perf_12m": 68.6,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-NUE/",
@@ -577,7 +577,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 16.9 × 2.6 = 44"
+       "value": "PER 17.0 × 2.6 = 45"
       },
       {
        "id": "peg",
@@ -591,7 +591,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "266.0 vs 189.2"
+       "value": "266.3 vs 189.2"
       }
      ],
      "tendance": [
@@ -607,7 +607,7 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-8 %"
+       "value": "-7 %"
       },
       {
        "id": "force_rel",
@@ -696,9 +696,9 @@
     "light": "green",
     "blocked_by": null,
     "reason": "À étudier — score 95/100 : qualité, valeur et tendance au vert, aucun veto. Petite ligne possible (5 % max du budget, compte-titres). Fractions d'action possibles chez Trade Republic.",
-    "rsi": 55.3,
-    "sma50": 256.6787,
-    "sma200": 234.1661,
+    "rsi": 55.5,
+    "sma50": 256.6841,
+    "sma200": 234.1675,
     "reco_mark": 1.31,
     "target_price": 309.25,
     "piotroski": 8.0,
@@ -738,8 +738,8 @@
      "vol_pct": 33.8,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 286.17,
-     "price_local": 311.27
+     "price_eur": 286.4,
+     "price_local": 311.58
     },
     "spark": [
      218.1727,
@@ -764,8 +764,20 @@
      253.5432,
      246.3228,
      242.617,
-     244.9741
+     244.8381
     ],
+    "entry": {
+     "too_high": true,
+     "price_eur": 244.84,
+     "high_52w_eur": 253.54,
+     "ma50_eur": 231.2,
+     "pct_from_high": -3.4,
+     "pct_vs_ma50": 5.9,
+     "entry_eur": 240.87,
+     "entry_gap_pct": -1.6,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 262.05
+    },
     "isin": "US6703461052",
     "pros": {
      "analysts": [
@@ -881,14 +893,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 346.38,
+    "price": 348.46,
     "currency": "USD",
-    "price_eur": 318.46,
-    "market_cap_musd": 96601.0,
+    "price_eur": 320.31,
+    "market_cap_musd": 97180.0,
     "pe": 7.8,
-    "target_upside_pct": 21.0,
-    "perf_3m": -12.0,
-    "perf_12m": 100.0,
+    "target_upside_pct": 20.0,
+    "perf_3m": -11.5,
+    "perf_12m": 101.2,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-VLO/",
@@ -980,7 +992,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "346.4 vs 316.8"
+       "value": "348.5 vs 316.8"
       }
      ],
      "tendance": [
@@ -996,14 +1008,14 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-25 %"
+       "value": "-24 %"
       },
       {
        "id": "force_rel",
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "91ᵉ centile"
+       "value": "92ᵉ centile"
       }
      ],
      "sentiment": [
@@ -1019,7 +1031,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+21 %"
+       "value": "+20 %"
       },
       {
        "id": "presse",
@@ -1078,9 +1090,9 @@
     "light": "green",
     "blocked_by": null,
     "reason": "À étudier — score 90/100 : qualité, valeur et tendance au vert, aucun veto. Petite ligne possible (5 % max du budget, compte-titres). Fractions d'action possibles chez Trade Republic.",
-    "rsi": 43.6,
-    "sma50": 384.7671,
-    "sma200": 307.3503,
+    "rsi": 44.8,
+    "sma50": 384.8086,
+    "sma200": 307.3607,
     "reco_mark": 1.75,
     "target_price": 418.0556,
     "piotroski": 9.0,
@@ -1097,19 +1109,19 @@
       "date": "2026-12-03T16:14:00+00:00"
      },
      {
-      "title": "How Valero Energy Corporation (VLO) Affects Rotational Strategy Timing - Stock Traders Daily",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXNzUFpzTUlaaWFEdUUtdGJZbUhrM0NLbGpNVVljRElCOGRWQVVsX0dIOC1TZ2owYXA2ZThYSU9na3lYX3pCSFo1MjVsX202OGVfR3RpWDNJQzFpNUhPTlRxT25XSnNpUmZMLU5XVEhESzdlR3dmOU9PVlBhTGVEZjV6aDREWWFtcmloZTNoeE5jeW4xbHRzY0Vlak81RDVpTTFlU0UwZ2NRYl9CQmxNakZNQ3k4bEc4eDJmNnd0OWNvX1AtaHNwYjBlaFRoRGUxU2dNMUFHa3lpQlduSFB4VDBTaw?oc=5",
-      "date": "2026-12-09T08:50:02+00:00"
-     },
-     {
       "title": "Valero Completes Houston Refinery Deal: What Does It Mean for Growth? - TradingView",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEE2ZERzQzRYTllhWkxNV2pHU1Iwd2YxUG9xcEdfNVpqWFR0MVJrN1pHZ0VDYTlHOUl6Sk1Wd3k3RDFrZHBCMlJGazg2M01MR25Vd1lzR25GNUlvSm55c01qRU5XajdFenpEQ3VwbFVLQTdSZEh1UGlKMkJMVE5mRWlDQlBJNUl5Ty1ZZlJ0WHh0R3hSNkFvNjBJejNROGFPcW5IVGFzYmlYTVVETU9KYm1lNDNwSE43MFR4N3lJVlc?oc=5",
       "date": "2026-12-09T12:47:00+00:00"
      },
      {
-      "title": "Best Value Stocks to Buy for December 7th - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNnRUMWI2a0tFWThfbEVCdXNqTWQxUl93RjQwdGJtdW80VXpHajd5SFlHeThveFRwMUt5ZWhmblAwd1VYN1Y3bmQwa3AtXzZ2MGV6dGlhd1p0NWE2bWJXLWhoYnV3enl0UXM3WUZEdkhGMU0t?oc=5",
-      "date": "2026-12-07T07:40:00+00:00"
+      "title": "How Valero Energy Corporation (VLO) Affects Rotational Strategy Timing - Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXNzUFpzTUlaaWFEdUUtdGJZbUhrM0NLbGpNVVljRElCOGRWQVVsX0dIOC1TZ2owYXA2ZThYSU9na3lYX3pCSFo1MjVsX202OGVfR3RpWDNJQzFpNUhPTlRxT25XSnNpUmZMLU5XVEhESzdlR3dmOU9PVlBhTGVEZjV6aDREWWFtcmloZTNoeE5jeW4xbHRzY0Vlak81RDVpTTFlU0UwZ2NRYl9CQmxNakZNQ3k4bEc4eDJmNnd0OWNvX1AtaHNwYjBlaFRoRGUxU2dNMUFHa3lpQlduSFB4VDBTaw?oc=5",
+      "date": "2026-12-09T08:50:02+00:00"
+     },
+     {
+      "title": "Zacks Investment Research - Globes - Israel Business News",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CZmQ5WGtfcTI5Vk1ZaEZyOTFuaThDZ0pQVWZyb3EyeE9EY2tnOEJ0NDFBSXptU3lzWC1LNXRUZ01BNXM5ZkdVdEE0SXZub1ZjaDJrOW1xYzdYcVFnRDhyZw?oc=5",
+      "date": "2026-12-07T11:50:04+00:00"
      }
     ],
     "reddit": null,
@@ -1120,8 +1132,8 @@
      "vol_pct": 40.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 382.15,
-     "price_local": 415.66
+     "price_eur": 384.37,
+     "price_local": 418.15
     },
     "spark": [
      308.5518,
@@ -1146,8 +1158,20 @@
      329.5802,
      324.2874,
      318.4394,
-     318.2503
+     318.9716
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 318.97,
+     "high_52w_eur": 410.7,
+     "ma50_eur": 346.21,
+     "pct_from_high": -22.3,
+     "pct_vs_ma50": -7.9,
+     "entry_eur": 363.52,
+     "entry_gap_pct": 14.0,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 395.47
+    },
     "isin": "US91913Y1001",
     "pros": {
      "analysts": [
@@ -1157,7 +1181,7 @@
        "url": "https://finance.yahoo.com/quote/VLO/analysis/"
       },
       {
-       "text": "TradingView : achat (1.75/5), objectif 418.06 USD, soit +21 % vs le cours.",
+       "text": "TradingView : achat (1.75/5), objectif 418.06 USD, soit +20 % vs le cours.",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/NYSE-VLO/"
       }
@@ -1176,21 +1200,21 @@
        "source": "Google News"
       },
       {
-       "title": "How Valero Energy Corporation (VLO) Affects Rotational Strategy Timing - Stock Traders Daily",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXNzUFpzTUlaaWFEdUUtdGJZbUhrM0NLbGpNVVljRElCOGRWQVVsX0dIOC1TZ2owYXA2ZThYSU9na3lYX3pCSFo1MjVsX202OGVfR3RpWDNJQzFpNUhPTlRxT25XSnNpUmZMLU5XVEhESzdlR3dmOU9PVlBhTGVEZjV6aDREWWFtcmloZTNoeE5jeW4xbHRzY0Vlak81RDVpTTFlU0UwZ2NRYl9CQmxNakZNQ3k4bEc4eDJmNnd0OWNvX1AtaHNwYjBlaFRoRGUxU2dNMUFHa3lpQlduSFB4VDBTaw?oc=5",
-       "date": "2026-12-09T08:50:02+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Valero Completes Houston Refinery Deal: What Does It Mean for Growth? - TradingView",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEE2ZERzQzRYTllhWkxNV2pHU1Iwd2YxUG9xcEdfNVpqWFR0MVJrN1pHZ0VDYTlHOUl6Sk1Wd3k3RDFrZHBCMlJGazg2M01MR25Vd1lzR25GNUlvSm55c01qRU5XajdFenpEQ3VwbFVLQTdSZEh1UGlKMkJMVE5mRWlDQlBJNUl5Ty1ZZlJ0WHh0R3hSNkFvNjBJejNROGFPcW5IVGFzYmlYTVVETU9KYm1lNDNwSE43MFR4N3lJVlc?oc=5",
        "date": "2026-12-09T12:47:00+00:00",
        "source": "Google News"
       },
       {
-       "title": "Best Value Stocks to Buy for December 7th - Nasdaq",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNnRUMWI2a0tFWThfbEVCdXNqTWQxUl93RjQwdGJtdW80VXpHajd5SFlHeThveFRwMUt5ZWhmblAwd1VYN1Y3bmQwa3AtXzZ2MGV6dGlhd1p0NWE2bWJXLWhoYnV3enl0UXM3WUZEdkhGMU0t?oc=5",
-       "date": "2026-12-07T07:40:00+00:00",
+       "title": "How Valero Energy Corporation (VLO) Affects Rotational Strategy Timing - Stock Traders Daily",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXNzUFpzTUlaaWFEdUUtdGJZbUhrM0NLbGpNVVljRElCOGRWQVVsX0dIOC1TZ2owYXA2ZThYSU9na3lYX3pCSFo1MjVsX202OGVfR3RpWDNJQzFpNUhPTlRxT25XSnNpUmZMLU5XVEhESzdlR3dmOU9PVlBhTGVEZjV6aDREWWFtcmloZTNoeE5jeW4xbHRzY0Vlak81RDVpTTFlU0UwZ2NRYl9CQmxNakZNQ3k4bEc4eDJmNnd0OWNvX1AtaHNwYjBlaFRoRGUxU2dNMUFHa3lpQlduSFB4VDBTaw?oc=5",
+       "date": "2026-12-09T08:50:02+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Zacks Investment Research - Globes - Israel Business News",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CZmQ5WGtfcTI5Vk1ZaEZyOTFuaThDZ0pQVWZyb3EyeE9EY2tnOEJ0NDFBSXptU3lzWC1LNXRUZ01BNXM5ZkdVdEE0SXZub1ZjaDJrOW1xYzdYcVFnRDhyZw?oc=5",
+       "date": "2026-12-07T11:50:04+00:00",
        "source": "Google News"
       }
      ],
@@ -1263,14 +1287,14 @@
     "country": "Monaco",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 84.22,
+    "price": 83.54,
     "currency": "USD",
-    "price_eur": 77.42,
-    "market_cap_musd": 4302.0,
+    "price_eur": 76.79,
+    "market_cap_musd": 4267.0,
     "pe": 4.5,
-    "target_upside_pct": 29.0,
-    "perf_3m": 0.3,
-    "perf_12m": 52.1,
+    "target_upside_pct": 30.0,
+    "perf_3m": -0.5,
+    "perf_12m": 50.9,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-STNG/",
@@ -1362,7 +1386,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "84.2 vs 189.4"
+       "value": "83.5 vs 189.4"
       }
      ],
      "tendance": [
@@ -1378,14 +1402,14 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-12 %"
+       "value": "-13 %"
       },
       {
        "id": "force_rel",
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "75ᵉ centile"
+       "value": "74ᵉ centile"
       }
      ],
      "sentiment": [
@@ -1401,7 +1425,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+29 %"
+       "value": "+30 %"
       },
       {
        "id": "presse",
@@ -1460,9 +1484,9 @@
     "light": "green",
     "blocked_by": null,
     "reason": "À étudier — score 90/100 : qualité, valeur et tendance au vert, aucun veto. Petite ligne possible (5 % max du budget, compte-titres). Fractions d'action possibles chez Trade Republic.",
-    "rsi": 57.7,
-    "sma50": 83.2761,
-    "sma200": 79.2041,
+    "rsi": 56.2,
+    "sma50": 83.2626,
+    "sma200": 79.2007,
     "reco_mark": 1.19,
     "target_price": 108.8462,
     "piotroski": 8.0,
@@ -1472,11 +1496,6 @@
       "title": "Should Value Investors Buy Scorpio Tankers (STNG) Stock? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFVqQWNrVWpIRjNhZ0dsR01pY2sySE16MXNHckVLcXhtdTBpUy1qOU5fNjV5TDdkRUFRSkRpRHpwRzlDNmhJQ24xanFZakROeFY3UGN0SEVtTVQ0Yk5QdWdkNWRyLVlteU83NmJOZURKLV90R1JVSy02cG9uT1pVMUhMRjZIZ0FSV3BzX1pIampLa2pZcUJHTEswTU93dTNjblE?oc=5",
       "date": "2026-12-03T13:40:03+00:00"
-     },
-     {
-      "title": "Scorpio Tankers Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43VGF4aTFPMFNnVXdIOFh2OGUwZmJRTzdSMTRCLW5sY213X3l6Y3ZTV3RVMUplcTZqMnBIcmNYZFFLYWdYWURtU3g3NE1LSkZXVVkydzlheS00UDkzcUZBMUVON3llejhIV1NXajVkZEY?oc=5",
-      "date": "2026-12-03T08:00:00+00:00"
      },
      {
       "title": "Scorpio Tankers Breaks Above 200-Day Moving Average - Bullish for STNG - Nasdaq",
@@ -1492,6 +1511,11 @@
       "title": "SALT vs STNG stock comparison - side by side - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3M3JtMTdMcEdQaGkzV2tteWhZRFdlVkNwZHJrejZlS2J1NWU2c2xWSTZoTG1KckJQY05IM0JSTlFxdnA4VjVSTDBodjIwdnZIVGI3eW1SVnVXdHM?oc=5",
       "date": "2026-12-08T00:06:08+00:00"
+     },
+     {
+      "title": "Scorpio Tankers options imply 1.8% move on earnings - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXB1ZHpzcUlPV3RVb3BMQ3lKSUtfOWJtM216VzVNam5GYnRMaENuMmJVR0NqRFkzV2ZZa3hPTHVLRjJJQVZDRkVmWGJlU1dxcUZFb2tYSW1pSDVaMFlIdGpsYllXZVY5SVlfeV93Tjhtd2JROGNJNkFuY2t4VERQS1VUeVlORF9KdWxwTlE3VXdMV0ZnYWVBN1VGZFc1VlZkTmp5U215czR4R2pmb29v?oc=5",
+      "date": "2026-12-09T15:26:03+00:00"
      }
     ],
     "reddit": null,
@@ -1502,8 +1526,8 @@
      "vol_pct": 38.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 92.13,
-     "price_local": 100.22
+     "price_eur": 91.38,
+     "price_local": 99.41
     },
     "spark": [
      71.9257,
@@ -1528,8 +1552,20 @@
      72.1529,
      74.2221,
      75.7764,
-     77.2112
+     76.8635
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 76.86,
+     "high_52w_eur": 85.22,
+     "ma50_eur": 74.96,
+     "pct_from_high": -9.8,
+     "pct_vs_ma50": 2.5,
+     "entry_eur": 78.71,
+     "entry_gap_pct": 2.4,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 85.63
+    },
     "isin": "MHY7542C1306",
     "pros": {
      "analysts": [
@@ -1539,7 +1575,7 @@
        "url": "https://finance.yahoo.com/quote/STNG/analysis/"
       },
       {
-       "text": "TradingView : achat fort (1.19/5), objectif 108.85 USD, soit +29 % vs le cours.",
+       "text": "TradingView : achat fort (1.19/5), objectif 108.85 USD, soit +30 % vs le cours.",
        "source": "TradingView",
        "url": "https://www.tradingview.com/symbols/NYSE-STNG/"
       }
@@ -1549,12 +1585,6 @@
        "title": "Should Value Investors Buy Scorpio Tankers (STNG) Stock? - Yahoo Finance",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVFVqQWNrVWpIRjNhZ0dsR01pY2sySE16MXNHckVLcXhtdTBpUy1qOU5fNjV5TDdkRUFRSkRpRHpwRzlDNmhJQ24xanFZakROeFY3UGN0SEVtTVQ0Yk5QdWdkNWRyLVlteU83NmJOZURKLV90R1JVSy02cG9uT1pVMUhMRjZIZ0FSV3BzX1pIampLa2pZcUJHTEswTU93dTNjblE?oc=5",
        "date": "2026-12-03T13:40:03+00:00",
-       "source": "Google News"
-      },
-      {
-       "title": "Scorpio Tankers Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43VGF4aTFPMFNnVXdIOFh2OGUwZmJRTzdSMTRCLW5sY213X3l6Y3ZTV3RVMUplcTZqMnBIcmNYZFFLYWdYWURtU3g3NE1LSkZXVVkydzlheS00UDkzcUZBMUVON3llejhIV1NXajVkZEY?oc=5",
-       "date": "2026-12-03T08:00:00+00:00",
        "source": "Google News"
       },
       {
@@ -1573,6 +1603,12 @@
        "title": "SALT vs STNG stock comparison - side by side - Quantisnow",
        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3M3JtMTdMcEdQaGkzV2tteWhZRFdlVkNwZHJrejZlS2J1NWU2c2xWSTZoTG1KckJQY05IM0JSTlFxdnA4VjVSTDBodjIwdnZIVGI3eW1SVnVXdHM?oc=5",
        "date": "2026-12-08T00:06:08+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Scorpio Tankers options imply 1.8% move on earnings - Investing.com India",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXB1ZHpzcUlPV3RVb3BMQ3lKSUtfOWJtM216VzVNam5GYnRMaENuMmJVR0NqRFkzV2ZZa3hPTHVLRjJJQVZDRkVmWGJlU1dxcUZFb2tYSW1pSDVaMFlIdGpsYllXZVY5SVlfeV93Tjhtd2JROGNJNkFuY2t4VERQS1VUeVlORF9KdWxwTlE3VXdMV0ZnYWVBN1VGZFc1VlZkTmp5U215czR4R2pmb29v?oc=5",
+       "date": "2026-12-09T15:26:03+00:00",
        "source": "Google News"
       }
      ],
@@ -1645,14 +1681,14 @@
     "country": "United States",
     "sector": "Technology Services",
     "sector_family": "Technologie",
-    "price": 64.4,
+    "price": 64.55,
     "currency": "USD",
-    "price_eur": 59.21,
-    "market_cap_musd": 1568.0,
+    "price_eur": 59.33,
+    "market_cap_musd": 1572.0,
     "pe": 17.0,
     "target_upside_pct": 17.0,
-    "perf_3m": 32.1,
-    "perf_12m": 41.7,
+    "perf_3m": 32.4,
+    "perf_12m": 42.1,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-DFIN/",
@@ -1730,7 +1766,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 17.0 × 3.9 = 65"
+       "value": "PER 17.0 × 3.9 = 66"
       },
       {
        "id": "peg",
@@ -1744,7 +1780,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "64.4 vs 37.8"
+       "value": "64.5 vs 37.8"
       }
      ],
      "tendance": [
@@ -1760,7 +1796,7 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-11 %"
+       "value": "-10 %"
       },
       {
        "id": "force_rel",
@@ -1842,9 +1878,9 @@
     "light": "green",
     "blocked_by": null,
     "reason": "À étudier — score 86/100 : qualité, valeur et tendance au vert, aucun veto. Petite ligne possible (5 % max du budget, compte-titres). Fractions d'action possibles chez Trade Republic.",
-    "rsi": 52.2,
-    "sma50": 59.8164,
-    "sma200": 49.6661,
+    "rsi": 52.9,
+    "sma50": 59.8194,
+    "sma200": 49.6669,
     "reco_mark": 1.0,
     "target_price": 75.3333,
     "piotroski": 8.0,
@@ -1871,9 +1907,9 @@
       "date": "2026-12-08T14:15:39+00:00"
      },
      {
-      "title": "Top Securitize (SECZ) Competitors 2026 - MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZdnl6VkNWX3lfYmpBSXBoRVRLMEhVX0hubzFpc2ZfeWdXS1gzX1VTRmszeVhWNTlGb1UwejRZemJEbmFkR2FaUnd0QXVuLXlxTjJ0d3pNRkt0SDFvc2pzMDJqajZMZHRzUlNpX0hXc2NkZ1U3ZTFsZXZoNUpfdw?oc=5",
-      "date": "2026-12-09T11:05:35+00:00"
+      "title": "DFIN vs. TYL: Which Stock Is the Better Value Option? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVDgyRzg2bHNPZmUxMVF4blUwLXpTdnVKV0NzQzVEU1k5NEJ5V2hSa01oczJzZ1RZT1dtWEZFWXlWVFo5dnJsbDFKQjRKVndSQ1RJcnJaSmoySGJkNlp1cjBlWWNOTmlJaVJOby1jWC1xNDdKdmNuYW1ZTlgwM0FmM0Q3VWNEOERIbWU1SjlZNW9HblU?oc=5",
+      "date": "2026-12-09T15:40:02+00:00"
      }
     ],
     "reddit": null,
@@ -1884,8 +1920,8 @@
      "vol_pct": 47.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 73.42,
-     "price_local": 79.86
+     "price_eur": 73.57,
+     "price_local": 80.04
     },
     "spark": [
      59.6531,
@@ -1910,8 +1946,20 @@
      59.5201,
      59.3075,
      59.7896,
-     59.2094
+     59.3344
     ],
+    "entry": {
+     "too_high": true,
+     "price_eur": 59.33,
+     "high_52w_eur": 63.55,
+     "ma50_eur": 53.93,
+     "pct_from_high": -6.6,
+     "pct_vs_ma50": 10.0,
+     "entry_eur": 56.62,
+     "entry_gap_pct": -4.6,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 61.6
+    },
     "isin": "US25787G1004",
     "pros": {
      "analysts": [
@@ -1952,9 +2000,9 @@
        "source": "Google News"
       },
       {
-       "title": "Top Securitize (SECZ) Competitors 2026 - MarketBeat",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZdnl6VkNWX3lfYmpBSXBoRVRLMEhVX0hubzFpc2ZfeWdXS1gzX1VTRmszeVhWNTlGb1UwejRZemJEbmFkR2FaUnd0QXVuLXlxTjJ0d3pNRkt0SDFvc2pzMDJqajZMZHRzUlNpX0hXc2NkZ1U3ZTFsZXZoNUpfdw?oc=5",
-       "date": "2026-12-09T11:05:35+00:00",
+       "title": "DFIN vs. TYL: Which Stock Is the Better Value Option? - Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVDgyRzg2bHNPZmUxMVF4blUwLXpTdnVKV0NzQzVEU1k5NEJ5V2hSa01oczJzZ1RZT1dtWEZFWXlWVFo5dnJsbDFKQjRKVndSQ1RJcnJaSmoySGJkNlp1cjBlWWNOTmlJaVJOby1jWC1xNDdKdmNuYW1ZTlgwM0FmM0Q3VWNEOERIbWU1SjlZNW9HblU?oc=5",
+       "date": "2026-12-09T15:40:02+00:00",
        "source": "Google News"
       }
      ],
@@ -2027,14 +2075,14 @@
     "country": "United States",
     "sector": "Consumer Non-Durables",
     "sector_family": "Consommation de base",
-    "price": 34.75,
+    "price": 34.84,
     "currency": "USD",
-    "price_eur": 31.95,
-    "market_cap_musd": 1179.0,
-    "pe": 10.0,
+    "price_eur": 32.03,
+    "market_cap_musd": 1182.0,
+    "pe": 10.1,
     "target_upside_pct": 16.0,
-    "perf_3m": -10.1,
-    "perf_12m": 57.8,
+    "perf_3m": -9.9,
+    "perf_12m": 58.2,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NASDAQ-SENEA/",
@@ -2112,7 +2160,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "pass",
-       "value": "PER 10.0 × 1.5 = 15"
+       "value": "PER 10.1 × 1.5 = 15"
       },
       {
        "id": "peg",
@@ -2149,7 +2197,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "72ᵉ centile"
+       "value": "73ᵉ centile"
       }
      ],
      "sentiment": [
@@ -2224,9 +2272,9 @@
     "light": "green",
     "blocked_by": null,
     "reason": "À étudier — score 86/100 : qualité, valeur et tendance au vert, aucun veto. Petite ligne possible (5 % max du budget, compte-titres). Fractions d'action possibles chez Trade Republic.",
-    "rsi": 49.4,
-    "sma50": 34.129,
-    "sma200": 32.7931,
+    "rsi": 49.9,
+    "sma50": 34.1309,
+    "sma200": 32.7936,
     "reco_mark": 1.0,
     "target_price": 40.4,
     "piotroski": 9.0,
@@ -2240,8 +2288,8 @@
      "vol_pct": 43.0,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 38.98,
-     "price_local": 42.39
+     "price_eur": 39.08,
+     "price_local": 42.5
     },
     "spark": [
      26.9035,
@@ -2266,8 +2314,20 @@
      33.8939,
      33.8583,
      31.9736,
-     32.0043
+     32.0709
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 32.07,
+     "high_52w_eur": 35.79,
+     "ma50_eur": 30.75,
+     "pct_from_high": -10.4,
+     "pct_vs_ma50": 4.3,
+     "entry_eur": 32.29,
+     "entry_gap_pct": 0.7,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 35.12
+    },
     "isin": "US8170705011",
     "pros": {
      "analysts": [
@@ -2352,14 +2412,14 @@
     "country": "Bermuda",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 94.81,
+    "price": 94.58,
     "currency": "USD",
-    "price_eur": 87.17,
-    "market_cap_musd": 3291.0,
+    "price_eur": 86.93,
+    "market_cap_musd": 3282.0,
     "pe": 4.8,
     "target_upside_pct": 17.0,
-    "perf_3m": -1.9,
-    "perf_12m": 72.4,
+    "perf_3m": -2.2,
+    "perf_12m": 72.0,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-TNK/",
@@ -2451,7 +2511,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "94.8 vs 181.9"
+       "value": "94.6 vs 181.9"
       }
      ],
      "tendance": [
@@ -2467,7 +2527,7 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-14 %"
+       "value": "-15 %"
       },
       {
        "id": "force_rel",
@@ -2549,9 +2609,9 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 4 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 60.6,
-    "sma50": 94.1972,
-    "sma200": 82.29,
+    "rsi": 60.1,
+    "sma50": 94.1925,
+    "sma200": 82.2888,
     "reco_mark": 1.21,
     "target_price": 111.0,
     "piotroski": 7.0,
@@ -2565,8 +2625,8 @@
      "vol_pct": 41.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 105.48,
-     "price_local": 114.72
+     "price_eur": 105.19,
+     "price_local": 114.44
     },
     "spark": [
      76.3342,
@@ -2591,8 +2651,20 @@
      83.6019,
      85.8101,
      87.0169,
-     87.0304
+     87.0574
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 87.06,
+     "high_52w_eur": 97.16,
+     "ma50_eur": 84.79,
+     "pct_from_high": -10.4,
+     "pct_vs_ma50": 2.7,
+     "entry_eur": 89.03,
+     "entry_gap_pct": 2.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 96.86
+    },
     "isin": "BMG8726X1065"
    },
    {
@@ -2603,14 +2675,14 @@
     "country": "United States",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 51.56,
+    "price": 51.41,
     "currency": "USD",
-    "price_eur": 47.41,
-    "market_cap_musd": 2215.0,
+    "price_eur": 47.26,
+    "market_cap_musd": 2209.0,
     "pe": 4.6,
     "target_upside_pct": 6.0,
-    "perf_3m": -4.5,
-    "perf_12m": 109.7,
+    "perf_3m": -4.8,
+    "perf_12m": 109.1,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-LPG/",
@@ -2702,7 +2774,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "51.6 vs 91.0"
+       "value": "51.4 vs 91.0"
       }
      ],
      "tendance": [
@@ -2800,9 +2872,9 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 5 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 64.3,
-    "sma50": 50.8629,
-    "sma200": 44.2284,
+    "rsi": 63.8,
+    "sma50": 50.8598,
+    "sma200": 44.2276,
     "reco_mark": 1.25,
     "target_price": 54.5625,
     "piotroski": 7.0,
@@ -2829,9 +2901,9 @@
       "date": "2026-12-07T04:59:06+00:00"
      },
      {
-      "title": "SALT vs STNG stock comparison - side by side - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3M3JtMTdMcEdQaGkzV2tteWhZRFdlVkNwZHJrejZlS2J1NWU2c2xWSTZoTG1KckJQY05IM0JSTlFxdnA4VjVSTDBodjIwdnZIVGI3eW1SVnVXdHM?oc=5",
-      "date": "2026-12-08T00:06:08+00:00"
+      "title": "Dorian LPG Ltd (0DA.DU) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pV3ZjU0pTRGVSTVotMncwb0ZUY280UG52U2RoZFJZYzlKME1zdFJ6RG9CRjdGUnpiQkVucWQtYzVNLWo0QXJOdW1yZGJHaVJ3RkIzVFd0OWJZTlZUZW5SekUxUUU?oc=5",
+      "date": "2026-12-05T07:18:47+00:00"
      }
     ],
     "reddit": null,
@@ -2842,8 +2914,8 @@
      "vol_pct": 43.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 57.84,
-     "price_local": 62.9
+     "price_eur": 57.66,
+     "price_local": 62.72
     },
     "spark": [
      41.4579,
@@ -2868,8 +2940,20 @@
      42.9292,
      44.8086,
      47.1786,
-     47.464
+     47.3848
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 47.38,
+     "high_52w_eur": 52.19,
+     "ma50_eur": 45.77,
+     "pct_from_high": -9.2,
+     "pct_vs_ma50": 3.5,
+     "entry_eur": 48.06,
+     "entry_gap_pct": 1.4,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 52.28
+    },
     "isin": "MHY2106R1100"
    },
    {
@@ -2880,14 +2964,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 248.56,
+    "price": 249.46,
     "currency": "USD",
-    "price_eur": 228.52,
-    "market_cap_musd": 96956.0,
-    "pe": 7.9,
-    "target_upside_pct": 18.0,
-    "perf_3m": -5.8,
-    "perf_12m": 79.4,
+    "price_eur": 229.3,
+    "market_cap_musd": 97307.0,
+    "pe": 8.0,
+    "target_upside_pct": 17.0,
+    "perf_3m": -5.4,
+    "perf_12m": 80.0,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-PSX/",
@@ -2964,22 +3048,22 @@
        "id": "graham",
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
-       "status": "pass",
-       "value": "PER 7.9 × 2.8 = 22"
+       "status": "fail",
+       "value": "PER 8.0 × 2.8 = 23"
       },
       {
        "id": "peg",
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "pass",
-       "value": "PEG 0.85 (croiss. 9 %)"
+       "value": "PEG 0.86 (croiss. 9 %)"
       },
       {
        "id": "marge_secu",
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
-       "status": "pass",
-       "value": "248.6 vs 249.1"
+       "status": "fail",
+       "value": "249.5 vs 249.1"
       }
      ],
      "tendance": [
@@ -3018,7 +3102,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+18 %"
+       "value": "+17 %"
       },
       {
        "id": "presse",
@@ -3055,7 +3139,7 @@
      },
      "valeur": {
       "light": "green",
-      "text": "4/4 critères",
+      "text": "2/4 critères",
       "source": "TradingView"
      },
      "tendance": {
@@ -3077,9 +3161,9 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 6 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 45.4,
-    "sma50": 264.4154,
-    "sma200": 212.6494,
+    "rsi": 46.4,
+    "sma50": 264.4334,
+    "sma200": 212.6539,
     "reco_mark": 1.54,
     "target_price": 292.8333,
     "piotroski": 9.0,
@@ -3119,8 +3203,8 @@
      "vol_pct": 34.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 267.37,
-     "price_local": 290.82
+     "price_eur": 268.28,
+     "price_local": 291.87
     },
     "spark": [
      218.8407,
@@ -3145,8 +3229,20 @@
      232.8924,
      231.1586,
      227.3017,
-     228.7743
+     228.89
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 228.89,
+     "high_52w_eur": 265.55,
+     "ma50_eur": 238.01,
+     "pct_from_high": -13.8,
+     "pct_vs_ma50": -3.8,
+     "entry_eur": 249.91,
+     "entry_gap_pct": 9.2,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 271.88
+    },
     "isin": "US7185461040"
    },
    {
@@ -3157,14 +3253,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 44.66,
+    "price": 44.83,
     "currency": "USD",
-    "price_eur": 41.06,
-    "market_cap_musd": 14996.0,
+    "price_eur": 41.21,
+    "market_cap_musd": 15052.0,
     "pe": 7.3,
     "target_upside_pct": 15.0,
-    "perf_3m": -3.1,
-    "perf_12m": 71.9,
+    "perf_3m": -2.7,
+    "perf_12m": 72.5,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NASDAQ-APA/",
@@ -3256,7 +3352,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "44.7 vs 54.1"
+       "value": "44.8 vs 54.1"
       }
      ],
      "tendance": [
@@ -3272,14 +3368,14 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "pass",
-       "value": "-16 %"
+       "value": "-15 %"
       },
       {
        "id": "force_rel",
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "85ᵉ centile"
+       "value": "86ᵉ centile"
       }
      ],
      "sentiment": [
@@ -3354,23 +3450,23 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 7 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 43.8,
-    "sma50": 46.7412,
-    "sma200": 40.2777,
+    "rsi": 44.6,
+    "sma50": 46.7445,
+    "sma200": 40.2785,
     "reco_mark": 1.82,
     "target_price": 51.5556,
     "piotroski": 9.0,
     "altman": 2.21,
     "news": [
      {
-      "title": "Best Momentum Stock to Buy for December 3rd - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fei1uZzB5QnV6eW5SY3k5YVpUY1NxdWRwOWZ1U1hGVlZpeUFLRk0yclRlVThEd2RkZVV2MTdlWEtMTUhLVzlfbWNqUUpHbTkzSlk3VGM0YzBiUWxXaFNXSS1lV1YyQnVubmJveUFPLU16N05yZVlv?oc=5",
-      "date": "2026-12-03T14:00:00+00:00"
-     },
-     {
       "title": "Best Momentum Stock to Buy for December 3rd - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY1c4WUVpd1E3NW9kSGtLNzZvd3B4MzVGVk5EYkNtaUZycktNNjJUQWJBZnZXYnpHX3NxdFcyd01XWVFvUEVwa3o2ZUJsenkzV3JSb2xMUV9Cb1B1NTZyd3MzXzR6Q2FHLVd5TU1DeHhOcHE4UHp6REtTamZ4eXlNZnlQNjNHTkQ0NHlmX3ZFbnRaZDg3M216U3RPSzMzdw?oc=5",
       "date": "2026-12-03T14:00:00+00:00"
+     },
+     {
+      "title": "Best Income Stocks to Buy for December 8th - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Hdml6NWp4ZlVybHVOdTJid2F3NUVoZFhrZHN5LVpEV1VQaFpQOEo3UW5WQ2trbDQ5aUpscjZhR0wtLVRxam02NGFRZ01JQ0ZQWlVzUUxyRV8zYmRrM2k5WXZlSWhGWFd4WHFrSVdpczFWemdjVUE?oc=5",
+      "date": "2026-12-08T06:32:00+00:00"
      },
      {
       "title": "APA Corporation Declares Cash Dividend on Common Shares, Payable on February 22, 2027 - www.marketscreener.com",
@@ -3378,14 +3474,14 @@
       "date": "2026-12-08T22:20:00+00:00"
      },
      {
-      "title": "Can APA's Gas Trading Business Sustain Its Strong Cash Flow? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2xUa2lhNGVlVjkyb19VeDJHeGxFSnRrWFdwZTlEYkhLc1hoTFVPQlA1WWdOUHlZTjQzOHRuWk1xSzNvRkY4ZUxBZnhvYS1FZHgyTmhlVk02R1hQYVpGd2F6UXU0aEFKMEZETVlHTjFXbmR6ZHVZSjhTaXZ5cE53N1c3VzNHZlpIR3RTNXVsWTJvRzRDbS12aU9lNUpTUFhnUUZFZUs2M2MwSmdpUFRoa2RnelpVdw?oc=5",
-      "date": "2026-12-07T13:42:00+00:00"
-     },
-     {
       "title": "APA Corporation declares cash dividend on common shares - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVm4xU1ljTWtscDA2NUI2UGxNeTJEMUpUM2lobEZRYmxUM2EtUkF5RE5TOGhKWjF6WlJTTnJtODNwRVNzTUhqMkJtUDRqZm96d1B4TUpsZ0VCNHdIQ2g3NkJCbGdMVFdHemhvQmVqR2xfWHRHeEV4Q1dOLTNfVmFTSjlNSzltaXA1Q09xZGkxWUtQQU1KOWhNZ1JB?oc=5",
       "date": "2026-12-08T22:25:22+00:00"
+     },
+     {
+      "title": "APA Corporation declares cash dividend on common shares - GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3ZBalA5S2dlREdCRENfUWxmWlZER1VBeEJYYUFfZUs3NkhRZFRCbGRtQ1Fld2tpNi1mclFBOTRfcE0wam9wMmF3dU1lVURLZWpfbzRXNVhuU0h4c1E2d20xUjM5aWtHY0lQYVNacUJrd0N3UFZkbnBSSkxZLWJXd1dva3ZqSWV4YmhKOUx6WEsycEU5QTBQSlZVM2RGeVBlV2xoZWxnSkEzallQcXpUc1hqN0tCV0FfX29JdjlXbGVCSk1QaEE?oc=5",
+      "date": "2026-12-08T22:20:25+00:00"
      }
     ],
     "reddit": null,
@@ -3396,8 +3492,8 @@
      "vol_pct": 45.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 50.5,
-     "price_local": 54.93
+     "price_eur": 50.69,
+     "price_local": 55.14
     },
     "spark": [
      39.7479,
@@ -3422,8 +3518,20 @@
      41.9489,
      41.0014,
      41.1076,
-     41.1983
+     41.2675
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 41.27,
+     "high_52w_eur": 47.23,
+     "ma50_eur": 42.09,
+     "pct_from_high": -12.6,
+     "pct_vs_ma50": -2.0,
+     "entry_eur": 44.2,
+     "entry_gap_pct": 7.1,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 48.08
+    },
     "isin": "US03743Q1085"
    },
    {
@@ -3434,14 +3542,14 @@
     "country": "United States",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 105.42,
+    "price": 104.99,
     "currency": "USD",
-    "price_eur": 96.92,
-    "market_cap_musd": 5393.0,
+    "price_eur": 96.51,
+    "market_cap_musd": 5371.0,
     "pe": 5.0,
     "target_upside_pct": 24.0,
-    "perf_3m": 5.5,
-    "perf_12m": 108.1,
+    "perf_3m": 5.1,
+    "perf_12m": 107.2,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-INSW/",
@@ -3533,7 +3641,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "105.4 vs 150.7"
+       "value": "105.0 vs 150.7"
       }
      ],
      "tendance": [
@@ -3631,9 +3739,9 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 8 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 51.4,
-    "sma50": 107.688,
-    "sma200": 91.3452,
+    "rsi": 50.7,
+    "sma50": 107.6794,
+    "sma200": 91.3431,
     "reco_mark": 1.15,
     "target_price": 130.6667,
     "piotroski": 6.0,
@@ -3673,8 +3781,8 @@
      "vol_pct": 42.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 117.27,
-     "price_local": 127.56
+     "price_eur": 116.78,
+     "price_local": 127.04
     },
     "spark": [
      87.2976,
@@ -3699,8 +3807,20 @@
      97.8438,
      100.4013,
      101.1364,
-     96.9048
+     97.0032
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 97.0,
+     "high_52w_eur": 111.6,
+     "ma50_eur": 96.95,
+     "pct_from_high": -13.1,
+     "pct_vs_ma50": 0.1,
+     "entry_eur": 101.8,
+     "entry_gap_pct": 4.9,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 110.74
+    },
     "isin": "MHY410531021"
    },
    {
@@ -3711,14 +3831,14 @@
     "country": "Bermuda",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 23.07,
+    "price": 23.1,
     "currency": "USD",
-    "price_eur": 21.21,
-    "market_cap_musd": 3720.0,
+    "price_eur": 21.23,
+    "market_cap_musd": 3725.0,
     "pe": 5.3,
-    "target_upside_pct": 21.0,
-    "perf_3m": 7.8,
-    "perf_12m": 80.9,
+    "target_upside_pct": 20.0,
+    "perf_3m": 7.9,
+    "perf_12m": 81.2,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-DHT/",
@@ -3796,7 +3916,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "pass",
-       "value": "PER 5.3 × 2.6 = 14"
+       "value": "PER 5.3 × 2.7 = 14"
       },
       {
        "id": "peg",
@@ -3849,7 +3969,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+21 %"
+       "value": "+20 %"
       },
       {
        "id": "presse",
@@ -3908,9 +4028,9 @@
     "light": "orange",
     "blocked_by": "secteur",
     "reason": "Surveiller — bon dossier (n° 9 du classement) mais déjà 2 actions du secteur « Énergie & transport pétrolier » dans le top 5 : diversification.",
-    "rsi": 57.5,
-    "sma50": 22.9762,
-    "sma200": 19.676,
+    "rsi": 57.7,
+    "sma50": 22.9768,
+    "sma200": 19.6761,
     "reco_mark": 1.22,
     "target_price": 27.8,
     "piotroski": 6.0,
@@ -3927,6 +4047,11 @@
       "date": "2026-12-08T15:48:00+00:00"
      },
      {
+      "title": "DHT Holdings (DHT) Stock Chart & Technical Analysis - Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuV1hvM0tlVU1TNXk5RWRMZkpqazNhNVZOWlNtZXdQYTNpdlZMNVNjVllfSHNwTWh3c1Y2YjlYdXVGTDlZSXg5aUo5bWZmT2c?oc=5",
+      "date": "2026-12-08T15:21:16+00:00"
+     },
+     {
       "title": "DHT Holdings Acquires Ten VLCC Newbuildings from Quantum Crude Tankers in Stock Transaction - Quiver Quantitative",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTy1odC15bHJWQWotV3UxT010YjJuZHRKc1E1Z2FTclNHc1kteG1FTHczSVhwQmtHWUxlUlowTVJsVjV1ME1CTzBGRl9MbG02YUtRLWJOZDRnMXBMRm9US1E3NTd5Q3dBMVNBdEp1UmczU0gxSWxCd0pJT0dWTVAwendWMktqT3otV1FhSnFhXzAzYjlSd3h3ZVl2UmhsdG1qbUFCYUh4clZHdDlmLW9qNkxyRnc5d09uc2RCVUpKTHI2UQ?oc=5",
       "date": "2026-12-08T11:50:00+00:00"
@@ -3935,11 +4060,6 @@
       "title": "DHT Holdings acquires 10 VLCC newbuildings in share-based deal - StreetInsider",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXZWNld4UmxYT1luMnFERjZ0dTdXd3kxcHBBaGpKY2FkY1JoZFVCQ2lvTkcwbXFTV3g3c1lhYzI3TUVZaGd4TE52TGlJZzB6X0ZOQkxhT3EzWWcwc1ZEaVZsbUs3U0NpTERWNzk2d1pXRVh3UUNUcTRKQ2JjVlFmRTN4TW5ZWlpwSVVZODdoUkNvZmxXQnRnVjRvVzVfbmNqMnE1aU84dTJLTjNPSmI2WF96ZmYwWHU3SVJDVWpR?oc=5",
       "date": "2026-12-08T11:50:17+00:00"
-     },
-     {
-      "title": "Is DHT Holdings (DHT) Still Below Fair Value As Analyst Momentum Builds? - Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUo2RThzWDJqc1hqbHlsTlVSMUIxLUZENkE1a1RWanlieWlfM3U4Ry1VcmtTRU11UnVlX29vbExFdjNvTmhOdF95eUd2MkVOb2puaW9MYzl4RmtlMW5iU055OU9yek0zMGMzYlNFSkMxZkFKVVRVZWI0VjNLWVkxUjlWWFREWk93cTlkNDMxZE1UaWQzY3A0ZkpXN2VDVjNLaXhsbkhvdlcwNlRmV3pucGE0VGp0LUJqQ05USDg4a2VWYy1V0gHKAUFVX3lxTE1sUlJPU0pDMmVVMFJYSE95UVJCZjNkXzlzdUdaRWxKVU4taElCeDFjYjVEcEFkUWdfYVhwX3FuS2MzdkVTUWJHR0owaDNOTVpFUVphV0Q2N05PckdqSGFkM0ZJVlhNVWFhTl9IX29ZQ0FweXo0VjNjQlRQVHNXSXJRQ3NiN3FPRXdRUWtYdlVTZWZLdlNSbzQyUlBDMmJ3NXo2Xy1GNzNKLUpqbkkwblNuRUdiN2xPRXJlelZiYXlkOVBMbmZpMWdqdlE?oc=5",
-      "date": "2026-12-06T16:08:22+00:00"
      }
     ],
     "reddit": null,
@@ -3950,8 +4070,8 @@
      "vol_pct": 42.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 25.66,
-     "price_local": 27.91
+     "price_eur": 25.69,
+     "price_local": 27.95
     },
     "spark": [
      18.4178,
@@ -3976,8 +4096,20 @@
      20.3456,
      21.1707,
      21.2115,
-     21.2289
+     21.2335
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 21.23,
+     "high_52w_eur": 23.73,
+     "ma50_eur": 20.69,
+     "pct_from_high": -10.5,
+     "pct_vs_ma50": 2.6,
+     "entry_eur": 21.72,
+     "entry_gap_pct": 2.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 23.63
+    },
     "isin": "MHY2065G1219"
    },
    {
@@ -3988,14 +4120,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 87.19,
+    "price": 87.58,
     "currency": "USD",
-    "price_eur": 80.16,
-    "market_cap_musd": 14941.0,
+    "price_eur": 80.5,
+    "market_cap_musd": 15009.0,
     "pe": 4.4,
-    "target_upside_pct": 36.0,
-    "perf_3m": -21.0,
-    "perf_12m": 76.3,
+    "target_upside_pct": 35.0,
+    "perf_3m": -20.6,
+    "perf_12m": 77.1,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-DINO/",
@@ -4080,14 +4212,14 @@
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "pass",
-       "value": "PEG 0.26 (croiss. 17 %)"
+       "value": "PEG 0.27 (croiss. 17 %)"
       },
       {
        "id": "marge_secu",
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "87.2 vs 173.4"
+       "value": "87.6 vs 173.4"
       }
      ],
      "tendance": [
@@ -4103,7 +4235,7 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "fail",
-       "value": "-33 %"
+       "value": "-32 %"
       },
       {
        "id": "force_rel",
@@ -4126,7 +4258,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+36 %"
+       "value": "+35 %"
       },
       {
        "id": "presse",
@@ -4185,9 +4317,9 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 32.1,
-    "sma50": 106.1331,
-    "sma200": 84.0609,
+    "rsi": 32.9,
+    "sma50": 106.141,
+    "sma200": 84.0629,
     "reco_mark": 1.7,
     "target_price": 118.4667,
     "piotroski": 9.0,
@@ -4227,8 +4359,8 @@
      "vol_pct": 42.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 96.99,
-     "price_local": 105.5
+     "price_eur": 97.41,
+     "price_local": 105.97
     },
     "spark": [
      86.5495,
@@ -4253,8 +4385,20 @@
      84.4342,
      82.8438,
      80.4308,
-     80.2728
+     80.407
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 80.41,
+     "high_52w_eur": 114.45,
+     "ma50_eur": 95.46,
+     "pct_from_high": -29.7,
+     "pct_vs_ma50": -15.8,
+     "entry_eur": 100.23,
+     "entry_gap_pct": 24.7,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 109.05
+    },
     "isin": "US4039491000"
    },
    {
@@ -4265,14 +4409,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 136.65,
+    "price": 136.81,
     "currency": "USD",
-    "price_eur": 125.63,
-    "market_cap_musd": 161560.0,
+    "price_eur": 125.76,
+    "market_cap_musd": 161755.0,
     "pe": 14.4,
     "target_upside_pct": 13.0,
-    "perf_3m": -1.5,
-    "perf_12m": 47.5,
+    "perf_3m": -1.4,
+    "perf_12m": 47.7,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-COP/",
@@ -4350,7 +4494,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 14.4 × 2.4 = 35"
+       "value": "PER 14.4 × 2.5 = 35"
       },
       {
        "id": "peg",
@@ -4364,7 +4508,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "136.6 vs 109.2"
+       "value": "136.8 vs 109.2"
       }
      ],
      "tendance": [
@@ -4387,7 +4531,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "76ᵉ centile"
+       "value": "77ᵉ centile"
       }
      ],
      "sentiment": [
@@ -4462,9 +4606,9 @@
     "light": "orange",
     "blocked_by": "plafond",
     "reason": "Surveiller — bon dossier mais hors du top 5 du jour.",
-    "rsi": 47.1,
-    "sma50": 138.9471,
-    "sma200": 125.748,
+    "rsi": 47.4,
+    "sma50": 138.9504,
+    "sma200": 125.7488,
     "reco_mark": 1.49,
     "target_price": 155.0385,
     "piotroski": 9.0,
@@ -4481,9 +4625,9 @@
       "date": "2026-12-04T22:45:53+00:00"
      },
      {
-      "title": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSW9ReXM2QkRNZmx4Rmp2VVFYdmx3MDd4LXZBWTZ2LUM3Y09RakpxQ3FBVmJKUTk0ci1MblFrNzhHNVFXa2ZQbmc1YWJWU1hTYWIzdGY2M2xyT0NRU08xSHRqMXh6cmw3TUVfeVhoN1RjQnRseEp4ak9TeEp2SEtNV1pfckRUZURrYWllSGoyU1dTMUpHU2hheGEtYW04S2otUmZF?oc=5",
-      "date": "2026-12-09T14:14:00+00:00"
+      "title": "ConocoPhillips Stock Rallies 41% in a Year: Is It Time to Buy? - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOXlWYWhJXzRjQ0wtaHJ6NmFGajRnRDVDYndzblhweGlHZlU3MmEyUU9MVXQtVnBoa3o0U3VjWDRGOEhZN2k2Qm43SUI0MWQzOWZNNTBUeWtFYXZfbF9HMWxkSjZIOEpDT1BpTDR6REM0TnNyVTRUTXlvbnhPSXlBYlVSMGxMckg2OUR2SHQxdnRJWGNVNzZpMV9Oem80bXJucFZFVWxRUmZEcC1nMXdtckNsTmF4ZHROWDJibk9KNEVoS3BLbDNQcndIa25pWGVXV3ZjT1czLUxvR0k?oc=5",
+      "date": "2026-12-09T16:27:42+00:00"
      },
      {
       "title": "How Many Shares of Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends? - TIKR.com",
@@ -4504,8 +4648,8 @@
      "vol_pct": 32.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 145.73,
-     "price_local": 158.51
+     "price_eur": 145.88,
+     "price_local": 158.7
     },
     "spark": [
      121.3634,
@@ -4530,8 +4674,20 @@
      127.0028,
      125.6841,
      125.7881,
-     125.8291
+     125.8798
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 125.88,
+     "high_52w_eur": 137.74,
+     "ma50_eur": 125.14,
+     "pct_from_high": -8.6,
+     "pct_vs_ma50": 0.6,
+     "entry_eur": 130.85,
+     "entry_gap_pct": 3.9,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 142.35
+    },
     "isin": "US20825C1045"
    },
    {
@@ -4542,10 +4698,10 @@
     "country": "Ireland",
     "sector": "Electronic Technology",
     "sector_family": "Technologie",
-    "price": 211.1,
+    "price": 211.11,
     "currency": "USD",
-    "price_eur": 194.08,
-    "market_cap_musd": 60521.0,
+    "price_eur": 194.05,
+    "market_cap_musd": 60524.0,
     "pe": 19.1,
     "target_upside_pct": 24.0,
     "perf_3m": 4.4,
@@ -4740,8 +4896,8 @@
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
     "rsi": 47.4,
-    "sma50": 214.6702,
-    "sma200": 210.7934,
+    "sma50": 214.6704,
+    "sma200": 210.7935,
     "reco_mark": 1.48,
     "target_price": 261.8824,
     "piotroski": 8.0,
@@ -4763,14 +4919,14 @@
       "date": "2026-12-08T09:30:50+00:00"
      },
      {
+      "title": "TE Connectivity plc (TEL) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRUVUeHNxYlFBcWxTYVVkOHllVEtlenU2V2xQQWJURjJVa2g4UmlzandHNUF3dmdZNDZuWHlJV0RVUVJQcGNSNEZ1bndFcnJiTmFGOWZJdko?oc=5",
+      "date": "2026-12-09T14:53:07+00:00"
+     },
+     {
       "title": "TE Connectivity Stock: Is TICKER Underperforming the Technology Sector? - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUQyalhCb3B6cnpnMGt5WXo3eVk5QUh0SzdIU2RwcldYXzhNZFVRYzh6NG5WOWMxcHZZSTYtWHR6S3c0VTgzQ0xpUXhEQ2F1eFdnQlE3UzBONmhVbUxWM2ozZXZyRnhrUzJvR0ctdWNvM2YzNW41NmFHUjBXN05NWVJISkU4ampJVjNZaHdZSkR5ODVlZTNmckdxRGw4MERoaTZCb05QTnRBaVF5d3c?oc=5",
       "date": "2026-12-08T13:31:25+00:00"
-     },
-     {
-      "title": "TE Connectivity to hold annual general meeting of shareholders on March 17, 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa25HS09GekVQVFYzaTBrRGR4Q1R1eGROOWZIc1ZZXzNrT003Y3FySUluSFdqQ3pIYUlhTE1zb2NvRktjeEUzZmNycWtFajF1QnlzUkpJb0dKRTFQYktremxydy1KQUdvQWVJU0ZyUVZGcjhGdXc4cHVYeEp0SGNDTDAwYnJWSUdDSFkxY0F3RDVJLUZYV2dGTXZUOXVENy03RWc?oc=5",
-      "date": "2026-12-03T13:00:00+00:00"
      }
     ],
     "reddit": null,
@@ -4781,8 +4937,8 @@
      "vol_pct": 37.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 230.96,
-     "price_local": 251.21
+     "price_eur": 230.92,
+     "price_local": 251.22
     },
     "spark": [
      184.3652,
@@ -4807,8 +4963,20 @@
      200.3209,
      195.6647,
      193.9207,
-     194.2968
+     193.9696
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 193.97,
+     "high_52w_eur": 210.16,
+     "ma50_eur": 193.32,
+     "pct_from_high": -7.7,
+     "pct_vs_ma50": 0.3,
+     "entry_eur": 199.65,
+     "entry_gap_pct": 2.9,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 217.2
+    },
     "isin": "IE000IVNQZ81"
    },
    {
@@ -4819,14 +4987,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 59.42,
+    "price": 59.73,
     "currency": "USD",
-    "price_eur": 54.63,
-    "market_cap_musd": 7209.0,
+    "price_eur": 54.9,
+    "market_cap_musd": 7246.0,
     "pe": 2.7,
-    "target_upside_pct": 32.0,
-    "perf_3m": -24.2,
-    "perf_12m": 86.3,
+    "target_upside_pct": 31.0,
+    "perf_3m": -23.9,
+    "perf_12m": 87.3,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-PBF/",
@@ -4918,7 +5086,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "59.4 vs 181.8"
+       "value": "59.7 vs 181.8"
       }
      ],
      "tendance": [
@@ -4934,7 +5102,7 @@
        "investor": "O'Neil",
        "label": "À moins de 25 % du plus haut 52 semaines",
        "status": "fail",
-       "value": "-36 %"
+       "value": "-35 %"
       },
       {
        "id": "force_rel",
@@ -4957,7 +5125,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+32 %"
+       "value": "+31 %"
       },
       {
        "id": "presse",
@@ -5016,14 +5184,19 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 38.2,
-    "sma50": 72.5386,
-    "sma200": 57.8169,
+    "rsi": 39.0,
+    "sma50": 72.5447,
+    "sma200": 57.8185,
     "reco_mark": 2.09,
     "target_price": 78.2857,
     "piotroski": 8.0,
     "altman": 4.16,
     "news": [
+     {
+      "title": "PBF Energy Inc. (PBF) stock price, news, quote and history - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqR1lrcENaMEdGUzlHN2dZMVV0NEE2ODVPZ1JOLWRQS0lQMHI1SHFjLXpTZHdTc2FTb1hzR1V3bVNoR1JCQW9LdnhsSk1CZ0Nf?oc=5",
+      "date": "2026-12-09T15:53:16+00:00"
+     },
      {
       "title": "How Share Sale Filing Will Impact PBF Energy Stock Investors - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNTZWWlpWeFBSd2V5cVhKdjBmR0JGOGRrVVdERnUwZ0tCMy1JMm84WGR1dTh3eFZDcmZSY01PRnJ5cHBHTkdFQjZRSzI1TWxWMXVIQmh0S2hWUGNjNUdLVWN3bmZ3QmZOWV9zbWZQLU94Nk9ncEV4M1FYVHU4dWtteHF2YTJrS1VqNTJMLXNlWVFTdGJZcTcxbzYydFl5R21KTmQzQ0M0NjYtLUNiSl9neTdCQWhKMklqelBZSUVXR2o2Zw?oc=5",
@@ -5043,11 +5216,6 @@
       "title": "PBF Energy (PBF) refining SVP Bukowski sells 14,530 shares at an average of $60.65 each. - Stock Titan",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaDFkV0VHYnVtUVA4Tk1TSzNLeFdPcVdXLTJLSW5CeWxiOTVNSlN3QnVpTENsTmlCRGNtelpEYm9PMmUxYjMxV2ZqSF9nN2V4UHpiR243bmh2QWRJSGQ4VmxGOUlaQkdGRndFQkxZekVMRFl1U2hFeVdqcl9jekowOHNFbmgzd05taExDdi0yMk5LaXBVTGRBRlBfajB3d3ctSVBVQlJkTHVjZ1E?oc=5",
       "date": "2026-12-07T21:20:46+00:00"
-     },
-     {
-      "title": "Insider Selling: PBF Energy (NYSE:PBF) SVP Sells $881,244.50 in Stock - MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2hLUWh1UFpkX1BUejY3dHBFMGM4MGxSYXEtTHdCYTktQnIxVUZxTkZGbDY1U3VSMnFDWDNIMUZQMlkybEliU0pEbkRXcUFxNnVyZTNHRmFvSTlNRGxCOVVEY2hFZkotSkRfN0k0ajJOSWEtLWFNbTJkUmJhODQzQ3dWaThuWEVKcnJYVWNmRHN0NHNjSEE1WVpYR29ZYTgwazdrQW9VdFZLdkpLSU05c1hQWXRMLTkxdjB3SVJxUGptN2M?oc=5",
-      "date": "2026-12-07T22:11:42+00:00"
      }
     ],
     "reddit": null,
@@ -5058,8 +5226,8 @@
      "vol_pct": 65.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 71.02,
-     "price_local": 77.25
+     "price_eur": 71.37,
+     "price_local": 77.65
     },
     "spark": [
      59.9113,
@@ -5084,8 +5252,20 @@
      57.2821,
      56.2672,
      54.3717,
-     54.7043
+     54.7476
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 54.75,
+     "high_52w_eur": 81.37,
+     "ma50_eur": 65.23,
+     "pct_from_high": -32.7,
+     "pct_vs_ma50": -16.1,
+     "entry_eur": 68.5,
+     "entry_gap_pct": 25.1,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 74.53
+    },
     "isin": "US69318G1067"
    },
    {
@@ -5096,14 +5276,14 @@
     "country": "France",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 80.86,
+    "price": 80.89,
     "currency": "EUR",
-    "price_eur": 80.86,
+    "price_eur": 80.89,
     "market_cap_musd": 195092.0,
     "pe": 9.3,
     "target_upside_pct": 24.0,
-    "perf_3m": 2.6,
-    "perf_12m": 43.3,
+    "perf_3m": 2.7,
+    "perf_12m": 43.4,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/EURONEXT-TTE/",
@@ -5293,9 +5473,9 @@
     "light": "orange",
     "blocked_by": "plafond",
     "reason": "Surveiller — bon dossier mais hors du top 5 du jour.",
-    "rsi": 53.4,
-    "sma50": 80.0172,
-    "sma200": 76.4823,
+    "rsi": 53.5,
+    "sma50": 80.0178,
+    "sma200": 76.4825,
     "reco_mark": 1.5,
     "target_price": 100.0522,
     "piotroski": 8.0,
@@ -5312,18 +5492,18 @@
       "date": "2026-12-07T14:03:35+00:00"
      },
      {
-      "title": "Un an après, les gains limités de la cotation américaine de TotalEnergies - L'Agefi",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWm5weXhVaWlkd2hHdXU1alFOaU1DVUF3dXJCemdaNFJuYTc2aTdhc0Y4OUpoa3Z5RFlEU09nWld1R0xrNnlVZmxsRlFmZ3I0ek1WN2ZyMnNDekxmVldSTGNndllia1M1cThKOTZnRXBFZ3RiNkRDcVgxZk4zZ0pia1hucU42VHNvWWcwNzA2QTNlci01bDNGS2pLblp4TnBVY2hfbFZTUnFiaVpsVnVn?oc=5",
-      "date": "2026-12-08T15:39:39+00:00"
-     },
-     {
       "title": "Voyageurs du Monde : adieu la Bourse ! - Les Echos",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc0Fxa1FORjBBZzJaMXFYakxzc21pTjc1bjNadkE3MHZ1UFhEUzdDVWY1bmFES0k2bjNZT1RyZ3FtTWJiYk5kQXNHSl9tU3lIb1BMLU9vbzJiTFg0Z29lMHkwcUVaUmdETlUyZXRFaWI3QkNaa2hNa2Jkb29obzJFbkgxXzVMV18zRGlvWlhSbkh4aVUxRVB5cUd4djBheUhtVUJYaXZSeXlMTVU?oc=5",
       "date": "2026-12-08T13:04:19+00:00"
      },
      {
+      "title": "Un an après, les gains limités de la cotation américaine de TotalEnergies - L'Agefi",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWm5weXhVaWlkd2hHdXU1alFOaU1DVUF3dXJCemdaNFJuYTc2aTdhc0Y4OUpoa3Z5RFlEU09nWld1R0xrNnlVZmxsRlFmZ3I0ek1WN2ZyMnNDekxmVldSTGNndllia1M1cThKOTZnRXBFZ3RiNkRDcVgxZk4zZ0pia1hucU42VHNvWWcwNzA2QTNlci01bDNGS2pLblp4TnBVY2hfbFZTUnFiaVpsVnVn?oc=5",
+      "date": "2026-12-08T15:39:39+00:00"
+     },
+     {
       "title": "Better Dividend Stock: TotalEnergies vs. Pfizer - TIKR.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1U0QzdHOHVOSWl4Tk1EZ3ZFWFVSOGE2eHVvMkNaWkk4aWxqUFhhSVNBaVVhR1R5UFZVVWFQSk1JZC05aThuZXprY3NLYzZXaEczeVVPdVltVG1xcVZvQWg3NWFDQ3BHQ1B6RE5UQUV3S2dma0VFNWhCNnV6d0l2bg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsOTlsb2NzUHd6TjFjUHA2LWR5cHFkM0RLeEhraVJycVpVdFNWWXktc3l2bWxDRWtUZ2xQZlRGZUsyM2NxbjNBQkJWLUxDUzMzbldxS0dzUjlES1NVOUktS1V6dFJCajJkN1R5enBpakREWFNCYmlaVFFLN0hQWnM?oc=5",
       "date": "2026-12-03T08:00:00+00:00"
      }
     ],
@@ -5335,8 +5515,8 @@
      "vol_pct": 24.0,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 90.56,
-     "price_local": 90.56
+     "price_eur": 90.6,
+     "price_local": 90.6
     },
     "spark": [
      78.75,
@@ -5361,8 +5541,19 @@
      80.55,
      81.05,
      80.46,
-     80.8
+     80.89
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 80.89,
+     "high_52w_eur": 85.43,
+     "ma50_eur": 80.02,
+     "pct_from_high": -5.3,
+     "pct_vs_ma50": 1.1,
+     "entry_eur": 81.16,
+     "entry_gap_pct": 0.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "FR0000120271"
    },
    {
@@ -5373,14 +5564,14 @@
     "country": "Luxembourg",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 8.07,
+    "price": 8.04,
     "currency": "EUR",
-    "price_eur": 8.07,
+    "price_eur": 8.04,
     "market_cap_musd": 1009.0,
     "pe": 8.4,
-    "target_upside_pct": 38.0,
-    "perf_3m": 4.7,
-    "perf_12m": 53.2,
+    "target_upside_pct": 39.0,
+    "perf_3m": 4.3,
+    "perf_12m": 52.7,
     "account": "PEA possible (siège UE/EEE, à vérifier)",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/MIL-DIS/",
@@ -5472,7 +5663,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "8.1 vs 11.6"
+       "value": "8.0 vs 11.6"
       }
      ],
      "tendance": [
@@ -5495,7 +5686,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "78ᵉ centile"
+       "value": "77ᵉ centile"
       }
      ],
      "sentiment": [
@@ -5511,7 +5702,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "pass",
-       "value": "+38 %"
+       "value": "+39 %"
       },
       {
        "id": "presse",
@@ -5570,9 +5761,9 @@
     "light": "orange",
     "blocked_by": "plafond",
     "reason": "Surveiller — bon dossier mais hors du top 5 du jour.",
-    "rsi": 54.5,
-    "sma50": 8.3225,
-    "sma200": 7.7966,
+    "rsi": 53.8,
+    "sma50": 8.3219,
+    "sma200": 7.7965,
     "reco_mark": 1.0,
     "target_price": 11.1815,
     "piotroski": 7.0,
@@ -5586,8 +5777,8 @@
      "vol_pct": 44.5,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 9.85,
-     "price_local": 9.85
+     "price_eur": 9.81,
+     "price_local": 9.81
     },
     "spark": [
      8.32,
@@ -5612,8 +5803,19 @@
      7.65,
      7.72,
      7.7,
-     8.075
+     8.045
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 8.05,
+     "high_52w_eur": 9.12,
+     "ma50_eur": 8.32,
+     "pct_from_high": -11.8,
+     "pct_vs_ma50": -3.3,
+     "entry_eur": 8.67,
+     "entry_gap_pct": 7.8,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "LU2592315662"
    },
    {
@@ -5746,7 +5948,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "90ᵉ centile"
+       "value": "91ᵉ centile"
       }
      ],
      "sentiment": [
@@ -5865,6 +6067,17 @@
      92.25,
      95.05
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 95.05,
+     "high_52w_eur": 104.8,
+     "ma50_eur": 93.54,
+     "pct_from_high": -9.3,
+     "pct_vs_ma50": 1.6,
+     "entry_eur": 98.21,
+     "entry_gap_pct": 3.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "SGXZ53070850"
    },
    {
@@ -6116,6 +6329,17 @@
      254.8,
      260.6
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 260.6,
+     "high_52w_eur": 284.8,
+     "ma50_eur": 251.59,
+     "pct_from_high": -8.5,
+     "pct_vs_ma50": 3.6,
+     "entry_eur": 264.17,
+     "entry_gap_pct": 1.4,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "GB00BZ3CNK81"
    },
    {
@@ -6367,6 +6591,17 @@
      231.8,
      239.0
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 239.0,
+     "high_52w_eur": 252.4,
+     "ma50_eur": 227.6,
+     "pct_from_high": -5.3,
+     "pct_vs_ma50": 5.0,
+     "entry_eur": 238.98,
+     "entry_gap_pct": -0.0,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "SGXZ69436764"
    },
    {
@@ -6377,14 +6612,14 @@
     "country": "Cyprus",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 49.76,
+    "price": 49.57,
     "currency": "USD",
-    "price_eur": 45.75,
-    "market_cap_musd": 11078.0,
+    "price_eur": 45.56,
+    "market_cap_musd": 11035.0,
     "pe": 5.3,
-    "target_upside_pct": 9.0,
-    "perf_3m": 5.1,
-    "perf_12m": 115.0,
+    "target_upside_pct": 10.0,
+    "perf_3m": 4.7,
+    "perf_12m": 114.2,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-FRO/",
@@ -6476,7 +6711,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "49.8 vs 53.7"
+       "value": "49.6 vs 53.7"
       }
      ],
      "tendance": [
@@ -6515,7 +6750,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "fail",
-       "value": "+9 %"
+       "value": "+10 %"
       },
       {
        "id": "presse",
@@ -6574,14 +6809,19 @@
     "light": "orange",
     "blocked_by": "plafond",
     "reason": "Surveiller — bon dossier mais hors du top 5 du jour.",
-    "rsi": 53.7,
-    "sma50": 50.3626,
-    "sma200": 41.6553,
+    "rsi": 53.1,
+    "sma50": 50.3588,
+    "sma200": 41.6544,
     "reco_mark": 1.43,
     "target_price": 54.3587,
     "piotroski": 8.0,
     "altman": 4.47,
     "news": [
+     {
+      "title": "Frontline Ltd. (FRO) latest stock news and headlines - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93Qno4OTFSOHdKWnBCSGE2NElsRDN1VkVnaW9lS2tNMnplVVVKbzl6cWtzWDZZVnRwQm9MZEhYd0xaM2tlZjFDVXZJdjZVT1RsTm9ZSjRhRQ?oc=5",
+      "date": "2026-12-08T20:14:51+00:00"
+     },
      {
       "title": "Frontline: More Charter Coverage, Less Dividend. Not A Buy Yet. (NYSE:FRO) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3VHM1dwYkZVTmUxbTRTNkpQXzFNd2x0bFhURG5URjUxSmx2WHp6TEdKeUMyejBEdWt6X09nYWpqS3Q2MUhVOHJqWGphWjk2bTVhT0lKTGFpM2Vra2gzSFJRcFZ6YmRLOURkSlBYN0dVVThDUXNGU1NqWmIwSUxlN18xMU9uSUlfNG9Lc19sd09xeVpNbzRlQ0dybUtfOXpBbnc?oc=5",
@@ -6593,19 +6833,14 @@
       "date": "2026-12-04T08:00:00+00:00"
      },
      {
-      "title": "SALT vs STNG stock comparison - side by side - Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3M3JtMTdMcEdQaGkzV2tteWhZRFdlVkNwZHJrejZlS2J1NWU2c2xWSTZoTG1KckJQY05IM0JSTlFxdnA4VjVSTDBodjIwdnZIVGI3eW1SVnVXdHM?oc=5",
-      "date": "2026-12-08T00:06:08+00:00"
+      "title": "Top Frontline (FRO) Competitors 2026 - MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1SSUF4dDk0MHQ3M2NBVHNTQS12LU5OOElpdkwwTGlEYTM3Z3J6Y2tJd2ZqMXRjLS1qeVRsMVRfSmh3aEJhRFBHMlNpWTBsMEczRVRwaV9yVk9pU0NXZnoybmE1N3MtNG9DZGl0eG55U3dVbk9DNjVFU2ZHRC0?oc=5",
+      "date": "2026-12-04T08:00:00+00:00"
      },
      {
-      "title": "Frontline PLC (NYSE:FRO) Shares Will Pay Quarterly Dividend of $2.38 - MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORnVzSUJDbHR3WHphSlpiZ3VlOF9RSVVpeXRFYVk5TGJSZ1E2bVMyR01hN3dQZjJoYU9UZUFjamFJYkpPU3J3bEZldjRyS0JEdy1jYTQ0VlozbldyWlNwNnhpLV8yWWdxMDNJaFQzMEZLN3Zjczl3WTUyOWE3ZTc4bzdEQTVsc3piTlMwUFF2RUdJYXJMVHJDcVQzMnZ6d2FwTUR6MEVuV0hfU2xpUzlTSEVNTlVweUFQVjJiM0M5RF9leTlCbGc?oc=5",
-      "date": "2026-12-07T12:19:22+00:00"
-     },
-     {
-      "title": "Nexans agreed to buy Viakable for $4.4 billion in cash, expanding its North American business. - Pluang",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREhrbEg2NTBfUGhaTDEtTy1nR1hDdXJ0ZlFKcHJiMl9XYl9yekk1dW1Ca2Y0QlllTDJEMjJpdGJqdzljZ2UxeU1JYVpaaVpNUzBuVHRzUW1KRUVManMtSlk1c3FEdURDRngtNUJoVE1vLTVlMVFnVVpZcUpBTlg4cWd4NF9ILWhDMTBfaHNFdEtaTzY5bTNn?oc=5",
-      "date": "2026-12-09T10:05:35+00:00"
+      "title": "Frontline (NYSE:FRO) Shares Gap Down - Time to Sell? - MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR0drS2p0eXZTXy1sWlA1VUhPMm5iNUlnYWVBSkhXQVVlOWNGR3VKX2hLNHNXbWpacjMySXNPWm1uclQ2X3B2ZXlJSEdaUlNpdkVZSktFVUwzRmg1cXhDVjVmMmZjXzVPcldTZU43UEhOU1lRQjlUa1dGQ3RKYzI1QXpoMTJzNXZsX0NRVGVwWThnR3UtZXM1RXNqaXpvR0pZc180cGVpVlBuc0k?oc=5",
+      "date": "2026-12-09T17:01:46+00:00"
      }
     ],
     "reddit": null,
@@ -6616,8 +6851,8 @@
      "vol_pct": 47.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 56.73,
-     "price_local": 61.7
+     "price_eur": 56.49,
+     "price_local": 61.47
     },
     "spark": [
      40.4515,
@@ -6642,8 +6877,20 @@
      44.6863,
      46.6014,
      47.4453,
-     45.685
+     45.6613
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 45.66,
+     "high_52w_eur": 53.04,
+     "ma50_eur": 45.34,
+     "pct_from_high": -13.9,
+     "pct_vs_ma50": 0.7,
+     "entry_eur": 47.6,
+     "entry_gap_pct": 4.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 51.79
+    },
     "isin": "CY0200352116"
    },
    {
@@ -6654,14 +6901,14 @@
     "country": "United States",
     "sector": "Producer Manufacturing",
     "sector_family": "Industrie",
-    "price": 325.75,
+    "price": 326.06,
     "currency": "USD",
-    "price_eur": 299.48,
-    "market_cap_musd": 9673.0,
+    "price_eur": 299.71,
+    "market_cap_musd": 9682.0,
     "pe": 19.1,
-    "target_upside_pct": 13.0,
-    "perf_3m": 2.3,
-    "perf_12m": -11.9,
+    "target_upside_pct": 12.0,
+    "perf_3m": 2.4,
+    "perf_12m": -11.8,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-AYI/",
@@ -6739,7 +6986,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 19.1 × 3.3 = 62"
+       "value": "PER 19.1 × 3.3 = 63"
       },
       {
        "id": "peg",
@@ -6753,7 +7000,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "325.7 vs 195.5"
+       "value": "326.1 vs 195.5"
       }
      ],
      "tendance": [
@@ -6792,7 +7039,7 @@
        "investor": "Analystes",
        "label": "Objectif moyen ≥ +15 % au-dessus du cours",
        "status": "fail",
-       "value": "+13 %"
+       "value": "+12 %"
       },
       {
        "id": "presse",
@@ -6851,9 +7098,9 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 52.6,
-    "sma50": 317.6443,
-    "sma200": 310.9153,
+    "rsi": 52.8,
+    "sma50": 317.6505,
+    "sma200": 310.9169,
     "reco_mark": 1.5,
     "target_price": 366.6,
     "piotroski": 7.0,
@@ -6893,8 +7140,8 @@
      "vol_pct": 38.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 356.38,
-     "price_local": 387.64
+     "price_eur": 356.65,
+     "price_local": 388.01
     },
     "spark": [
      287.7205,
@@ -6919,8 +7166,20 @@
      305.9608,
      298.2561,
      298.4053,
-     299.991
+     299.5765
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 299.58,
+     "high_52w_eur": 330.02,
+     "ma50_eur": 286.13,
+     "pct_from_high": -9.2,
+     "pct_vs_ma50": 4.7,
+     "entry_eur": 300.43,
+     "entry_gap_pct": 0.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 326.84
+    },
     "isin": "US00508Y1029"
    },
    {
@@ -7186,8 +7445,19 @@
      3757.5,
      3809.0,
      3796.0,
-     3817.5
+     3820.5
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 3820.5,
+     "high_52w_eur": 4038.0,
+     "ma50_eur": 3769.85,
+     "pct_from_high": -5.4,
+     "pct_vs_ma50": 1.3,
+     "entry_eur": 3836.1,
+     "entry_gap_pct": 0.4,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "GB00BP6MXD84"
    },
    {
@@ -7320,7 +7590,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "pass",
-       "value": "86ᵉ centile"
+       "value": "87ᵉ centile"
       }
      ],
      "sentiment": [
@@ -7437,8 +7707,19 @@
      2858.0,
      2876.0,
      2856.0,
-     2940.0
+     2934.0
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 2934.0,
+     "high_52w_eur": 3444.0,
+     "ma50_eur": 3049.64,
+     "pct_from_high": -14.8,
+     "pct_vs_ma50": -3.8,
+     "entry_eur": 3202.12,
+     "entry_gap_pct": 9.1,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "GB0004866223"
    },
    {
@@ -7694,8 +7975,19 @@
      240.0,
      239.5,
      230.5,
-     233.0
+     233.5
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 233.5,
+     "high_52w_eur": 249.0,
+     "ma50_eur": 230.4,
+     "pct_from_high": -6.2,
+     "pct_vs_ma50": 1.3,
+     "entry_eur": 236.55,
+     "entry_gap_pct": 1.3,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "IE00BWY4ZF18"
    },
    {
@@ -7951,8 +8243,19 @@
      230.0,
      234.8,
      235.4,
-     241.0
+     240.0
     ],
+    "entry": {
+     "too_high": true,
+     "price_eur": 240.0,
+     "high_52w_eur": 240.0,
+     "ma50_eur": 203.15,
+     "pct_from_high": 0.0,
+     "pct_vs_ma50": 18.1,
+     "entry_eur": 213.31,
+     "entry_gap_pct": -11.1,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "GB00B1ZBKY84"
    },
    {
@@ -8202,8 +8505,19 @@
      1928.0,
      1856.0,
      1830.0,
-     1852.0
+     1844.0
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 1844.0,
+     "high_52w_eur": 2215.0,
+     "ma50_eur": 1858.38,
+     "pct_from_high": -16.7,
+     "pct_vs_ma50": -0.8,
+     "entry_eur": 1951.3,
+     "entry_gap_pct": 5.8,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
+    },
     "isin": "GB0007538100"
    },
    {
@@ -8214,11 +8528,11 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 163.97,
+    "price": 164.05,
     "currency": "USD",
-    "price_eur": 150.74,
-    "market_cap_musd": 668850.0,
-    "pe": 16.8,
+    "price_eur": 150.8,
+    "market_cap_musd": 669196.0,
+    "pe": 16.9,
     "target_upside_pct": 12.0,
     "perf_3m": -1.8,
     "perf_12m": 40.3,
@@ -8299,7 +8613,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 16.8 × 2.5 = 42"
+       "value": "PER 16.9 × 2.5 = 42"
       },
       {
        "id": "peg",
@@ -8313,7 +8627,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "164.0 vs 119.4"
+       "value": "164.1 vs 119.4"
       }
      ],
      "tendance": [
@@ -8336,7 +8650,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "fail",
-       "value": "69ᵉ centile"
+       "value": "70ᵉ centile"
       }
      ],
      "sentiment": [
@@ -8411,9 +8725,9 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 48.7,
-    "sma50": 169.0029,
-    "sma200": 157.5011,
+    "rsi": 48.9,
+    "sma50": 169.0046,
+    "sma200": 157.5016,
     "reco_mark": 1.73,
     "target_price": 184.3333,
     "piotroski": 9.0,
@@ -8453,8 +8767,8 @@
      "vol_pct": 28.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 171.84,
-     "price_local": 186.93
+     "price_eur": 171.91,
+     "price_local": 187.02
     },
     "spark": [
      147.7255,
@@ -8479,8 +8793,20 @@
      150.095,
      149.8396,
      149.6948,
-     150.9194
+     150.7948
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 150.79,
+     "high_52w_eur": 167.44,
+     "ma50_eur": 152.16,
+     "pct_from_high": -9.9,
+     "pct_vs_ma50": -0.9,
+     "entry_eur": 159.07,
+     "entry_gap_pct": 5.5,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 173.05
+    },
     "isin": "US30233Q1085"
    },
    {
@@ -8491,14 +8817,14 @@
     "country": "United States",
     "sector": "Energy Minerals",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 149.31,
+    "price": 149.71,
     "currency": "USD",
-    "price_eur": 137.27,
-    "market_cap_musd": 77415.0,
-    "pe": 9.6,
+    "price_eur": 137.61,
+    "market_cap_musd": 77622.0,
+    "pe": 9.7,
     "target_upside_pct": 13.0,
-    "perf_3m": 0.5,
-    "perf_12m": 35.7,
+    "perf_3m": 0.7,
+    "perf_12m": 36.1,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-EOG/",
@@ -8576,7 +8902,7 @@
        "investor": "Graham",
        "label": "PER × cours/actif net ≤ 22.5",
        "status": "fail",
-       "value": "PER 9.6 × 2.3 = 23"
+       "value": "PER 9.7 × 2.4 = 23"
       },
       {
        "id": "peg",
@@ -8590,7 +8916,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "fail",
-       "value": "149.3 vs 148.9"
+       "value": "149.7 vs 148.9"
       }
      ],
      "tendance": [
@@ -8613,7 +8939,7 @@
        "investor": "O'Neil (RS)",
        "label": "Force relative ≥ 70ᵉ centile de la liste (3/6/12 mois)",
        "status": "fail",
-       "value": "67ᵉ centile"
+       "value": "68ᵉ centile"
       }
      ],
      "sentiment": [
@@ -8688,9 +9014,9 @@
     "light": "orange",
     "blocked_by": "tendance",
     "reason": "Surveiller — Tendance pas assez solide (2/3 critères).",
-    "rsi": 46.1,
-    "sma50": 151.9772,
-    "sma200": 142.0639,
+    "rsi": 46.9,
+    "sma50": 151.9852,
+    "sma200": 142.0659,
     "reco_mark": 1.61,
     "target_price": 169.3667,
     "piotroski": 9.0,
@@ -8702,14 +9028,14 @@
       "date": "2026-12-04T13:44:54+00:00"
      },
      {
-      "title": "EOG Resources, Inc. (EOG) Stock Price and Data - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvUzV2a3g1SURsRkdfSFZBaGZhd21IcnR4QTdKVTloSEVSOFRzYllGaWtJdHd4Qnd3c3JKTTg1XzRFWDRTaGlQZVRmYjJwdlVVSWVXVEZ5c1Z6QmdlYUc5UGg1UnVoT0k?oc=5",
-      "date": "2026-12-09T14:29:36+00:00"
-     },
-     {
       "title": "Here's Why EOG Resources (EOG) is a Strong Momentum Stock - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNX1diSGk2UUxoZTlld1RQSlYxOFY0cnJNd2ZQMUY5UWMwWjdNckJhdGZKcEc4UUdPNElSd3FOclUtcFp3Qk02Y24yb2Q2MlB2SkVFVjhURThMU2RkSEhsOVA5blh0LV9UbTlpX0ZJcHZSelFNOXRyZWctRGVVbEdRc1lZMzFNUi03V3lF?oc=5",
       "date": "2026-12-08T13:50:00+00:00"
+     },
+     {
+      "title": "EOG Resources, Inc. (EOG) Stock Price and Data - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvUzV2a3g1SURsRkdfSFZBaGZhd21IcnR4QTdKVTloSEVSOFRzYllGaWtJdHd4Qnd3c3JKTTg1XzRFWDRTaGlQZVRmYjJwdlVVSWVXVEZ5c1Z6QmdlYUc5UGg1UnVoT0k?oc=5",
+      "date": "2026-12-09T14:29:36+00:00"
      },
      {
       "title": "How Many Shares of EOG Resources, Devon Energy or ConocoPhillips Pay $1,000 a Month in Dividends? - TIKR.com",
@@ -8730,8 +9056,8 @@
      "vol_pct": 31.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 159.23,
-     "price_local": 173.2
+     "price_eur": 159.63,
+     "price_local": 173.66
     },
     "spark": [
      131.0354,
@@ -8756,8 +9082,20 @@
      138.6368,
      138.2516,
      137.7184,
-     137.4135
+     137.6916
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 137.69,
+     "high_52w_eur": 148.03,
+     "ma50_eur": 136.88,
+     "pct_from_high": -7.0,
+     "pct_vs_ma50": 0.6,
+     "entry_eur": 140.63,
+     "entry_gap_pct": 2.1,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 153.0
+    },
     "isin": "US26875P1012"
    },
    {
@@ -8768,14 +9106,14 @@
     "country": "Greece",
     "sector": "Transportation",
     "sector_family": "Énergie & transport pétrolier",
-    "price": 87.6,
+    "price": 87.42,
     "currency": "USD",
-    "price_eur": 80.54,
-    "market_cap_musd": 3359.0,
+    "price_eur": 80.36,
+    "market_cap_musd": 3352.0,
     "pe": 5.0,
     "target_upside_pct": 8.0,
-    "perf_3m": 21.9,
-    "perf_12m": 138.4,
+    "perf_3m": 21.7,
+    "perf_12m": 137.9,
     "account": "compte-titres",
     "trade_republic": "fractions possibles (grande bourse, à vérifier dans l'appli)",
     "tv": "https://www.tradingview.com/symbols/NYSE-ECO/",
@@ -8867,7 +9205,7 @@
        "investor": "Graham",
        "label": "Marge de sécurité : cours ≤ nombre de Graham",
        "status": "pass",
-       "value": "87.6 vs 99.4"
+       "value": "87.4 vs 99.4"
       }
      ],
      "tendance": [
@@ -8967,9 +9305,9 @@
     "light": "red",
     "blocked_by": "risque",
     "reason": "Non — VETO : dilution : +21.3 % d'actions en 1 an.",
-    "rsi": 55.0,
-    "sma50": 87.9094,
-    "sma200": 64.7519,
+    "rsi": 54.7,
+    "sma50": 87.9058,
+    "sma200": 64.751,
     "reco_mark": 1.38,
     "target_price": 94.8216,
     "piotroski": 7.0,
@@ -8986,11 +9324,6 @@
       "date": "2026-12-09T14:00:00+00:00"
      },
      {
-      "title": "3 Reasons Why Growth Investors Shouldn't Overlook Okeanis Eco Tankers Corp. (ECO) - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnZrblpoNlM2Zk91eGpYLVFYUk0tdUV4QzdBdXlaRFVIa0pEeTJEalp3TnlTMExFUU1NZ21KdW52SlFGUkFfMk5tWjlIUDhYVlQxcWx6amMzV2tZTWdlSkxKWW91OU1iMEwwRmpBZUI1MWVwTUFDYXlIUmhNa0JfakVZU2cwMVpDT1RxNC1iVDVtb3FOWGNKSDZDcw?oc=5",
-      "date": "2026-12-02T16:45:02+00:00"
-     },
-     {
       "title": "Capital Tankers Corp. (CAPT.OL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYWjNWLVZIUzI4bENHMzVjNEFCSGdRYS10dHZnMjRwYXVQUGtKcmFxWWZIV1VjaXFTWDZwWENGZ2ZmbjBrWnh0UlpCR0Y1YkUxa1MwOUtB?oc=5",
       "date": "2026-12-05T16:05:59+00:00"
@@ -8999,6 +9332,11 @@
       "title": "Are You Looking for a Top Momentum Pick? Why Heidmar Maritime Holdings Corp. (HMR) is a Great Choice - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVExBUkRZN0ZCT3dQZ0J3MEZLbU1sVTJaS3VhU19VTWQwdDE0dXVTRGo5bVZkejdlOXUtNEE3UF9HVE8yYV9ZbDJ2MjBCaXhMeThhQ05LVTFFMUpmQjBObV9rc25PQVVhSVR1MmMzbUh2MXNOZUhvcmlpa2ZxaUhYcU1TNGZJZXJ6aEFscDVaNm9ud0dZOXRGX3lR?oc=5",
       "date": "2026-12-04T16:00:06+00:00"
+     },
+     {
+      "title": "CMBT vs STNG - Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzU2pJeTRSanRlcFNkX01zTTlOcVE3MVpWRVRIVDhmVmF5SWVKS0FGemdlRWpSSy1mMnFqVjlCZ3ItTjNRNl9VQ3ZRZTl0bGxBdlN2VGlzcFNSaG8?oc=5",
+      "date": "2026-12-08T00:06:08+00:00"
      }
     ],
     "reddit": null,
@@ -9009,8 +9347,8 @@
      "vol_pct": 48.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 99.87,
-     "price_local": 108.62
+     "price_eur": 99.65,
+     "price_local": 108.4
     },
     "spark": [
      74.1522,
@@ -9035,26 +9373,38 @@
      74.1875,
      78.0108,
      80.0261,
-     80.5394
+     80.5385
     ],
+    "entry": {
+     "too_high": false,
+     "price_eur": 80.54,
+     "high_52w_eur": 91.1,
+     "ma50_eur": 79.14,
+     "pct_from_high": -11.6,
+     "pct_vs_ma50": 1.8,
+     "entry_eur": 83.1,
+     "entry_gap_pct": 3.2,
+     "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
+     "entry_local": 90.4
+    },
     "isin": "MHY641771016"
    }
   ],
   "pipeline": {
-   "universe": 2870,
+   "universe": 2871,
    "shortlist": 30,
-   "vetoed_in_universe": 1367,
+   "vetoed_in_universe": 1368,
    "veto_stats": {
-    "cash libre négatif": 333,
+    "cash libre négatif": 334,
     "comptes fragiles (Piotroski #/#)": 179,
     "résultats dans # j": 23,
     "bénéfices en chute (# % sur # an)": 298,
-    "volatilité journalière moyenne # % (trop": 293,
-    "dette élevée (dette/fonds propres #)": 418,
+    "chute de # % sur # semaine": 23,
+    "volatilité journalière moyenne # % (trop": 295,
+    "dette élevée (dette/fonds propres #)": 420,
     "risque de faillite (Altman Z # < #)": 483,
-    "entreprise en perte": 485,
-    "RSI > # (déjà emballée)": 8,
-    "chute de # % sur # semaine": 19,
+    "entreprise en perte": 484,
+    "RSI > # (déjà emballée)": 7,
     "penny stock (< # €)": 9
    },
    "smart_money": {
@@ -9166,7 +9516,7 @@
      {
       "ticker": "NUE",
       "name": "Nucor Corporation",
-      "price": 266.04,
+      "price": 266.31,
       "pre_score": 75,
       "vetoes": [],
       "managers": [
@@ -9181,7 +9531,7 @@
      {
       "ticker": "CVX",
       "name": "Chevron Corporation",
-      "price": 213.46,
+      "price": 213.67,
       "pre_score": 66,
       "vetoes": [],
       "managers": [
@@ -9196,7 +9546,7 @@
      {
       "ticker": "CROX",
       "name": "Crocs, Inc.",
-      "price": 155.62,
+      "price": 155.97,
       "pre_score": 58,
       "vetoes": [],
       "managers": [
@@ -9211,7 +9561,7 @@
      {
       "ticker": "V",
       "name": "Visa Inc. Class A",
-      "price": 440.25,
+      "price": 439.34,
       "pre_score": 50,
       "vetoes": [],
       "managers": [
@@ -9247,7 +9597,7 @@
      {
       "ticker": "FICO",
       "name": "Fair Isaac Corporation",
-      "price": 655.97,
+      "price": 654.13,
       "pre_score": 46,
       "vetoes": [],
       "managers": [
@@ -9262,7 +9612,7 @@
      {
       "ticker": "CF",
       "name": "CF Industries Holdings, Inc.",
-      "price": 118.06,
+      "price": 118.18,
       "pre_score": 45,
       "vetoes": [],
       "managers": [
@@ -9277,7 +9627,7 @@
      {
       "ticker": "LRCX",
       "name": "Lam Research Corporation",
-      "price": 186.66,
+      "price": 186.74,
       "pre_score": 42,
       "vetoes": [],
       "managers": [
@@ -9292,7 +9642,7 @@
      {
       "ticker": "EWBC",
       "name": "East West Bancorp, Inc.",
-      "price": 117.72,
+      "price": 117.6,
       "pre_score": 42,
       "vetoes": [],
       "managers": [
@@ -9307,7 +9657,7 @@
      {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 352.31,
+      "price": 351.64,
       "pre_score": 41,
       "vetoes": [],
       "managers": [
@@ -9334,7 +9684,7 @@
      {
       "ticker": "KO",
       "name": "Coca-Cola Company",
-      "price": 95.75,
+      "price": 95.71,
       "pre_score": 41,
       "vetoes": [],
       "managers": [
@@ -9349,7 +9699,7 @@
      {
       "ticker": "MA",
       "name": "Mastercard Incorporated Class A",
-      "price": 679.83,
+      "price": 679.36,
       "pre_score": 40,
       "vetoes": [],
       "managers": [
@@ -9364,7 +9714,7 @@
      {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 459.8,
+      "price": 458.35,
       "pre_score": 39,
       "vetoes": [],
       "managers": [
@@ -9379,7 +9729,7 @@
      {
       "ticker": "KEYS",
       "name": "Keysight Technologies Inc",
-      "price": 296.97,
+      "price": 297.45,
       "pre_score": 37,
       "vetoes": [],
       "managers": [
@@ -9394,7 +9744,7 @@
      {
       "ticker": "NYT",
       "name": "New York Times Company Class A",
-      "price": 74.0,
+      "price": 74.09,
       "pre_score": 37,
       "vetoes": [],
       "managers": [
@@ -9409,7 +9759,7 @@
      {
       "ticker": "UNP",
       "name": "Union Pacific Corporation",
-      "price": 292.18,
+      "price": 292.16,
       "pre_score": 35,
       "vetoes": [],
       "managers": [
@@ -9424,7 +9774,7 @@
      {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 133.25,
+      "price": 132.19,
       "pre_score": 34,
       "vetoes": [],
       "managers": [
@@ -9445,7 +9795,7 @@
      {
       "ticker": "HCC",
       "name": "Warrior Met Coal, Inc.",
-      "price": 82.46,
+      "price": 82.27,
       "pre_score": 34,
       "vetoes": [],
       "managers": [
@@ -9460,7 +9810,7 @@
      {
       "ticker": "ROP",
       "name": "Roper Technologies, Inc.",
-      "price": 486.77,
+      "price": 487.09,
       "pre_score": 33,
       "vetoes": [],
       "managers": [
@@ -9475,7 +9825,7 @@
      {
       "ticker": "WFC",
       "name": "Wells Fargo & Company",
-      "price": 79.79,
+      "price": 79.31,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -9490,7 +9840,7 @@
      {
       "ticker": "USB",
       "name": "U.S. Bancorp",
-      "price": 56.09,
+      "price": 55.98,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -9505,7 +9855,7 @@
      {
       "ticker": "ALLY",
       "name": "Ally Financial Inc",
-      "price": 37.09,
+      "price": 36.97,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -9520,7 +9870,7 @@
      {
       "ticker": "HOMB",
       "name": "Home BancShares, Inc.",
-      "price": 27.31,
+      "price": 27.27,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -9535,7 +9885,7 @@
      {
       "ticker": "OZK",
       "name": "Bank OZK",
-      "price": 45.33,
+      "price": 45.3,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -9550,7 +9900,7 @@
      {
       "ticker": "CB",
       "name": "Chubb Limited",
-      "price": 374.12,
+      "price": 374.62,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -9565,7 +9915,7 @@
      {
       "ticker": "CME",
       "name": "CME Group Inc. Class A",
-      "price": 323.5,
+      "price": 323.46,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -9580,7 +9930,7 @@
      {
       "ticker": "FERG",
       "name": "Ferguson Enterprises Inc.",
-      "price": 259.07,
+      "price": 259.63,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -9595,7 +9945,7 @@
      {
       "ticker": "VST",
       "name": "Vistra Corp.",
-      "price": 131.95,
+      "price": 132.32,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -9610,7 +9960,7 @@
      {
       "ticker": "AXP",
       "name": "American Express Company",
-      "price": 314.85,
+      "price": 313.03,
       "pre_score": 27,
       "vetoes": [],
       "managers": [
@@ -9625,7 +9975,7 @@
      {
       "ticker": "ELV",
       "name": "Elevance Health, Inc.",
-      "price": 382.89,
+      "price": 382.07,
       "pre_score": 26,
       "vetoes": [],
       "managers": [
@@ -9640,7 +9990,7 @@
      {
       "ticker": "ORLY",
       "name": "O'Reilly Automotive, Inc.",
-      "price": 90.72,
+      "price": 91.2,
       "pre_score": 26,
       "vetoes": [],
       "managers": [
@@ -9655,7 +10005,7 @@
      {
       "ticker": "BAC",
       "name": "Bank of America Corp",
-      "price": 46.69,
+      "price": 46.48,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -9682,7 +10032,7 @@
      {
       "ticker": "COF",
       "name": "Capital One Financial Corp",
-      "price": 177.1,
+      "price": 176.42,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -9703,7 +10053,7 @@
      {
       "ticker": "PCG",
       "name": "PG&E Corporation",
-      "price": 14.25,
+      "price": 14.22,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -9718,7 +10068,7 @@
      {
       "ticker": "JEF",
       "name": "Jefferies Financial Group Inc.",
-      "price": 42.0,
+      "price": 41.78,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -9733,7 +10083,7 @@
      {
       "ticker": "EPD",
       "name": "Enterprise Products Partners L.P.",
-      "price": 37.33,
+      "price": 37.25,
       "pre_score": 24,
       "vetoes": [],
       "managers": [
@@ -9748,7 +10098,7 @@
      {
       "ticker": "EXP",
       "name": "Eagle Materials Inc.",
-      "price": 184.63,
+      "price": 184.71,
       "pre_score": 24,
       "vetoes": [],
       "managers": [
@@ -9763,7 +10113,7 @@
      {
       "ticker": "PGR",
       "name": "Progressive Corporation",
-      "price": 231.85,
+      "price": 231.37,
       "pre_score": 23,
       "vetoes": [],
       "managers": [
@@ -9793,7 +10143,7 @@
      {
       "ticker": "WRB",
       "name": "W. R. Berkley Corporation",
-      "price": 76.13,
+      "price": 76.27,
       "pre_score": 23,
       "vetoes": [],
       "managers": [
@@ -9808,7 +10158,7 @@
      {
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
-      "price": 318.05,
+      "price": 315.88,
       "pre_score": 21,
       "vetoes": [],
       "managers": [
@@ -9823,7 +10173,7 @@
      {
       "ticker": "DHI",
       "name": "D.R. Horton, Inc.",
-      "price": 145.09,
+      "price": 145.54,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -9838,7 +10188,7 @@
      {
       "ticker": "CASY",
       "name": "Casey's General Stores, Inc.",
-      "price": 706.03,
+      "price": 716.58,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -9853,7 +10203,7 @@
      {
       "ticker": "WCC",
       "name": "WESCO International, Inc.",
-      "price": 317.58,
+      "price": 318.86,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -9868,7 +10218,7 @@
      {
       "ticker": "COLD",
       "name": "Americold Realty Trust, Inc.",
-      "price": 15.9,
+      "price": 15.84,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -9883,7 +10233,7 @@
      {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. Class A",
-      "price": 282.32,
+      "price": 281.76,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -9910,7 +10260,7 @@
      {
       "ticker": "AON",
       "name": "Aon Plc Class A",
-      "price": 335.42,
+      "price": 335.29,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -9925,7 +10275,7 @@
      {
       "ticker": "CPRT",
       "name": "Copart, Inc.",
-      "price": 30.23,
+      "price": 30.07,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -9940,7 +10290,7 @@
      {
       "ticker": "ROL",
       "name": "Rollins, Inc.",
-      "price": 37.66,
+      "price": 37.62,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -9955,7 +10305,7 @@
      {
       "ticker": "JOE",
       "name": "St. Joe Company",
-      "price": 65.35,
+      "price": 65.28,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -9970,7 +10320,7 @@
      {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
-      "price": 177.92,
+      "price": 177.75,
       "pre_score": 13,
       "vetoes": [],
       "managers": [
@@ -9985,7 +10335,7 @@
      {
       "ticker": "CSGP",
       "name": "CoStar Group, Inc.",
-      "price": 34.43,
+      "price": 34.33,
       "pre_score": 13,
       "vetoes": [],
       "managers": [
@@ -10000,7 +10350,7 @@
      {
       "ticker": "KKR",
       "name": "KKR & Co Inc",
-      "price": 94.4,
+      "price": 93.7,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -10015,7 +10365,7 @@
      {
       "ticker": "NRG",
       "name": "NRG Energy, Inc.",
-      "price": 98.61,
+      "price": 98.78,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -10030,7 +10380,7 @@
      {
       "ticker": "CTRI",
       "name": "Centuri Holdings, Inc.",
-      "price": 20.96,
+      "price": 20.9,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -10045,7 +10395,7 @@
      {
       "ticker": "CRH",
       "name": "CRH public limited company",
-      "price": 94.4,
+      "price": 94.53,
       "pre_score": 9,
       "vetoes": [],
       "managers": [
@@ -10060,7 +10410,7 @@
      {
       "ticker": "SITE",
       "name": "SiteOne Landscape Supply, Inc.",
-      "price": 119.47,
+      "price": 119.49,
       "pre_score": 9,
       "vetoes": [],
       "managers": [
@@ -10075,7 +10425,7 @@
      {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp",
-      "price": 137.96,
+      "price": 136.66,
       "pre_score": 4,
       "vetoes": [],
       "managers": [
@@ -10096,7 +10446,7 @@
      {
       "ticker": "SIRI",
       "name": "SiriusXM Holdings Inc.",
-      "price": 32.35,
+      "price": 32.42,
       "pre_score": 54,
       "vetoes": [
        "risque de faillite (Altman Z 1.4 < 1.8)"
@@ -10113,7 +10463,7 @@
      {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 735.91,
+      "price": 733.93,
       "pre_score": 49,
       "vetoes": [
        "volatilité journalière moyenne 7.1 % (trop nerveuse)"
@@ -10130,7 +10480,7 @@
      {
       "ticker": "HLF",
       "name": "Herbalife Ltd.",
-      "price": 18.62,
+      "price": 18.4,
       "pre_score": 49,
       "vetoes": [
        "bénéfices en chute (-44 % sur 1 an)"
@@ -10147,7 +10497,7 @@
      {
       "ticker": "M",
       "name": "Macy's, Inc.",
-      "price": 19.26,
+      "price": 19.34,
       "pre_score": 42,
       "vetoes": [
        "chute de -17 % sur 1 semaine"
@@ -10164,7 +10514,7 @@
      {
       "ticker": "META",
       "name": "Meta Platforms Inc Class A",
-      "price": 652.05,
+      "price": 646.49,
       "pre_score": 39,
       "vetoes": [
        "comptes fragiles (Piotroski 3/9)"
@@ -10187,7 +10537,7 @@
      {
       "ticker": "MCO",
       "name": "Moody's Corporation",
-      "price": 503.88,
+      "price": 502.12,
       "pre_score": 35,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.3)"
@@ -10210,7 +10560,7 @@
      {
       "ticker": "UPS",
       "name": "United Parcel Service, Inc. Class B",
-      "price": 113.86,
+      "price": 114.03,
       "pre_score": 34,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.0)",
@@ -10228,7 +10578,7 @@
      {
       "ticker": "ECHO",
       "name": "EchoStar Corporation Class A",
-      "price": 95.89,
+      "price": 95.52,
       "pre_score": 34,
       "vetoes": [
        "cash libre négatif"
@@ -10251,7 +10601,7 @@
      {
       "ticker": "LEN",
       "name": "Lennar Corporation Class A",
-      "price": 76.53,
+      "price": 77.11,
       "pre_score": 34,
       "vetoes": [
        "bénéfices en chute (-51 % sur 1 an)"
@@ -10268,7 +10618,7 @@
      {
       "ticker": "RIG",
       "name": "Transocean Ltd.",
-      "price": 5.01,
+      "price": 5.03,
       "pre_score": 34,
       "vetoes": [
        "risque de faillite (Altman Z 0.4 < 1.8)"
@@ -10285,7 +10635,7 @@
      {
       "ticker": "CVI",
       "name": "CVR Energy, Inc.",
-      "price": 28.61,
+      "price": 28.71,
       "pre_score": 34,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.7)"
@@ -10302,7 +10652,7 @@
      {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 259.14,
+      "price": 258.8,
       "pre_score": 30,
       "vetoes": [
        "cash libre négatif"
@@ -10325,7 +10675,7 @@
      {
       "ticker": "XYZ",
       "name": "Block, Inc. Class A",
-      "price": 78.29,
+      "price": 78.0,
       "pre_score": 30,
       "vetoes": [
        "bénéfices en chute (-85 % sur 1 an)"
@@ -10342,7 +10692,7 @@
      {
       "ticker": "VRSN",
       "name": "VeriSign, Inc.",
-      "price": 329.48,
+      "price": 327.68,
       "pre_score": 29,
       "vetoes": [
        "risque de faillite (Altman Z -4.3 < 1.8)"
@@ -10357,9 +10707,26 @@
       ]
      },
      {
+      "ticker": "APG",
+      "name": "APi Group Corporation",
+      "price": 45.7,
+      "pre_score": 29,
+      "vetoes": [
+       "entreprise en perte"
+      ],
+      "managers": [
+       {
+        "manager": "Third Point (Loeb)",
+        "report_date": "2026-09-30",
+        "pct": 4.2,
+        "change": "renforcé"
+       }
+      ]
+     },
+     {
       "ticker": "CCC",
       "name": "CCC Intelligent Solutions Holdings Inc",
-      "price": 7.71,
+      "price": 7.72,
       "pre_score": 29,
       "vetoes": [
        "risque de faillite (Altman Z 1.2 < 1.8)"
@@ -10376,7 +10743,7 @@
      {
       "ticker": "TDS",
       "name": "Telephone and Data Systems, Inc.",
-      "price": 34.44,
+      "price": 34.39,
       "pre_score": 29,
       "vetoes": [
        "cash libre négatif",
@@ -10394,7 +10761,7 @@
      {
       "ticker": "DVA",
       "name": "DaVita Inc.",
-      "price": 160.24,
+      "price": 159.99,
       "pre_score": 25,
       "vetoes": [
        "risque de faillite (Altman Z 1.7 < 1.8)"
@@ -10411,7 +10778,7 @@
      {
       "ticker": "AXTA",
       "name": "Axalta Coating Systems Ltd.",
-      "price": 38.54,
+      "price": 38.41,
       "pre_score": 24,
       "vetoes": [
        "bénéfices en chute (-27 % sur 1 an)"
@@ -10428,7 +10795,7 @@
      {
       "ticker": "MPLX",
       "name": "MPLX LP",
-      "price": 58.68,
+      "price": 58.64,
       "pre_score": 22,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)"
@@ -10445,7 +10812,7 @@
      {
       "ticker": "IFF",
       "name": "International Flavors & Fragrances Inc.",
-      "price": 81.53,
+      "price": 81.89,
       "pre_score": 22,
       "vetoes": [
        "risque de faillite (Altman Z 1.6 < 1.8)"
@@ -10460,26 +10827,9 @@
       ]
      },
      {
-      "ticker": "APG",
-      "name": "APi Group Corporation",
-      "price": 45.72,
-      "pre_score": 22,
-      "vetoes": [
-       "entreprise en perte"
-      ],
-      "managers": [
-       {
-        "manager": "Third Point (Loeb)",
-        "report_date": "2026-09-30",
-        "pct": 4.2,
-        "change": "renforcé"
-       }
-      ]
-     },
-     {
       "ticker": "PFGC",
       "name": "Performance Food Group Co",
-      "price": 110.6,
+      "price": 111.0,
       "pre_score": 22,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.6)"
@@ -10496,7 +10846,7 @@
      {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
-      "price": 99.61,
+      "price": 99.15,
       "pre_score": 21,
       "vetoes": [
        "cash libre négatif",
@@ -10515,7 +10865,7 @@
      {
       "ticker": "TDG",
       "name": "TransDigm Group Incorporated",
-      "price": 1264.09,
+      "price": 1268.02,
       "pre_score": 20,
       "vetoes": [
        "risque de faillite (Altman Z 1.7 < 1.8)"
@@ -10532,7 +10882,7 @@
      {
       "ticker": "LYV",
       "name": "Live Nation Entertainment, Inc.",
-      "price": 194.64,
+      "price": 194.8,
       "pre_score": 20,
       "vetoes": [
        "dette élevée (dette/fonds propres 26.1)",
@@ -10550,7 +10900,7 @@
      {
       "ticker": "QSR",
       "name": "Restaurant Brands International, Inc.",
-      "price": 79.39,
+      "price": 79.44,
       "pre_score": 20,
       "vetoes": [
        "dette élevée (dette/fonds propres 4.0)"
@@ -10567,7 +10917,7 @@
      {
       "ticker": "MOH",
       "name": "Molina Healthcare, Inc.",
-      "price": 210.76,
+      "price": 210.32,
       "pre_score": 20,
       "vetoes": [
        "entreprise en perte"
@@ -10584,7 +10934,7 @@
      {
       "ticker": "BLCO",
       "name": "Bausch + Lomb Corporation",
-      "price": 20.38,
+      "price": 20.32,
       "pre_score": 20,
       "vetoes": [
        "risque de faillite (Altman Z 1.0 < 1.8)",
@@ -10608,7 +10958,7 @@
      {
       "ticker": "PFE",
       "name": "Pfizer Inc.",
-      "price": 28.54,
+      "price": 28.55,
       "pre_score": 18,
       "vetoes": [
        "bénéfices en chute (-59 % sur 1 an)"
@@ -10625,7 +10975,7 @@
      {
       "ticker": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "price": 80.73,
+      "price": 80.76,
       "pre_score": 18,
       "vetoes": [
        "risque de faillite (Altman Z 1.5 < 1.8)",
@@ -10643,7 +10993,7 @@
      {
       "ticker": "KR",
       "name": "Kroger Co.",
-      "price": 68.36,
+      "price": 68.42,
       "pre_score": 18,
       "vetoes": [
        "dette élevée (dette/fonds propres 4.5)"
@@ -10660,7 +11010,7 @@
      {
       "ticker": "KHC",
       "name": "Kraft Heinz Company",
-      "price": 25.05,
+      "price": 24.86,
       "pre_score": 18,
       "vetoes": [
        "risque de faillite (Altman Z 0.8 < 1.8)",
@@ -10684,7 +11034,7 @@
      {
       "ticker": "MOD",
       "name": "Modexus Solutions, Inc.",
-      "price": 252.09,
+      "price": 252.03,
       "pre_score": 18,
       "vetoes": [
        "cash libre négatif",
@@ -10703,7 +11053,7 @@
      {
       "ticker": "CPB",
       "name": "Campbell's Company",
-      "price": 22.33,
+      "price": 22.18,
       "pre_score": 17,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)",
@@ -10722,7 +11072,7 @@
      {
       "ticker": "LPX",
       "name": "Louisiana-Pacific Corporation",
-      "price": 76.65,
+      "price": 76.78,
       "pre_score": 15,
       "vetoes": [
        "bénéfices en chute (-69 % sur 1 an)"
@@ -10739,7 +11089,7 @@
      {
       "ticker": "GPC",
       "name": "Genuine Parts Company",
-      "price": 127.97,
+      "price": 126.51,
       "pre_score": 13,
       "vetoes": [
        "bénéfices en chute (-96 % sur 1 an)"
@@ -10756,7 +11106,7 @@
      {
       "ticker": "CZR",
       "name": "Caesars Entertainment, Inc.",
-      "price": 29.62,
+      "price": 29.68,
       "pre_score": 13,
       "vetoes": [
        "dette élevée (dette/fonds propres 7.6)",
@@ -10775,7 +11125,7 @@
      {
       "ticker": "MTZ",
       "name": "MasTec, Inc.",
-      "price": 178.56,
+      "price": 179.11,
       "pre_score": 12,
       "vetoes": [
        "volatilité journalière moyenne 6.1 % (trop nerveuse)"
@@ -10792,7 +11142,7 @@
      {
       "ticker": "ET",
       "name": "Energy Transfer LP",
-      "price": 19.05,
+      "price": 19.04,
       "pre_score": 11,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.1)",
@@ -10810,7 +11160,7 @@
      {
       "ticker": "BSP",
       "name": "Bending Spoons S.p.A.",
-      "price": 41.88,
+      "price": 41.34,
       "pre_score": 11,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)",
@@ -10828,7 +11178,7 @@
      {
       "ticker": "PRM",
       "name": "Perimeter Group Inc.",
-      "price": 29.07,
+      "price": 29.32,
       "pre_score": 11,
       "vetoes": [
        "bénéfices en chute (-29 % sur 1 an)"
@@ -10845,7 +11195,7 @@
      {
       "ticker": "GSHD",
       "name": "Goosehead Insurance, Inc. Class A",
-      "price": 48.11,
+      "price": 48.12,
       "pre_score": 10,
       "vetoes": [
        "volatilité journalière moyenne 6.6 % (trop nerveuse)"
@@ -10862,7 +11212,7 @@
      {
       "ticker": "BA",
       "name": "Boeing Company",
-      "price": 162.66,
+      "price": 161.75,
       "pre_score": 9,
       "vetoes": [
        "dette élevée (dette/fonds propres 7.0)",
@@ -10880,7 +11230,7 @@
      {
       "ticker": "UBER",
       "name": "Uber Technologies, Inc.",
-      "price": 61.91,
+      "price": 61.23,
       "pre_score": 9,
       "vetoes": [
        "bénéfices en chute (-79 % sur 1 an)"
@@ -10897,7 +11247,7 @@
      {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
-      "price": 84.85,
+      "price": 84.62,
       "pre_score": 9,
       "vetoes": [
        "comptes fragiles (Piotroski 3/9)"
@@ -10914,7 +11264,7 @@
      {
       "ticker": "FLEX",
       "name": "Flex Ltd",
-      "price": 71.17,
+      "price": 71.45,
       "pre_score": 9,
       "vetoes": [
        "volatilité journalière moyenne 6.9 % (trop nerveuse)"
@@ -10931,7 +11281,7 @@
      {
       "ticker": "AUR",
       "name": "Aurora Innovation, Inc. Class A",
-      "price": 3.65,
+      "price": 3.62,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -10950,7 +11300,7 @@
      {
       "ticker": "RIOT",
       "name": "Riot Platforms, Inc.",
-      "price": 17.77,
+      "price": 17.59,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -10969,7 +11319,7 @@
      {
       "ticker": "AMR",
       "name": "Alpha Metallurgical Resources, Inc.",
-      "price": 137.34,
+      "price": 136.69,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -10988,7 +11338,7 @@
      {
       "ticker": "ARES",
       "name": "Ares Management Corporation Class A",
-      "price": 134.84,
+      "price": 133.94,
       "pre_score": 7,
       "vetoes": [
        "bénéfices en chute (-37 % sur 1 an)"
@@ -11005,7 +11355,7 @@
      {
       "ticker": "UNM",
       "name": "Unum Group",
-      "price": 76.66,
+      "price": 77.75,
       "pre_score": 7,
       "vetoes": [
        "bénéfices en chute (-73 % sur 1 an)"
@@ -11022,7 +11372,7 @@
      {
       "ticker": "SGI",
       "name": "Somnigroup International Inc.",
-      "price": 62.66,
+      "price": 63.06,
       "pre_score": 4,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.6)"
@@ -11039,7 +11389,7 @@
      {
       "ticker": "WOLF",
       "name": "Wolfspeed Inc",
-      "price": 18.94,
+      "price": 18.68,
       "pre_score": 4,
       "vetoes": [
        "cash libre négatif",
@@ -11058,7 +11408,7 @@
      {
       "ticker": "HONA",
       "name": "Honeywell Aerospace Inc",
-      "price": 168.32,
+      "price": 167.79,
       "pre_score": 0,
       "vetoes": [
        "bénéfices en chute (-33 % sur 1 an)"
@@ -11075,7 +11425,7 @@
      {
       "ticker": "CRWV",
       "name": "CoreWeave, Inc. Class A",
-      "price": 47.17,
+      "price": 46.66,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -11094,7 +11444,7 @@
      {
       "ticker": "PS",
       "name": "Pershing Square Inc.",
-      "price": 34.95,
+      "price": 34.78,
       "pre_score": 0,
       "vetoes": [
        "entreprise en perte",
@@ -11112,7 +11462,7 @@
      {
       "ticker": "AAL",
       "name": "American Airlines Group Inc.",
-      "price": 11.78,
+      "price": 11.81,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -11131,7 +11481,7 @@
      {
       "ticker": "HUT",
       "name": "Hut 8 Corp.",
-      "price": 61.01,
+      "price": 60.02,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -11150,7 +11500,7 @@
      {
       "ticker": "IEP",
       "name": "Icahn Enterprises L.P.",
-      "price": 2.62,
+      "price": 2.67,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -11171,7 +11521,7 @@
      {
       "ticker": "NUE",
       "name": "Nucor Corporation",
-      "price": 266.04,
+      "price": 266.31,
       "pre_score": 75,
       "vetoes": [],
       "managers": [
@@ -11186,7 +11536,7 @@
      {
       "ticker": "CVX",
       "name": "Chevron Corporation",
-      "price": 213.46,
+      "price": 213.67,
       "pre_score": 66,
       "vetoes": [],
       "managers": [
@@ -11201,7 +11551,7 @@
      {
       "ticker": "CROX",
       "name": "Crocs, Inc.",
-      "price": 155.62,
+      "price": 155.97,
       "pre_score": 58,
       "vetoes": [],
       "managers": [
@@ -11216,7 +11566,7 @@
      {
       "ticker": "V",
       "name": "Visa Inc. Class A",
-      "price": 440.25,
+      "price": 439.34,
       "pre_score": 50,
       "vetoes": [],
       "managers": [
@@ -11252,7 +11602,7 @@
      {
       "ticker": "FICO",
       "name": "Fair Isaac Corporation",
-      "price": 655.97,
+      "price": 654.13,
       "pre_score": 46,
       "vetoes": [],
       "managers": [
@@ -11267,7 +11617,7 @@
      {
       "ticker": "CF",
       "name": "CF Industries Holdings, Inc.",
-      "price": 118.06,
+      "price": 118.18,
       "pre_score": 45,
       "vetoes": [],
       "managers": [
@@ -11282,7 +11632,7 @@
      {
       "ticker": "LRCX",
       "name": "Lam Research Corporation",
-      "price": 186.66,
+      "price": 186.74,
       "pre_score": 42,
       "vetoes": [],
       "managers": [
@@ -11297,7 +11647,7 @@
      {
       "ticker": "EWBC",
       "name": "East West Bancorp, Inc.",
-      "price": 117.72,
+      "price": 117.6,
       "pre_score": 42,
       "vetoes": [],
       "managers": [
@@ -11312,7 +11662,7 @@
      {
       "ticker": "AAPL",
       "name": "Apple Inc.",
-      "price": 352.31,
+      "price": 351.64,
       "pre_score": 41,
       "vetoes": [],
       "managers": [
@@ -11339,7 +11689,7 @@
      {
       "ticker": "KO",
       "name": "Coca-Cola Company",
-      "price": 95.75,
+      "price": 95.71,
       "pre_score": 41,
       "vetoes": [],
       "managers": [
@@ -11354,7 +11704,7 @@
      {
       "ticker": "MA",
       "name": "Mastercard Incorporated Class A",
-      "price": 679.83,
+      "price": 679.36,
       "pre_score": 40,
       "vetoes": [],
       "managers": [
@@ -11369,7 +11719,7 @@
      {
       "ticker": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 459.8,
+      "price": 458.35,
       "pre_score": 39,
       "vetoes": [],
       "managers": [
@@ -11384,7 +11734,7 @@
      {
       "ticker": "KEYS",
       "name": "Keysight Technologies Inc",
-      "price": 296.97,
+      "price": 297.45,
       "pre_score": 37,
       "vetoes": [],
       "managers": [
@@ -11399,7 +11749,7 @@
      {
       "ticker": "NYT",
       "name": "New York Times Company Class A",
-      "price": 74.0,
+      "price": 74.09,
       "pre_score": 37,
       "vetoes": [],
       "managers": [
@@ -11414,7 +11764,7 @@
      {
       "ticker": "UNP",
       "name": "Union Pacific Corporation",
-      "price": 292.18,
+      "price": 292.16,
       "pre_score": 35,
       "vetoes": [],
       "managers": [
@@ -11429,7 +11779,7 @@
      {
       "ticker": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 133.25,
+      "price": 132.19,
       "pre_score": 34,
       "vetoes": [],
       "managers": [
@@ -11450,7 +11800,7 @@
      {
       "ticker": "HCC",
       "name": "Warrior Met Coal, Inc.",
-      "price": 82.46,
+      "price": 82.27,
       "pre_score": 34,
       "vetoes": [],
       "managers": [
@@ -11465,7 +11815,7 @@
      {
       "ticker": "ROP",
       "name": "Roper Technologies, Inc.",
-      "price": 486.77,
+      "price": 487.09,
       "pre_score": 33,
       "vetoes": [],
       "managers": [
@@ -11480,7 +11830,7 @@
      {
       "ticker": "WFC",
       "name": "Wells Fargo & Company",
-      "price": 79.79,
+      "price": 79.31,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -11495,7 +11845,7 @@
      {
       "ticker": "USB",
       "name": "U.S. Bancorp",
-      "price": 56.09,
+      "price": 55.98,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -11510,7 +11860,7 @@
      {
       "ticker": "ALLY",
       "name": "Ally Financial Inc",
-      "price": 37.09,
+      "price": 36.97,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -11525,7 +11875,7 @@
      {
       "ticker": "HOMB",
       "name": "Home BancShares, Inc.",
-      "price": 27.31,
+      "price": 27.27,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -11540,7 +11890,7 @@
      {
       "ticker": "OZK",
       "name": "Bank OZK",
-      "price": 45.33,
+      "price": 45.3,
       "pre_score": 32,
       "vetoes": [],
       "managers": [
@@ -11555,7 +11905,7 @@
      {
       "ticker": "CB",
       "name": "Chubb Limited",
-      "price": 374.12,
+      "price": 374.62,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -11570,7 +11920,7 @@
      {
       "ticker": "CME",
       "name": "CME Group Inc. Class A",
-      "price": 323.5,
+      "price": 323.46,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -11585,7 +11935,7 @@
      {
       "ticker": "FERG",
       "name": "Ferguson Enterprises Inc.",
-      "price": 259.07,
+      "price": 259.63,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -11600,7 +11950,7 @@
      {
       "ticker": "VST",
       "name": "Vistra Corp.",
-      "price": 131.95,
+      "price": 132.32,
       "pre_score": 30,
       "vetoes": [],
       "managers": [
@@ -11615,7 +11965,7 @@
      {
       "ticker": "AXP",
       "name": "American Express Company",
-      "price": 314.85,
+      "price": 313.03,
       "pre_score": 27,
       "vetoes": [],
       "managers": [
@@ -11630,7 +11980,7 @@
      {
       "ticker": "ELV",
       "name": "Elevance Health, Inc.",
-      "price": 382.89,
+      "price": 382.07,
       "pre_score": 26,
       "vetoes": [],
       "managers": [
@@ -11645,7 +11995,7 @@
      {
       "ticker": "ORLY",
       "name": "O'Reilly Automotive, Inc.",
-      "price": 90.72,
+      "price": 91.2,
       "pre_score": 26,
       "vetoes": [],
       "managers": [
@@ -11660,7 +12010,7 @@
      {
       "ticker": "BAC",
       "name": "Bank of America Corp",
-      "price": 46.69,
+      "price": 46.48,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -11687,7 +12037,7 @@
      {
       "ticker": "COF",
       "name": "Capital One Financial Corp",
-      "price": 177.1,
+      "price": 176.42,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -11708,7 +12058,7 @@
      {
       "ticker": "PCG",
       "name": "PG&E Corporation",
-      "price": 14.25,
+      "price": 14.22,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -11723,7 +12073,7 @@
      {
       "ticker": "JEF",
       "name": "Jefferies Financial Group Inc.",
-      "price": 42.0,
+      "price": 41.78,
       "pre_score": 25,
       "vetoes": [],
       "managers": [
@@ -11738,7 +12088,7 @@
      {
       "ticker": "EPD",
       "name": "Enterprise Products Partners L.P.",
-      "price": 37.33,
+      "price": 37.25,
       "pre_score": 24,
       "vetoes": [],
       "managers": [
@@ -11753,7 +12103,7 @@
      {
       "ticker": "EXP",
       "name": "Eagle Materials Inc.",
-      "price": 184.63,
+      "price": 184.71,
       "pre_score": 24,
       "vetoes": [],
       "managers": [
@@ -11768,7 +12118,7 @@
      {
       "ticker": "PGR",
       "name": "Progressive Corporation",
-      "price": 231.85,
+      "price": 231.37,
       "pre_score": 23,
       "vetoes": [],
       "managers": [
@@ -11798,7 +12148,7 @@
      {
       "ticker": "WRB",
       "name": "W. R. Berkley Corporation",
-      "price": 76.13,
+      "price": 76.27,
       "pre_score": 23,
       "vetoes": [],
       "managers": [
@@ -11813,7 +12163,7 @@
      {
       "ticker": "AMAT",
       "name": "Applied Materials, Inc.",
-      "price": 318.05,
+      "price": 315.88,
       "pre_score": 21,
       "vetoes": [],
       "managers": [
@@ -11828,7 +12178,7 @@
      {
       "ticker": "DHI",
       "name": "D.R. Horton, Inc.",
-      "price": 145.09,
+      "price": 145.54,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -11843,7 +12193,7 @@
      {
       "ticker": "CASY",
       "name": "Casey's General Stores, Inc.",
-      "price": 706.03,
+      "price": 716.58,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -11858,7 +12208,7 @@
      {
       "ticker": "WCC",
       "name": "WESCO International, Inc.",
-      "price": 317.58,
+      "price": 318.86,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -11873,7 +12223,7 @@
      {
       "ticker": "COLD",
       "name": "Americold Realty Trust, Inc.",
-      "price": 15.9,
+      "price": 15.84,
       "pre_score": 20,
       "vetoes": [],
       "managers": [
@@ -11888,7 +12238,7 @@
      {
       "ticker": "GOOGL",
       "name": "Alphabet Inc. Class A",
-      "price": 282.32,
+      "price": 281.76,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -11915,7 +12265,7 @@
      {
       "ticker": "AON",
       "name": "Aon Plc Class A",
-      "price": 335.42,
+      "price": 335.29,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -11930,7 +12280,7 @@
      {
       "ticker": "CPRT",
       "name": "Copart, Inc.",
-      "price": 30.23,
+      "price": 30.07,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -11945,7 +12295,7 @@
      {
       "ticker": "ROL",
       "name": "Rollins, Inc.",
-      "price": 37.66,
+      "price": 37.62,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -11960,7 +12310,7 @@
      {
       "ticker": "JOE",
       "name": "St. Joe Company",
-      "price": 65.35,
+      "price": 65.28,
       "pre_score": 17,
       "vetoes": [],
       "managers": [
@@ -11975,7 +12325,7 @@
      {
       "ticker": "CRM",
       "name": "Salesforce, Inc.",
-      "price": 177.92,
+      "price": 177.75,
       "pre_score": 13,
       "vetoes": [],
       "managers": [
@@ -11990,7 +12340,7 @@
      {
       "ticker": "CSGP",
       "name": "CoStar Group, Inc.",
-      "price": 34.43,
+      "price": 34.33,
       "pre_score": 13,
       "vetoes": [],
       "managers": [
@@ -12005,7 +12355,7 @@
      {
       "ticker": "KKR",
       "name": "KKR & Co Inc",
-      "price": 94.4,
+      "price": 93.7,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -12020,7 +12370,7 @@
      {
       "ticker": "NRG",
       "name": "NRG Energy, Inc.",
-      "price": 98.61,
+      "price": 98.78,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -12035,7 +12385,7 @@
      {
       "ticker": "CTRI",
       "name": "Centuri Holdings, Inc.",
-      "price": 20.96,
+      "price": 20.9,
       "pre_score": 10,
       "vetoes": [],
       "managers": [
@@ -12050,7 +12400,7 @@
      {
       "ticker": "CRH",
       "name": "CRH public limited company",
-      "price": 94.4,
+      "price": 94.53,
       "pre_score": 9,
       "vetoes": [],
       "managers": [
@@ -12065,7 +12415,7 @@
      {
       "ticker": "SITE",
       "name": "SiteOne Landscape Supply, Inc.",
-      "price": 119.47,
+      "price": 119.49,
       "pre_score": 9,
       "vetoes": [],
       "managers": [
@@ -12080,7 +12430,7 @@
      {
       "ticker": "SPCX",
       "name": "Space Exploration Technologies Corp",
-      "price": 137.96,
+      "price": 136.66,
       "pre_score": 4,
       "vetoes": [],
       "managers": [
@@ -12101,7 +12451,7 @@
      {
       "ticker": "SIRI",
       "name": "SiriusXM Holdings Inc.",
-      "price": 32.35,
+      "price": 32.42,
       "pre_score": 54,
       "vetoes": [
        "risque de faillite (Altman Z 1.4 < 1.8)"
@@ -12118,7 +12468,7 @@
      {
       "ticker": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 735.91,
+      "price": 733.93,
       "pre_score": 49,
       "vetoes": [
        "volatilité journalière moyenne 7.1 % (trop nerveuse)"
@@ -12135,7 +12485,7 @@
      {
       "ticker": "HLF",
       "name": "Herbalife Ltd.",
-      "price": 18.62,
+      "price": 18.4,
       "pre_score": 49,
       "vetoes": [
        "bénéfices en chute (-44 % sur 1 an)"
@@ -12152,7 +12502,7 @@
      {
       "ticker": "M",
       "name": "Macy's, Inc.",
-      "price": 19.26,
+      "price": 19.34,
       "pre_score": 42,
       "vetoes": [
        "chute de -17 % sur 1 semaine"
@@ -12169,7 +12519,7 @@
      {
       "ticker": "META",
       "name": "Meta Platforms Inc Class A",
-      "price": 652.05,
+      "price": 646.49,
       "pre_score": 39,
       "vetoes": [
        "comptes fragiles (Piotroski 3/9)"
@@ -12192,7 +12542,7 @@
      {
       "ticker": "MCO",
       "name": "Moody's Corporation",
-      "price": 503.88,
+      "price": 502.12,
       "pre_score": 35,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.3)"
@@ -12215,7 +12565,7 @@
      {
       "ticker": "UPS",
       "name": "United Parcel Service, Inc. Class B",
-      "price": 113.86,
+      "price": 114.03,
       "pre_score": 34,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.0)",
@@ -12233,7 +12583,7 @@
      {
       "ticker": "ECHO",
       "name": "EchoStar Corporation Class A",
-      "price": 95.89,
+      "price": 95.52,
       "pre_score": 34,
       "vetoes": [
        "cash libre négatif"
@@ -12256,7 +12606,7 @@
      {
       "ticker": "LEN",
       "name": "Lennar Corporation Class A",
-      "price": 76.53,
+      "price": 77.11,
       "pre_score": 34,
       "vetoes": [
        "bénéfices en chute (-51 % sur 1 an)"
@@ -12273,7 +12623,7 @@
      {
       "ticker": "RIG",
       "name": "Transocean Ltd.",
-      "price": 5.01,
+      "price": 5.03,
       "pre_score": 34,
       "vetoes": [
        "risque de faillite (Altman Z 0.4 < 1.8)"
@@ -12290,7 +12640,7 @@
      {
       "ticker": "CVI",
       "name": "CVR Energy, Inc.",
-      "price": 28.61,
+      "price": 28.71,
       "pre_score": 34,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.7)"
@@ -12307,7 +12657,7 @@
      {
       "ticker": "AMZN",
       "name": "Amazon.com, Inc.",
-      "price": 259.14,
+      "price": 258.8,
       "pre_score": 30,
       "vetoes": [
        "cash libre négatif"
@@ -12330,7 +12680,7 @@
      {
       "ticker": "XYZ",
       "name": "Block, Inc. Class A",
-      "price": 78.29,
+      "price": 78.0,
       "pre_score": 30,
       "vetoes": [
        "bénéfices en chute (-85 % sur 1 an)"
@@ -12347,7 +12697,7 @@
      {
       "ticker": "VRSN",
       "name": "VeriSign, Inc.",
-      "price": 329.48,
+      "price": 327.68,
       "pre_score": 29,
       "vetoes": [
        "risque de faillite (Altman Z -4.3 < 1.8)"
@@ -12362,9 +12712,26 @@
       ]
      },
      {
+      "ticker": "APG",
+      "name": "APi Group Corporation",
+      "price": 45.7,
+      "pre_score": 29,
+      "vetoes": [
+       "entreprise en perte"
+      ],
+      "managers": [
+       {
+        "manager": "Third Point (Loeb)",
+        "report_date": "2026-09-30",
+        "pct": 4.2,
+        "change": "renforcé"
+       }
+      ]
+     },
+     {
       "ticker": "CCC",
       "name": "CCC Intelligent Solutions Holdings Inc",
-      "price": 7.71,
+      "price": 7.72,
       "pre_score": 29,
       "vetoes": [
        "risque de faillite (Altman Z 1.2 < 1.8)"
@@ -12381,7 +12748,7 @@
      {
       "ticker": "TDS",
       "name": "Telephone and Data Systems, Inc.",
-      "price": 34.44,
+      "price": 34.39,
       "pre_score": 29,
       "vetoes": [
        "cash libre négatif",
@@ -12399,7 +12766,7 @@
      {
       "ticker": "DVA",
       "name": "DaVita Inc.",
-      "price": 160.24,
+      "price": 159.99,
       "pre_score": 25,
       "vetoes": [
        "risque de faillite (Altman Z 1.7 < 1.8)"
@@ -12416,7 +12783,7 @@
      {
       "ticker": "AXTA",
       "name": "Axalta Coating Systems Ltd.",
-      "price": 38.54,
+      "price": 38.41,
       "pre_score": 24,
       "vetoes": [
        "bénéfices en chute (-27 % sur 1 an)"
@@ -12433,7 +12800,7 @@
      {
       "ticker": "MPLX",
       "name": "MPLX LP",
-      "price": 58.68,
+      "price": 58.64,
       "pre_score": 22,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)"
@@ -12450,7 +12817,7 @@
      {
       "ticker": "IFF",
       "name": "International Flavors & Fragrances Inc.",
-      "price": 81.53,
+      "price": 81.89,
       "pre_score": 22,
       "vetoes": [
        "risque de faillite (Altman Z 1.6 < 1.8)"
@@ -12465,26 +12832,9 @@
       ]
      },
      {
-      "ticker": "APG",
-      "name": "APi Group Corporation",
-      "price": 45.72,
-      "pre_score": 22,
-      "vetoes": [
-       "entreprise en perte"
-      ],
-      "managers": [
-       {
-        "manager": "Third Point (Loeb)",
-        "report_date": "2026-09-30",
-        "pct": 4.2,
-        "change": "renforcé"
-       }
-      ]
-     },
-     {
       "ticker": "PFGC",
       "name": "Performance Food Group Co",
-      "price": 110.6,
+      "price": 111.0,
       "pre_score": 22,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.6)"
@@ -12501,7 +12851,7 @@
      {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
-      "price": 99.61,
+      "price": 99.15,
       "pre_score": 21,
       "vetoes": [
        "cash libre négatif",
@@ -12520,7 +12870,7 @@
      {
       "ticker": "TDG",
       "name": "TransDigm Group Incorporated",
-      "price": 1264.09,
+      "price": 1268.02,
       "pre_score": 20,
       "vetoes": [
        "risque de faillite (Altman Z 1.7 < 1.8)"
@@ -12537,7 +12887,7 @@
      {
       "ticker": "LYV",
       "name": "Live Nation Entertainment, Inc.",
-      "price": 194.64,
+      "price": 194.8,
       "pre_score": 20,
       "vetoes": [
        "dette élevée (dette/fonds propres 26.1)",
@@ -12555,7 +12905,7 @@
      {
       "ticker": "QSR",
       "name": "Restaurant Brands International, Inc.",
-      "price": 79.39,
+      "price": 79.44,
       "pre_score": 20,
       "vetoes": [
        "dette élevée (dette/fonds propres 4.0)"
@@ -12572,7 +12922,7 @@
      {
       "ticker": "MOH",
       "name": "Molina Healthcare, Inc.",
-      "price": 210.76,
+      "price": 210.32,
       "pre_score": 20,
       "vetoes": [
        "entreprise en perte"
@@ -12589,7 +12939,7 @@
      {
       "ticker": "BLCO",
       "name": "Bausch + Lomb Corporation",
-      "price": 20.38,
+      "price": 20.32,
       "pre_score": 20,
       "vetoes": [
        "risque de faillite (Altman Z 1.0 < 1.8)",
@@ -12613,7 +12963,7 @@
      {
       "ticker": "PFE",
       "name": "Pfizer Inc.",
-      "price": 28.54,
+      "price": 28.55,
       "pre_score": 18,
       "vetoes": [
        "bénéfices en chute (-59 % sur 1 an)"
@@ -12630,7 +12980,7 @@
      {
       "ticker": "DAL",
       "name": "Delta Air Lines, Inc.",
-      "price": 80.73,
+      "price": 80.76,
       "pre_score": 18,
       "vetoes": [
        "risque de faillite (Altman Z 1.5 < 1.8)",
@@ -12648,7 +12998,7 @@
      {
       "ticker": "KR",
       "name": "Kroger Co.",
-      "price": 68.36,
+      "price": 68.42,
       "pre_score": 18,
       "vetoes": [
        "dette élevée (dette/fonds propres 4.5)"
@@ -12665,7 +13015,7 @@
      {
       "ticker": "KHC",
       "name": "Kraft Heinz Company",
-      "price": 25.05,
+      "price": 24.86,
       "pre_score": 18,
       "vetoes": [
        "risque de faillite (Altman Z 0.8 < 1.8)",
@@ -12689,7 +13039,7 @@
      {
       "ticker": "MOD",
       "name": "Modexus Solutions, Inc.",
-      "price": 252.09,
+      "price": 252.03,
       "pre_score": 18,
       "vetoes": [
        "cash libre négatif",
@@ -12708,7 +13058,7 @@
      {
       "ticker": "CPB",
       "name": "Campbell's Company",
-      "price": 22.33,
+      "price": 22.18,
       "pre_score": 17,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)",
@@ -12727,7 +13077,7 @@
      {
       "ticker": "LPX",
       "name": "Louisiana-Pacific Corporation",
-      "price": 76.65,
+      "price": 76.78,
       "pre_score": 15,
       "vetoes": [
        "bénéfices en chute (-69 % sur 1 an)"
@@ -12744,7 +13094,7 @@
      {
       "ticker": "GPC",
       "name": "Genuine Parts Company",
-      "price": 127.97,
+      "price": 126.51,
       "pre_score": 13,
       "vetoes": [
        "bénéfices en chute (-96 % sur 1 an)"
@@ -12761,7 +13111,7 @@
      {
       "ticker": "CZR",
       "name": "Caesars Entertainment, Inc.",
-      "price": 29.62,
+      "price": 29.68,
       "pre_score": 13,
       "vetoes": [
        "dette élevée (dette/fonds propres 7.6)",
@@ -12780,7 +13130,7 @@
      {
       "ticker": "MTZ",
       "name": "MasTec, Inc.",
-      "price": 178.56,
+      "price": 179.11,
       "pre_score": 12,
       "vetoes": [
        "volatilité journalière moyenne 6.1 % (trop nerveuse)"
@@ -12797,7 +13147,7 @@
      {
       "ticker": "ET",
       "name": "Energy Transfer LP",
-      "price": 19.05,
+      "price": 19.04,
       "pre_score": 11,
       "vetoes": [
        "dette élevée (dette/fonds propres 2.1)",
@@ -12815,7 +13165,7 @@
      {
       "ticker": "BSP",
       "name": "Bending Spoons S.p.A.",
-      "price": 41.88,
+      "price": 41.34,
       "pre_score": 11,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.9)",
@@ -12833,7 +13183,7 @@
      {
       "ticker": "PRM",
       "name": "Perimeter Group Inc.",
-      "price": 29.07,
+      "price": 29.32,
       "pre_score": 11,
       "vetoes": [
        "bénéfices en chute (-29 % sur 1 an)"
@@ -12850,7 +13200,7 @@
      {
       "ticker": "GSHD",
       "name": "Goosehead Insurance, Inc. Class A",
-      "price": 48.11,
+      "price": 48.12,
       "pre_score": 10,
       "vetoes": [
        "volatilité journalière moyenne 6.6 % (trop nerveuse)"
@@ -12867,7 +13217,7 @@
      {
       "ticker": "BA",
       "name": "Boeing Company",
-      "price": 162.66,
+      "price": 161.75,
       "pre_score": 9,
       "vetoes": [
        "dette élevée (dette/fonds propres 7.0)",
@@ -12885,7 +13235,7 @@
      {
       "ticker": "UBER",
       "name": "Uber Technologies, Inc.",
-      "price": 61.91,
+      "price": 61.23,
       "pre_score": 9,
       "vetoes": [
        "bénéfices en chute (-79 % sur 1 an)"
@@ -12902,7 +13252,7 @@
      {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
-      "price": 84.85,
+      "price": 84.62,
       "pre_score": 9,
       "vetoes": [
        "comptes fragiles (Piotroski 3/9)"
@@ -12919,7 +13269,7 @@
      {
       "ticker": "FLEX",
       "name": "Flex Ltd",
-      "price": 71.17,
+      "price": 71.45,
       "pre_score": 9,
       "vetoes": [
        "volatilité journalière moyenne 6.9 % (trop nerveuse)"
@@ -12936,7 +13286,7 @@
      {
       "ticker": "AUR",
       "name": "Aurora Innovation, Inc. Class A",
-      "price": 3.65,
+      "price": 3.62,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -12955,7 +13305,7 @@
      {
       "ticker": "RIOT",
       "name": "Riot Platforms, Inc.",
-      "price": 17.77,
+      "price": 17.59,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -12974,7 +13324,7 @@
      {
       "ticker": "AMR",
       "name": "Alpha Metallurgical Resources, Inc.",
-      "price": 137.34,
+      "price": 136.69,
       "pre_score": 9,
       "vetoes": [
        "cash libre négatif",
@@ -12993,7 +13343,7 @@
      {
       "ticker": "ARES",
       "name": "Ares Management Corporation Class A",
-      "price": 134.84,
+      "price": 133.94,
       "pre_score": 7,
       "vetoes": [
        "bénéfices en chute (-37 % sur 1 an)"
@@ -13010,7 +13360,7 @@
      {
       "ticker": "UNM",
       "name": "Unum Group",
-      "price": 76.66,
+      "price": 77.75,
       "pre_score": 7,
       "vetoes": [
        "bénéfices en chute (-73 % sur 1 an)"
@@ -13027,7 +13377,7 @@
      {
       "ticker": "SGI",
       "name": "Somnigroup International Inc.",
-      "price": 62.66,
+      "price": 63.06,
       "pre_score": 4,
       "vetoes": [
        "dette élevée (dette/fonds propres 1.6)"
@@ -13044,7 +13394,7 @@
      {
       "ticker": "WOLF",
       "name": "Wolfspeed Inc",
-      "price": 18.94,
+      "price": 18.68,
       "pre_score": 4,
       "vetoes": [
        "cash libre négatif",
@@ -13063,7 +13413,7 @@
      {
       "ticker": "HONA",
       "name": "Honeywell Aerospace Inc",
-      "price": 168.32,
+      "price": 167.79,
       "pre_score": 0,
       "vetoes": [
        "bénéfices en chute (-33 % sur 1 an)"
@@ -13080,7 +13430,7 @@
      {
       "ticker": "CRWV",
       "name": "CoreWeave, Inc. Class A",
-      "price": 47.17,
+      "price": 46.66,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -13099,7 +13449,7 @@
      {
       "ticker": "PS",
       "name": "Pershing Square Inc.",
-      "price": 34.95,
+      "price": 34.78,
       "pre_score": 0,
       "vetoes": [
        "entreprise en perte",
@@ -13117,7 +13467,7 @@
      {
       "ticker": "AAL",
       "name": "American Airlines Group Inc.",
-      "price": 11.78,
+      "price": 11.81,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -13136,7 +13486,7 @@
      {
       "ticker": "HUT",
       "name": "Hut 8 Corp.",
-      "price": 61.01,
+      "price": 60.02,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -13155,7 +13505,7 @@
      {
       "ticker": "IEP",
       "name": "Icahn Enterprises L.P.",
-      "price": 2.62,
+      "price": 2.67,
       "pre_score": 0,
       "vetoes": [
        "cash libre négatif",
@@ -13208,7 +13558,7 @@
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found",
   "Stocktwits": "'NoneType' object has no attribute 'get'"
  },
- "duration_s": 101.0,
+ "duration_s": 94.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -13225,12 +13575,12 @@
     "cw8_entry_eur": 701.87,
     "source": "publication 07/12 11:00 (règles v2, univers < 20 €)",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 18.08,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 18.03,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": 8.0,
+     "stock_pct": 7.6,
      "cw8_pct": -0.7,
-     "diff_pts": 8.7
+     "diff_pts": 8.3
     },
     "horizons": {
      "1m": {
@@ -13270,12 +13620,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 47.46,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 47.38,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": 11.2,
-     "cw8_pct": 0.0,
-     "diff_pts": 11.2
+     "stock_pct": 11.0,
+     "cw8_pct": -0.0,
+     "diff_pts": 11.0
     },
     "horizons": {
      "1m": {
@@ -13315,12 +13665,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 318.42,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 319.23,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": -2.9,
-     "cw8_pct": 0.0,
-     "diff_pts": -2.9
+     "stock_pct": -2.6,
+     "cw8_pct": -0.0,
+     "diff_pts": -2.6
     },
     "horizons": {
      "1m": {
@@ -13360,12 +13710,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Matériaux de base",
-    "now_price_eur": 245.05,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 244.9,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": -2.8,
-     "cw8_pct": 0.0,
-     "diff_pts": -2.8
+     "stock_pct": -2.9,
+     "cw8_pct": -0.0,
+     "diff_pts": -2.9
     },
     "horizons": {
      "1m": {
@@ -13405,11 +13755,11 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 87.02,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 87.06,
+    "cw8_now_eur": 696.92,
     "since": {
      "stock_pct": 4.7,
-     "cw8_pct": 0.0,
+     "cw8_pct": -0.0,
      "diff_pts": 4.7
     },
     "horizons": {
@@ -13450,11 +13800,11 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 334.59,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 334.7,
+    "cw8_now_eur": 696.92,
     "since": {
      "stock_pct": -3.3,
-     "cw8_pct": 0.0,
+     "cw8_pct": -0.0,
      "diff_pts": -3.3
     },
     "horizons": {
@@ -13497,12 +13847,12 @@
     "score": 86,
     "rank": 4,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 96.14,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 94.88,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": 2.5,
-     "cw8_pct": 0.5,
-     "diff_pts": 2.0
+     "stock_pct": 1.2,
+     "cw8_pct": 0.4,
+     "diff_pts": 0.8
     },
     "horizons": {
      "1m": {
@@ -13544,12 +13894,12 @@
     "score": 86,
     "rank": 5,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 59.2,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 59.33,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": -0.4,
-     "cw8_pct": 0.5,
-     "diff_pts": -0.9
+     "stock_pct": -0.2,
+     "cw8_pct": 0.4,
+     "diff_pts": -0.6
     },
     "horizons": {
      "1m": {
@@ -13591,12 +13941,12 @@
     "score": 90,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 77.2,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 76.77,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": 1.8,
+     "stock_pct": 1.3,
      "cw8_pct": 0.6,
-     "diff_pts": 1.2
+     "diff_pts": 0.7
     },
     "horizons": {
      "1m": {
@@ -13638,12 +13988,12 @@
     "score": 86,
     "rank": 5,
     "source": "radar",
-    "now_price_eur": 32.0,
-    "cw8_now_eur": 697.11,
+    "now_price_eur": 32.07,
+    "cw8_now_eur": 696.92,
     "since": {
-     "stock_pct": -0.7,
+     "stock_pct": -0.5,
      "cw8_pct": 0.1,
-     "diff_pts": -0.8
+     "diff_pts": -0.6
     },
     "horizons": {
      "1m": {
@@ -13675,7 +14025,7 @@
   "stats": {
    "n": 10,
    "n_compared": 10,
-   "avg_stock_pct": 1.8,
+   "avg_stock_pct": 1.6,
    "avg_cw8_pct": 0.1,
    "beat_cw8": 5,
    "beat_cw8_pct": 50,
@@ -13698,13 +14048,14 @@
     "beat_cw8_pct": null
    }
   },
-  "summary": "Bilan du radar : 10 actions suivies ; depuis l'entrée, moyenne +1,8 % contre +0,1 % pour le CW8 ; 5 sur 10 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "summary": "Bilan du radar : 10 actions suivies ; depuis l'entrée, moyenne +1,6 % contre +0,1 % pour le CW8 ; 5 sur 10 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
   "added_today": []
  },
  "briefing": {
-  "bilan_radar": "Bilan du radar : 10 actions suivies ; depuis l'entrée, moyenne +1,8 % contre +0,1 % pour le CW8 ; 5 sur 10 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "bilan_radar": "Bilan du radar : 10 actions suivies ; depuis l'entrée, moyenne +1,6 % contre +0,1 % pour le CW8 ; 5 sur 10 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "achats": "À acheter : VLO (22 % sous son plus haut), STNG (10 % sous son plus haut), SENEA (10 % sous son plus haut) · Attendre un repli : NUE sous 240,87 € (−1,6 %), DFIN sous 56,62 € (−4,6 %)",
   "comparatif": {
-   "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +1,05 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
+   "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +0,77 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
    "verdict_1m_from": "2027-01-07",
    "verdict_3m_from": "2027-03-07",
    "as_of_close": "2026-12-08",
@@ -13749,13 +14100,13 @@
    },
    "CW8": {
     "invested_eur": 1000.0,
-    "value_eur": 1001.05,
-    "gain_eur": 1.05,
+    "value_eur": 1000.77,
+    "gain_eur": 0.77,
     "gain_pct": 0.1,
     "fees_eur": 10.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": -8.95,
+    "net_gain_eur": -9.23,
     "net_gain_pct": -0.9,
     "n_sales": 0,
     "n_open": 10
@@ -13765,7 +14116,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-09T17:39:13+01:00",
+  "updated_at": "2026-12-09T18:13:46+01:00",
   "as_of_close": "2026-12-08",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -13822,13 +14173,13 @@
    },
    "CW8": {
     "invested_eur": 1000.0,
-    "value_eur": 1001.05,
-    "gain_eur": 1.05,
+    "value_eur": 1000.77,
+    "gain_eur": 0.77,
     "gain_pct": 0.1,
     "fees_eur": 10.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": -8.95,
+    "net_gain_eur": -9.23,
     "net_gain_pct": -0.9,
     "n_sales": 0,
     "n_open": 10
@@ -13863,7 +14214,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -13914,9 +14265,9 @@
     },
     "CW8": {
      "entry_eur": 701.87,
-     "now_eur": 697.11,
-     "value_eur": 99.32,
-     "gain_eur": -0.68,
+     "now_eur": 696.92,
+     "value_eur": 99.29,
+     "gain_eur": -0.71,
      "gain_pct": -0.7
     }
    },
@@ -13948,7 +14299,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14013,10 +14364,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 697.11,
-     "value_eur": 100.01,
-     "gain_eur": 0.01,
-     "gain_pct": 0.0
+     "now_eur": 696.92,
+     "value_eur": 99.98,
+     "gain_eur": -0.02,
+     "gain_pct": -0.0
     }
    },
    {
@@ -14047,7 +14398,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -14098,10 +14449,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 697.11,
-     "value_eur": 100.01,
-     "gain_eur": 0.01,
-     "gain_pct": 0.0
+     "now_eur": 696.92,
+     "value_eur": 99.98,
+     "gain_eur": -0.02,
+     "gain_pct": -0.0
     }
    },
    {
@@ -14132,7 +14483,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -14183,10 +14534,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 697.11,
-     "value_eur": 100.01,
-     "gain_eur": 0.01,
-     "gain_pct": 0.0
+     "now_eur": 696.92,
+     "value_eur": 99.98,
+     "gain_eur": -0.02,
+     "gain_pct": -0.0
     }
    },
    {
@@ -14217,7 +14568,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14268,10 +14619,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 697.11,
-     "value_eur": 100.01,
-     "gain_eur": 0.01,
-     "gain_pct": 0.0
+     "now_eur": 696.92,
+     "value_eur": 99.98,
+     "gain_eur": -0.02,
+     "gain_pct": -0.0
     }
    },
    {
@@ -14302,7 +14653,7 @@
       "altman": 4.16520298389415,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -14353,10 +14704,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 697.11,
-     "value_eur": 100.01,
-     "gain_eur": 0.01,
-     "gain_pct": 0.0
+     "now_eur": 696.92,
+     "value_eur": 99.98,
+     "gain_eur": -0.02,
+     "gain_pct": -0.0
     }
    },
    {
@@ -14387,7 +14738,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -14438,10 +14789,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 697.11,
-     "value_eur": 100.48,
-     "gain_eur": 0.48,
-     "gain_pct": 0.5
+     "now_eur": 696.92,
+     "value_eur": 100.45,
+     "gain_eur": 0.45,
+     "gain_pct": 0.4
     }
    },
    {
@@ -14472,7 +14823,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -14523,10 +14874,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 697.11,
-     "value_eur": 100.48,
-     "gain_eur": 0.48,
-     "gain_pct": 0.5
+     "now_eur": 696.92,
+     "value_eur": 100.45,
+     "gain_eur": 0.45,
+     "gain_pct": 0.4
     }
    },
    {
@@ -14557,7 +14908,7 @@
       "altman": 4.94,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-09T17:39:13+01:00"
+      "checked_at": "2026-12-09T18:13:46+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -14608,9 +14959,9 @@
     },
     "CW8": {
      "entry_eur": 692.67,
-     "now_eur": 697.11,
-     "value_eur": 100.64,
-     "gain_eur": 0.64,
+     "now_eur": 696.92,
+     "value_eur": 100.61,
+     "gain_eur": 0.61,
      "gain_pct": 0.6
     }
    },
@@ -14683,13 +15034,13 @@
     },
     "CW8": {
      "entry_eur": 696.53,
-     "now_eur": 697.11,
-     "value_eur": 100.08,
-     "gain_eur": 0.08,
+     "now_eur": 696.92,
+     "value_eur": 100.06,
+     "gain_eur": 0.06,
      "gain_pct": 0.1
     }
    }
   ],
-  "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +1,05 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+  "summary": "Test des règles de vente (papier) : A « +20 % fixe » +13,48 € brut (+3,48 € net) ; B « Ta règle +8 % » +13,48 € brut (−0,08 € net) ; C « Objectif adapté » +13,48 € brut (+3,48 € net) ; CW8 +0,77 € brut — sur 10 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
  }
 }
