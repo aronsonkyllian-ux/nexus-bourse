@@ -1,7 +1,7 @@
 {
  "title": "Test des règles de vente (papier)",
  "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
- "updated_at": "2026-12-11T08:24:29+01:00",
+ "updated_at": "2026-12-11T08:38:06+01:00",
  "as_of_close": "2026-12-10",
  "stake_eur_per_pick": 100.0,
  "rules": {
@@ -117,7 +117,7 @@
      "altman": 6.52747263993288,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -220,7 +220,7 @@
      "altman": 4.16,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -337,7 +337,7 @@
      "altman": 6.38,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -440,7 +440,7 @@
      "altman": 5.25,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -543,7 +543,7 @@
      "altman": 10.81,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -646,7 +646,7 @@
      "altman": 4.16520298389415,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -749,7 +749,7 @@
      "altman": 3.4331876124763,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 26,
@@ -852,7 +852,7 @@
      "altman": 4.67,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 24,
@@ -955,7 +955,7 @@
      "altman": 4.94,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -1049,7 +1049,7 @@
      "altman": 4.23,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-11T08:24:29+01:00"
+     "checked_at": "2026-12-11T08:38:06+01:00"
     }
    },
    "adapted_target_pct": 22,
