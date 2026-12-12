@@ -83,5 +83,22 @@
    "DFIN",
    "SENEA"
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "etfs": {
+   "CW8.PA": "buy"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "NUE",
+   "TNK",
+   "LPG",
+   "DFIN",
+   "SENEA"
+  ]
  }
 ]
