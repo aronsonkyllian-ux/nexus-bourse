@@ -138,7 +138,52 @@
    "score": 86,
    "rank": 5,
    "source": "radar"
+  },
+  {
+   "ticker": "PSX",
+   "name": "Phillips 66",
+   "yahoo_symbol": "PSX",
+   "currency": "USD",
+   "first_date": "2026-12-16",
+   "first_time": null,
+   "entry_price": 229.95,
+   "entry_price_eur": 213.97,
+   "cw8_entry_eur": 685.79,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 86,
+   "rank": 1,
+   "source": "radar"
+  },
+  {
+   "ticker": "G",
+   "name": "Genpact Limited",
+   "yahoo_symbol": "G",
+   "currency": "USD",
+   "first_date": "2026-12-16",
+   "first_time": null,
+   "entry_price": 41.73,
+   "entry_price_eur": 38.83,
+   "cw8_entry_eur": 685.79,
+   "sector_family": "Technologie",
+   "score": 82,
+   "rank": 3,
+   "source": "radar"
+  },
+  {
+   "ticker": "HAFNI",
+   "name": "Hafnia Limited",
+   "yahoo_symbol": "HAFNI",
+   "currency": "NOK",
+   "first_date": "2026-12-16",
+   "first_time": null,
+   "entry_price": 88.45,
+   "entry_price_eur": 8.14,
+   "cw8_entry_eur": 685.79,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 81,
+   "rank": 4,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-14T08:18:57+01:00"
+ "updated_at": "2026-12-16T08:19:53+01:00"
 }
