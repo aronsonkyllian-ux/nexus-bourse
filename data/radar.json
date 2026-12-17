@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-17T08:35:24+01:00",
+ "updated_at": "2026-12-17T08:39:49+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -14,7 +14,7 @@
    "last": 23.77,
    "chg5d": 14.7
   },
-  "eurusd": 1.0678,
+  "eurusd": 1.068,
   "fng_crypto": {
    "value": 8,
    "label": "Extreme Fear"
@@ -262,9 +262,9 @@
      "date": "2026-12-15T13:00:30+00:00"
     },
     {
-     "title": "UBS MSCI WORLD SOCIALLY RESPONSIBLE UCITS ETF (LU) DIS - USD - Zonebourse",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDZ0ejFGaG0xUTZTekkzZkg1VVhCWk9kZEZ0OS1WSG9ZN0xIbm9ldFY1SVVjNEtucTg2VnU2ZF9qcWZJTnV1RUs3amVBd0pmcS1wUWlCS1FkMGxTTm9PVExLby0zdjdXUnc3Sk8yWWxrNVp5c2pqNU15TS02emxRR1ZOQnhTZ1lHSUh1aHU4VDVER0U?oc=5",
-     "date": "2026-12-16T18:15:40+00:00"
+     "title": "XTRACKERS MSCI WORLD INFORMATION TECHNOLOGY UCITS ETF 1D - USD - Zonebourse",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGtXcS13NUxNekVHWjBBQkRaZXRsTExQeW5wS0xldWNrUHpQc1ZCWmdPd0tIYzdmYUxBaU5uLUpfaXE3SWdtTnBOZXB6eUNfc3Q0SnRxd1NUV0NOakRIRXpNYXY4ejZlRW9iczBXZVB4NURNTWdVTy1aLVIzelkxX01Kd3gyZ2l3aUtvVVg5WTZCRW1y?oc=5",
+     "date": "2026-12-16T21:47:13+00:00"
     },
     {
      "title": "Avis PER Bourse Direct : vaut-il le coup face aux meilleurs PER ? - avenue des investisseurs",
@@ -300,9 +300,9 @@
       "source": "Google News"
      },
      {
-      "title": "UBS MSCI WORLD SOCIALLY RESPONSIBLE UCITS ETF (LU) DIS - USD - Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDZ0ejFGaG0xUTZTekkzZkg1VVhCWk9kZEZ0OS1WSG9ZN0xIbm9ldFY1SVVjNEtucTg2VnU2ZF9qcWZJTnV1RUs3amVBd0pmcS1wUWlCS1FkMGxTTm9PVExLby0zdjdXUnc3Sk8yWWxrNVp5c2pqNU15TS02emxRR1ZOQnhTZ1lHSUh1aHU4VDVER0U?oc=5",
-      "date": "2026-12-16T18:15:40+00:00",
+      "title": "XTRACKERS MSCI WORLD INFORMATION TECHNOLOGY UCITS ETF 1D - USD - Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGtXcS13NUxNekVHWjBBQkRaZXRsTExQeW5wS0xldWNrUHpQc1ZCWmdPd0tIYzdmYUxBaU5uLUpfaXE3SWdtTnBOZXB6eUNfc3Q0SnRxd1NUV0NOakRIRXpNYXY4ejZlRW9iczBXZVB4NURNTWdVTy1aLVIzelkxX01Kd3gyZ2l3aUtvVVg5WTZCRW1y?oc=5",
+      "date": "2026-12-16T21:47:13+00:00",
       "source": "Google News"
      },
      {
@@ -385,7 +385,7 @@
  },
  "crypto": {
   "available": true,
-  "updated_at": "2026-12-17T07:34:22.959589+00:00",
+  "updated_at": "2026-12-17T07:38:47.845812+00:00",
   "age_h": 0.0,
   "stale": false,
   "items": [
@@ -397,11 +397,11 @@
     "summary": "ETH a bien baissé, mais pas encore de stabilisation.",
     "coin": null,
     "reasons": [
-     "ETH 1407.99 USDT (≈ 1317.19 EUR) : -7.8 % sur 7 j, -22.6 % sur 30 j, -49.9 % sous le plus haut 90 j (2807.67), -71.6 % sous son record de 4957.98",
+     "ETH 1408.50 USDT (≈ 1316.43 EUR) : -7.8 % sur 7 j, -22.6 % sur 30 j, -49.8 % sous le plus haut 90 j (2807.67), -71.6 % sous son record de 4957.98",
      "Stabilisation ETH : 5/5 critères (✅ pas de nouveau plus bas 30 j depuis ≥ 5 j; ✅ volatilité qui se calme (7 j/30 j = 0.54 ≤ 0.8); ✅ plus bas plus haut (bas 7 j 1309.59 > bas 7 j précédents 1243); ✅ prix au-dessus de l'EMA20 4h (1397.46); ✅ variation 7 j contenue (|-7.8 %| ≤ 8 %))",
      "Fear & Greed 8 (« Extreme Fear »), il y a 7 j : 5, plus bas 30 j : 5",
      "ETF ETH US : -12.0 M$ le 16 Dec 2026, -28.4 M$ sur 5 jours de bourse",
-     "Funding ETH moy. 3 j 0.0015 % / 8 h ; OI contrats +2.6 % sur 7 j ; ratio comptes long/short 2.63"
+     "Funding ETH moy. 3 j 0.0015 % / 8 h ; OI contrats +2.8 % sur 7 j ; ratio comptes long/short 2.63"
     ]
    },
    {
@@ -412,40 +412,39 @@
     "summary": "Marché en chute : ne pas lancer le bot maintenant. Crypto prévue le moment venu : PEPE-USDT.",
     "coin": "PEPE-USDT",
     "reasons": [
-     "Régime marché (BTC) : chute — BTC 45242 USDT, -10.6 % sur 7 j, -29.8 % sur 30 j, -48.2 % sous le plus haut 90 j ; stabilisation 4/5",
-     "Dominance BTC 53.4 %, capitalisation totale -1.4 % sur 24 h",
+     "Régime marché (BTC) : chute — BTC 45248 USDT, -10.5 % sur 7 j, -29.8 % sur 30 j, -48.2 % sous le plus haut 90 j ; stabilisation 4/5",
+     "Dominance BTC 53.4 %, capitalisation totale -1.5 % sur 24 h",
      "ETF BTC US : -281.6 M$ le 16 Dec 2026, -1059.4 M$ sur 5 jours de bourse",
      "Liquidations BTC sur OKX (100 derniers ordres, 2.7 h) : longs 0.0 M$, shorts 0.4 M$",
-     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, HYPE-USDT, SUI-USDT, ADA-USDT, LINK-USDT, BCH-USDT, XRP-USDT, XLM-USDT, OKB-USDT, BNB-USDT, LTC-USDT, DOGE-USDT, SOL-USDT, ETH-USDT) ; rapport du 17/12 08:33"
+     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, HYPE-USDT, SUI-USDT, ADA-USDT, LINK-USDT, BCH-USDT, XRP-USDT, XLM-USDT, OKB-USDT, BNB-USDT, LTC-USDT, DOGE-USDT, SOL-USDT, ETH-USDT) ; rapport du 17/12 08:38"
     ]
    }
   ],
   "market": {
-   "btc": 45242.1,
-   "eth": 1407.99,
+   "btc": 45247.7,
+   "eth": 1408.5,
    "fng": 8,
    "regime": "chute"
   },
-  "eth_eur": 1317.19,
+  "eth_eur": 1318.13,
   "vetoes": [
-   "V1 régime de marché = chute (BTC) : variation 7 j -10.6 % (≤ -10 %)",
+   "V1 régime de marché = chute (BTC) : variation 7 j -10.5 % (≤ -10 %)",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK »",
    "V3 hack ≥ 100 M$ : « North Korean hackers stole a record $7.4B in cryptocurrency in 2026 - TechCrunch »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK - Decrypt »",
-   "V3 hack ≥ 100 M$ : « CertiK Puts 2026 Crypto Hack Losses at $9.62 Billion, Two-Thirds From the Binance Hack - unchainedcrypto.com »",
    "V3 hack ≥ 100 M$ : « Crypto Theft Hit a Record $9.6 Billion in 2026. Is Your Crypto Any Safer After a Record Year of Cryptocurrency »",
+   "V3 hack ≥ 100 M$ : « CertiK Puts 2026 Crypto Hack Losses at $9.62 Billion, Two-Thirds From the Binance Hack - unchainedcrypto.com »",
    "V3 hack ≥ 100 M$ : « CertiK Reports $9.6 Billion in Crypto Hack Losses for 2026, a 149% Increase as Security Risks Escalate - Teked »",
    "V3 hack ≥ 100 M$ : « Crypto Hacks Hit Record Near $9 Billion in AI Threat, TRM Says - Claims Journal »",
-   "V3 hack ≥ 100 M$ : « Crypto Hackers Stole $9 Billion in 2026. The Smaller Attacks Reveal an Even Bigger Threat - Inc.com »",
    "V3 hack ≥ 100 M$ : « North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance - TradingView »",
+   "V3 hack ≥ 100 M$ : « Crypto Hackers Stole $9 Billion in 2026. The Smaller Attacks Reveal an Even Bigger Threat - Inc.com »",
+   "V3 hack ≥ 100 M$ : « Crypto Hacks Jump 210% to Reach Record $9 Billion - PYMNTS.com »",
    "V3 hack ≥ 100 M$ : « CertiK Counts $9.6B in 2026 Crypto Hacks, 66% Binance - shattered.io »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9.6 Billion in 2026, Led by Binance Heist: Certik - Bitcoin News »",
-   "V3 hack ≥ 100 M$ : « Crypto Hacks Jump 210% to Reach Record $9 Billion - PYMNTS.com »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9 Billion in 2026, North Korea Linked to 83% - CCN.com »",
-   "V3 hack ≥ 100 M$ : « Crypto Hack Losses Near $9B in 2026, Up 210%: TRM Labs - FinanceFeeds »",
    "V3 hack ≥ 100 M$ : « Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit - Cry »",
+   "V3 hack ≥ 100 M$ : « Crypto Hack Losses Near $9B in 2026, Up 210%: TRM Labs - FinanceFeeds »",
    "V3 hack ≥ 100 M$ : « Crypto hack losses reach a record of nearly $9 billion in 2026, with North Korea behind 83% - PrimeXBT »",
-   "V3 hack ≥ 100 M$ : « CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft - CryptoRank »",
    "V3 hack ≥ 100 M$ : « Police recover over $200 million in stolen Nvidia chips in California - Cryptopolitan »",
    "V3 hack ≥ 100 M$ : « North Korea Took 83% of 2026 Crypto Hack Losses: $7.41B - FinanceFeeds »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9.6 Billion in 2026, Up 149% From Year Earlier - bloomingbit »",
@@ -453,9 +452,10 @@
    "V3 hack ≥ 100 M$ : « North Korea took 83% of crypto stolen in 2026 as hacks near $9 billion - MLQ.ai »",
    "V3 hack ≥ 100 M$ : « Binance Hack Drives Record $9.62B in Losses, CertiK Says - The Defiant »",
    "V3 hack ≥ 100 M$ : « Crypto Hacks Hit Record $9.6B in 2026, CertiK Finds - CoinMarketCap »",
+   "V3 hack ≥ 100 M$ : « CertiK Counts Record $9.6B in 2026 Crypto Hack Losses, Two-Thirds From Binance Theft - CryptoPotato »",
    "V3 hack ≥ 100 M$ : « Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK - TradingView »",
-   "V3 hack ≥ 100 M$ : « How $1.5 billion in stolen crypto from Binance hack was laundered across 16 chains, Henri Arslanian asks - Tra »",
    "V3 hack ≥ 100 M$ : « California police recover over $200 million in stolen Nvidia chips, arrest two suspects - Crypto Briefing »",
+   "V3 hack ≥ 100 M$ : « How $1.5 billion in stolen crypto from Binance hack was laundered across 16 chains, Henri Arslanian asks - Tra »",
    "V3 hack ≥ 100 M$ : « Historic Crypto Security Crisis as Hackers Steal Nearly $9 Billion in 2026 - Kriptofoni »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Reach Nearly $9 Billion Through Dec. 15 - www.tokenpost.com »",
    "V3 hack ≥ 100 M$ : « Crypto theft surges 210% in 2026 as hackers steal nearly $9B – Report - AMBCrypto »",
@@ -517,7 +517,7 @@
     "sector_family": "Matériaux de base",
     "price": 243.66,
     "currency": "USD",
-    "price_eur": 228.19,
+    "price_eur": 228.15,
     "market_cap_musd": 54810.0,
     "pe": 15.5,
     "target_upside_pct": 27.0,
@@ -761,7 +761,7 @@
      "vol_pct": 34.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 266.98,
+     "price_eur": 266.94,
      "price_local": 285.08
     },
     "spark": [
@@ -799,7 +799,7 @@
      "entry_eur": 240.87,
      "entry_gap_pct": 6.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 257.2
+     "entry_local": 257.24
     },
     "isin": "US6703461052",
     "pros": {
@@ -918,7 +918,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 45.86,
     "currency": "USD",
-    "price_eur": 42.95,
+    "price_eur": 42.94,
     "market_cap_musd": 1970.0,
     "pe": 4.1,
     "target_upside_pct": 22.0,
@@ -1155,7 +1155,7 @@
      "vol_pct": 44.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 52.4,
+     "price_eur": 52.39,
      "price_local": 55.95
     },
     "spark": [
@@ -1193,7 +1193,7 @@
      "entry_eur": 47.31,
      "entry_gap_pct": 11.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 50.52
+     "entry_local": 50.53
     },
     "isin": "MHY2106R1100",
     "pros": {
@@ -1312,7 +1312,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 84.56,
     "currency": "USD",
-    "price_eur": 79.19,
+    "price_eur": 79.18,
     "market_cap_musd": 2935.0,
     "pe": 4.2,
     "target_upside_pct": 31.0,
@@ -1523,7 +1523,7 @@
      "vol_pct": 42.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 95.82,
+     "price_eur": 95.81,
      "price_local": 102.32
     },
     "spark": [
@@ -1561,7 +1561,7 @@
      "entry_eur": 87.96,
      "entry_gap_pct": 11.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 93.92
+     "entry_local": 93.94
     },
     "isin": "BMG8726X1065",
     "pros": {
@@ -1649,7 +1649,7 @@
     "sector_family": "Technologie",
     "price": 58.39,
     "currency": "USD",
-    "price_eur": 54.68,
+    "price_eur": 54.67,
     "market_cap_musd": 1422.0,
     "pe": 15.4,
     "target_upside_pct": 24.0,
@@ -1853,14 +1853,14 @@
     "altman": 4.67,
     "news": [
      {
-      "title": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUhkR2RveVhlcjY5TFBzTC1XVFUxZ2ZHb0d3X1JxcUswTW5nY09tMHo5RzhraUxfVTBoZkxmYUU5SFVvQ0ZCRnZ3TkpsRExYbFJ2eFl1Y05scEJnakxOX2dCeXphdC1RTF84YkFTVnNaYUp5MUw4MExNS3RKNk9ISDhPb2pQNFhYWVU3bEhPS0ljT2V2T0VXWFo2ZVVOaUc2SkRCM1ZMV2I?oc=5",
-      "date": "2026-12-12T10:13:10+00:00"
-     },
-     {
       "title": "Donnelley Financial Solutions, Inc. (DFIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TZGlIa1FiQl8xSGVqbGx5dS1UUnJ2MmpzVE9uNHVOc0FxNDljTmpXN21TbW84emc3ZDRXUnFGYS1YSjNIUkV4dzB3WENmeGFrU1E?oc=5",
       "date": "2026-12-12T15:21:44+00:00"
+     },
+     {
+      "title": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUhkR2RveVhlcjY5TFBzTC1XVFUxZ2ZHb0d3X1JxcUswTW5nY09tMHo5RzhraUxfVTBoZkxmYUU5SFVvQ0ZCRnZ3TkpsRExYbFJ2eFl1Y05scEJnakxOX2dCeXphdC1RTF84YkFTVnNaYUp5MUw4MExNS3RKNk9ISDhPb2pQNFhYWVU3bEhPS0ljT2V2T0VXWFo2ZVVOaUc2SkRCM1ZMV2I?oc=5",
+      "date": "2026-12-12T10:13:10+00:00"
      },
      {
       "title": "The Zacks Analyst Blog Highlights Donnelley, Tactile and EVERTEC - The Globe and Mail",
@@ -1886,7 +1886,7 @@
      "vol_pct": 48.0,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 67.8,
+     "price_eur": 67.79,
      "price_local": 72.4
     },
     "spark": [
@@ -1924,7 +1924,7 @@
      "entry_eur": 57.97,
      "entry_gap_pct": 6.8,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 61.9
+     "entry_local": 61.91
     },
     "isin": "US25787G1004",
     "pros": {
@@ -1942,15 +1942,15 @@
      ],
      "news": [
       {
-       "title": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run - Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUhkR2RveVhlcjY5TFBzTC1XVFUxZ2ZHb0d3X1JxcUswTW5nY09tMHo5RzhraUxfVTBoZkxmYUU5SFVvQ0ZCRnZ3TkpsRExYbFJ2eFl1Y05scEJnakxOX2dCeXphdC1RTF84YkFTVnNaYUp5MUw4MExNS3RKNk9ISDhPb2pQNFhYWVU3bEhPS0ljT2V2T0VXWFo2ZVVOaUc2SkRCM1ZMV2I?oc=5",
-       "date": "2026-12-12T10:13:10+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Donnelley Financial Solutions, Inc. (DFIN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TZGlIa1FiQl8xSGVqbGx5dS1UUnJ2MmpzVE9uNHVOc0FxNDljTmpXN21TbW84emc3ZDRXUnFGYS1YSjNIUkV4dzB3WENmeGFrU1E?oc=5",
        "date": "2026-12-12T15:21:44+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Donnelley Financial Solutions (DFIN) Stock Looks Fairly Priced Despite Its 40% Run - Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUhkR2RveVhlcjY5TFBzTC1XVFUxZ2ZHb0d3X1JxcUswTW5nY09tMHo5RzhraUxfVTBoZkxmYUU5SFVvQ0ZCRnZ3TkpsRExYbFJ2eFl1Y05scEJnakxOX2dCeXphdC1RTF84YkFTVnNaYUp5MUw4MExNS3RKNk9ISDhPb2pQNFhYWVU3bEhPS0ljT2V2T0VXWFo2ZVVOaUc2SkRCM1ZMV2I?oc=5",
+       "date": "2026-12-12T10:13:10+00:00",
        "source": "Google News"
       },
       {
@@ -2380,7 +2380,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 234.98,
     "currency": "USD",
-    "price_eur": 220.06,
+    "price_eur": 220.02,
     "market_cap_musd": 91659.0,
     "pe": 7.5,
     "target_upside_pct": 22.0,
@@ -2599,14 +2599,14 @@
       "date": "2026-12-15T07:20:42+00:00"
      },
      {
-      "title": "Wells Fargo Reaffirms Their Buy Rating on Phillips 66 (PSX) - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMGZ2N29kMS1xUDVLTTdYQXpUNnNfRDMtaDd4X1k3cEs2MC1vXzktZWdfblZUTGhaNUZ5aERpNEtlRHQ5eTlVN3pSdHlzMFF2eWJYa2ltVGw5dFc4eWFHU3lsa3NIZlVCejJod2ppOXg2RXZESi1fM0JlMDFYeHVzZTB6ZzBfNWV6X0hTbDdJMXljUkxveEhXZ3FnNmtwT09KZ1hmbEVvOU9jcnV5NGl2NE5GTk9rVElkS3dfRFBuSWVjREdub1BfS2RweEd2T0VfbGZ5cEtFS2hpcjA?oc=5",
-      "date": "2026-12-12T16:13:18+00:00"
+      "title": "Phillips 66 raises 2027 capital budget to $3.6B, including $685M for Western Gateway Pipeline - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGZyaXI3Uk5YMk81RV9OWWphajdNWERJbElRczN4dHRJbW1oSVR4UXZTSGQ1bnZWOGEzX1ZzdE5LNWZGekpQLUd4TEVrcHJ5UkFfd2NwaGxjVXF3bGZLWi1SVkdqQm11aTVaQW1HbFJyZHFvWENDOWJFdE1OWXltT1JFMEl3dDJqQkphZkQ0NS1HSUpMQmpkVlFPamhDMlo2SV9xSUtMd2pheFJheGlkcjE4bm91dXdJRFdmaXlSaUd5NnEyWmJV?oc=5",
+      "date": "2026-12-14T12:21:12+00:00"
      },
      {
-      "title": "Brokers Suggest Investing in Phillips 66 (PSX): Read This Before Placing a Bet - NewsBreak: Local News & Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNHp3SEZzcTdQVGtlZE5hWkNuUXp1X2VsaVNpUFZVMy1TX0xqYTNjb3VlM2xJeV9jUDhKU3J5cXN0YU1jS2RjTmoxZW5oWEVLRXlPUEVabWZPQ2psZWVnQ09LVnRxUHRMOHRiNGlMdjB5THJNZlc0RjNUS0FGcHI3bVMwd2YwMHVUa1JtQjR0TzVuT2xyTEFIX0lnbE9ZQ09GV2Z0WWdkUmVNR3otYm5Hb1pRVnBfdmx2T0NIRTBMWDN5bkZRcDlXWi1yU1liWDZtWXhScW1uS25YbHp1OFhZYVhqeG0wdw?oc=5",
-      "date": "2026-12-10T15:02:15+00:00"
+      "title": "Phillips 66 (PSX) Stock Is Down 5.0% Today: Oil Prices Sink on Iran Hopes - GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZHgyS2pJcE1LVzllaElPS0xIdFl5a3BTVVpfbDc1TmU5Y0c5WmdIX1NZY2drcDBpSktjSnZ1R2JkUmNQWEpmbnpxbmxkMUZNb1NlSklweDFJTHBTYkgzSkZLQUxGRHZIbk1yczNySUFTQ0NUTFRVZHB4bGdvejhIeHhpazhtaHg2WEFSOHFKRDhZV1c0TUtSY0o2aVlkUnlDSldsS2o5UE5kRHc?oc=5",
+      "date": "2026-12-11T16:36:00+00:00"
      }
     ],
     "reddit": null,
@@ -2617,7 +2617,7 @@
      "vol_pct": 34.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 257.47,
+     "price_eur": 257.42,
      "price_local": 274.93
     },
     "spark": [
@@ -2655,7 +2655,7 @@
      "entry_eur": 248.24,
      "entry_gap_pct": 13.7,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 265.07
+     "entry_local": 265.12
     },
     "isin": "US7185461040"
    },
@@ -2669,7 +2669,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 20.5,
     "currency": "USD",
-    "price_eur": 19.2,
+    "price_eur": 19.19,
     "market_cap_musd": 3652.0,
     "pe": 4.7,
     "target_upside_pct": 36.0,
@@ -2906,7 +2906,7 @@
      "vol_pct": 43.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 23.42,
+     "price_eur": 23.41,
      "price_local": 25.01
     },
     "spark": [
@@ -2944,7 +2944,7 @@
      "entry_eur": 21.55,
      "entry_gap_pct": 13.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 23.01
+     "entry_local": 23.02
     },
     "isin": "MHY2065G1219"
    },
@@ -2958,7 +2958,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 123.54,
     "currency": "USD",
-    "price_eur": 115.7,
+    "price_eur": 115.67,
     "market_cap_musd": 146066.0,
     "pe": 13.0,
     "target_upside_pct": 26.0,
@@ -3162,24 +3162,24 @@
     "altman": 3.37,
     "news": [
      {
-      "title": "ConocoPhillips (COP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zaVdLRWllcXZjMXBtU29ETDFTMUlmc0huQW96OFpCbmVTOWlYZHVCS3ZyaEtXOXd4U1E4dnRVal9YeFlZTWV6TEdMZXgzS3I2?oc=5",
-      "date": "2026-12-15T04:38:48+00:00"
-     },
-     {
       "title": "ConocoPhillips (COP) Stock Price and Data - Business Insider",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhUlNqRloxNW43Y1pWM3pwV0ZWMjZ2OFlSRDdGejFNUWVvT0phZzNCelFiNV9SS2cxREREcnVLYTJTTUhfMFRhR1BNckJNM3RhbjhfMmo5UVl4eF91UFBGRlZCekR2WVk?oc=5",
       "date": "2026-12-11T14:52:22+00:00"
      },
      {
-      "title": "TD Cowen initiates ConocoPhillips stock with Buy rating, $163 target - Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVVQdGhxWk8zMy1TVUhBYjd1VjloaFpJdG5tZTBIQTUzTld0WjJfYXAzWmdCN2dmUHpXMWlweDBzYl95b1ZIRzJ0Sk5sQzlNX1dYS3YzRC0zSVA0NUpXQ0VranlkWmY0UmF0RDhOaHlUdmpZamc5S1NhZUtkNEtMZ0h4VEg3c1ZUNmJXc3lzbjBGWXpOZUJqZEtwamJrMUt3cW1FQmhSQUVwQUM2U2o1cXVjZGx2X01PTWVzcmMzV2R0aVJm?oc=5",
-      "date": "2026-12-10T10:27:22+00:00"
+      "title": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWkJMeE5VZ1VmZEp5aWRzS04wX0UzdzdxRHBSbW96cUxXSlFjcF9RcmFJQmM1SVVVZW90LUYyRU9XLXBiakc2Z2FJdUZEcWF4cE5SN3BpYnBpcHBiSC0wT0d2OGY5RThfZHhFYnRiS0dublFQb2tqWTd0cGhJSkk5NHBWelZTXzBMeVdpaGpRd010MEN1N1dXcG0xRjJPQWIxNE5IeQ?oc=5",
+      "date": "2026-12-11T22:00:02+00:00"
      },
      {
       "title": "ConocoPhillips: Buy The Dip (NYSE:COP) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OT0RTWDJsMFBTYm9DTEJPMUJFYkFUbk5TY2V2aDFBd0xoX3dWY1FhblpCVDNCQTVveGhnR3VOaFNVbmZDX1FCVlpyYVZnZXVYOUQ4UkotSjVFdUIzWC1za2p0VDhaNU5kVHFJb0pEenNjWThuQXc?oc=5",
       "date": "2026-12-15T13:27:29+00:00"
+     },
+     {
+      "title": "TD Cowen initiates ConocoPhillips stock with Buy rating, $163 target - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeVVQdGhxWk8zMy1TVUhBYjd1VjloaFpJdG5tZTBIQTUzTld0WjJfYXAzWmdCN2dmUHpXMWlweDBzYl95b1ZIRzJ0Sk5sQzlNX1dYS3YzRC0zSVA0NUpXQ0VranlkWmY0UmF0RDhOaHlUdmpZamc5S1NhZUtkNEtMZ0h4VEg3c1ZUNmJXc3lzbjBGWXpOZUJqZEtwamJrMUt3cW1FQmhSQUVwQUM2U2o1cXVjZGx2X01PTWVzcmMzV2R0aVJm?oc=5",
+      "date": "2026-12-10T10:27:22+00:00"
      },
      {
       "title": "THE INHERITANCE: New ConocoPhillips CEO Inherits $7 Billion Cash Flow Pledge Riding on Alaska Oil Project - EnergyNow.com",
@@ -3195,7 +3195,7 @@
      "vol_pct": 32.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 134.21,
+     "price_eur": 134.18,
      "price_local": 143.31
     },
     "spark": [
@@ -3233,7 +3233,7 @@
      "entry_eur": 130.85,
      "entry_gap_pct": 14.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 139.72
+     "entry_local": 139.75
     },
     "isin": "US20825C1045"
    },
@@ -3247,7 +3247,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 333.48,
     "currency": "USD",
-    "price_eur": 312.31,
+    "price_eur": 312.25,
     "market_cap_musd": 93002.0,
     "pe": 7.5,
     "target_upside_pct": 22.0,
@@ -3484,7 +3484,7 @@
      "vol_pct": 40.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 374.77,
+     "price_eur": 374.7,
      "price_local": 400.18
     },
     "spark": [
@@ -3522,7 +3522,7 @@
      "entry_eur": 357.97,
      "entry_gap_pct": 15.5,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 382.24
+     "entry_local": 382.31
     },
     "isin": "US91913Y1001"
    },
@@ -3536,7 +3536,7 @@
     "sector_family": "Technologie",
     "price": 41.65,
     "currency": "USD",
-    "price_eur": 39.01,
+    "price_eur": 39.0,
     "market_cap_musd": 6965.0,
     "pe": 12.2,
     "target_upside_pct": 16.0,
@@ -3773,7 +3773,7 @@
      "vol_pct": 38.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 46.42,
+     "price_eur": 46.41,
      "price_local": 49.56
     },
     "spark": [
@@ -3811,7 +3811,7 @@
      "entry_eur": 39.22,
      "entry_gap_pct": 1.3,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 41.87
+     "entry_local": 41.88
     },
     "isin": "BMG3922B1072"
    },
@@ -3825,7 +3825,7 @@
     "sector_family": "Finance",
     "price": 26.0,
     "currency": "USD",
-    "price_eur": 24.35,
+    "price_eur": 24.34,
     "market_cap_musd": 3048.0,
     "pe": 5.9,
     "target_upside_pct": 21.0,
@@ -4062,7 +4062,7 @@
      "vol_pct": 38.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 28.98,
+     "price_eur": 28.96,
      "price_local": 30.94
     },
     "spark": [
@@ -4100,7 +4100,7 @@
      "entry_eur": 24.63,
      "entry_gap_pct": 1.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 26.3
+     "entry_local": 26.31
     },
     "isin": "US8313491057"
    },
@@ -4114,7 +4114,7 @@
     "sector_family": "Finance",
     "price": 97.37,
     "currency": "USD",
-    "price_eur": 91.19,
+    "price_eur": 91.17,
     "market_cap_musd": 2032.0,
     "pe": 6.2,
     "target_upside_pct": 32.0,
@@ -4351,7 +4351,7 @@
      "vol_pct": 41.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 110.34,
+     "price_eur": 110.32,
      "price_local": 117.82
     },
     "spark": [
@@ -4389,7 +4389,7 @@
      "entry_eur": 97.93,
      "entry_gap_pct": 8.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 104.57
+     "entry_local": 104.59
     },
     "isin": "US2925541029"
    },
@@ -4403,7 +4403,7 @@
     "sector_family": "Finance",
     "price": 43.63,
     "currency": "USD",
-    "price_eur": 40.86,
+    "price_eur": 40.85,
     "market_cap_musd": 1207.0,
     "pe": 5.5,
     "target_upside_pct": 17.0,
@@ -4640,7 +4640,7 @@
      "vol_pct": 35.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 48.21,
+     "price_eur": 48.2,
      "price_local": 51.48
     },
     "spark": [
@@ -4678,7 +4678,7 @@
      "entry_eur": 42.69,
      "entry_gap_pct": 5.3,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 45.58
+     "entry_local": 45.6
     },
     "isin": "US91359V1070"
    },
@@ -4692,7 +4692,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 376.8,
     "currency": "NOK",
-    "price_eur": 34.85,
+    "price_eur": 34.84,
     "market_cap_musd": 10823.0,
     "pe": 16.1,
     "target_upside_pct": -90.0,
@@ -4919,7 +4919,7 @@
      "vol_pct": 35.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 41.12,
+     "price_eur": 41.11,
      "price_local": 444.62
     },
     "spark": [
@@ -4970,7 +4970,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 89.15,
     "currency": "NOK",
-    "price_eur": 8.25,
+    "price_eur": 8.24,
     "market_cap_musd": 4601.0,
     "pe": 6.4,
     "target_upside_pct": -88.0,
@@ -5181,7 +5181,7 @@
      "vol_pct": 37.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 9.82,
+     "price_eur": 9.81,
      "price_local": 106.09
     },
     "spark": [
@@ -5756,7 +5756,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 340.47,
     "currency": "USD",
-    "price_eur": 318.85,
+    "price_eur": 318.79,
     "market_cap_musd": 92704.0,
     "pe": 6.7,
     "target_upside_pct": 28.0,
@@ -5993,7 +5993,7 @@
      "vol_pct": 39.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 382.62,
+     "price_eur": 382.55,
      "price_local": 408.56
     },
     "spark": [
@@ -6031,7 +6031,7 @@
      "entry_eur": 385.77,
      "entry_gap_pct": 21.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 411.93
+     "entry_local": 412.01
     },
     "isin": "US56585A1025"
    },
@@ -6045,7 +6045,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 43.22,
     "currency": "USD",
-    "price_eur": 40.48,
+    "price_eur": 40.47,
     "market_cap_musd": 9622.0,
     "pe": 4.6,
     "target_upside_pct": 26.0,
@@ -6282,7 +6282,7 @@
      "vol_pct": 48.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 50.2,
+     "price_eur": 50.18,
      "price_local": 53.59
     },
     "spark": [
@@ -6320,7 +6320,7 @@
      "entry_eur": 46.99,
      "entry_gap_pct": 17.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 50.17
+     "entry_local": 50.18
     },
     "isin": "CY0200352116"
    },
@@ -7971,7 +7971,7 @@
     "sector_family": "Industrie",
     "price": 169.21,
     "currency": "USD",
-    "price_eur": 158.47,
+    "price_eur": 158.44,
     "market_cap_musd": 25231.0,
     "pe": 8.7,
     "target_upside_pct": 10.0,
@@ -8208,7 +8208,7 @@
      "vol_pct": 26.8,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 179.07,
+     "price_eur": 179.04,
      "price_local": 191.21
     },
     "spark": [
@@ -8246,7 +8246,7 @@
      "entry_eur": 155.01,
      "entry_gap_pct": -1.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 165.52
+     "entry_local": 165.55
     },
     "isin": "NL0000687663"
    },
@@ -13402,7 +13402,7 @@
   "Yahoo chart": "HTTP Error 404: Not Found",
   "Yahoo quoteSummary": "HTTP Error 404: Not Found"
  },
- "duration_s": 50.0,
+ "duration_s": 53.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -13509,7 +13509,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 312.28,
+    "now_price_eur": 312.25,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -4.7,
@@ -13554,7 +13554,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Matériaux de base",
-    "now_price_eur": 228.17,
+    "now_price_eur": 228.15,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -9.5,
@@ -13644,7 +13644,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 318.82,
+    "now_price_eur": 318.79,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -7.9,
@@ -13691,7 +13691,7 @@
     "score": 86,
     "rank": 4,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 94.24,
+    "now_price_eur": 94.23,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": 0.5,
@@ -13738,7 +13738,7 @@
     "score": 86,
     "rank": 5,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 54.68,
+    "now_price_eur": 54.67,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -8.0,
@@ -13879,7 +13879,7 @@
     "score": 86,
     "rank": 1,
     "source": "radar",
-    "now_price_eur": 220.04,
+    "now_price_eur": 220.02,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": 2.8,
@@ -14101,7 +14101,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-17T08:35:24+01:00",
+  "updated_at": "2026-12-17T08:39:49+01:00",
   "as_of_close": "2026-12-16",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -14253,7 +14253,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14392,7 +14392,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14545,7 +14545,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -14684,7 +14684,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -14823,7 +14823,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14962,7 +14962,7 @@
       "altman": 4.17,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15101,7 +15101,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -15240,7 +15240,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -15379,7 +15379,7 @@
       "altman": 4.93546905326397,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -15509,7 +15509,7 @@
       "altman": 4.23,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -15594,7 +15594,7 @@
       "altman": 4.57,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -15679,7 +15679,7 @@
       "altman": 3.21,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:35:24+01:00"
+      "checked_at": "2026-12-17T08:39:49+01:00"
      }
     },
     "adapted_target_pct": 19,
