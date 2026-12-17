@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-17T08:27:00+01:00",
+ "updated_at": "2026-12-17T08:31:46+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -14,7 +14,7 @@
    "last": 23.77,
    "chg5d": 14.7
   },
-  "eurusd": 1.0681,
+  "eurusd": 1.068,
   "fng_crypto": {
    "value": 8,
    "label": "Extreme Fear"
@@ -262,14 +262,14 @@
      "date": "2026-12-15T13:00:30+00:00"
     },
     {
-     "title": "UBS MSCI WORLD SOCIALLY RESPONSIBLE UCITS ETF (LU) DIS - USD - Zonebourse",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDZ0ejFGaG0xUTZTekkzZkg1VVhCWk9kZEZ0OS1WSG9ZN0xIbm9ldFY1SVVjNEtucTg2VnU2ZF9qcWZJTnV1RUs3amVBd0pmcS1wUWlCS1FkMGxTTm9PVExLby0zdjdXUnc3Sk8yWWxrNVp5c2pqNU15TS02emxRR1ZOQnhTZ1lHSUh1aHU4VDVER0U?oc=5",
-     "date": "2026-12-16T18:15:40+00:00"
-    },
-    {
      "title": "Avis PER Bourse Direct : vaut-il le coup face aux meilleurs PER ? - avenue des investisseurs",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IRzBqQy11d3JkZEt3MU56SzFjTU9zX19nZ2FzMjVFaDVWYVNCdm92V0tGNWgzSXh4aVBLUUNOMkRKYk5ZUzZBblVfRDRnVGVjc2lUTm5LRi1jNW9MalhYWlhNSkhYWFNX?oc=5",
      "date": "2026-12-16T19:09:58+00:00"
+    },
+    {
+     "title": "XTRACKERS MSCI WORLD INFORMATION TECHNOLOGY UCITS ETF 1D - USD - Zonebourse",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGtXcS13NUxNekVHWjBBQkRaZXRsTExQeW5wS0xldWNrUHpQc1ZCWmdPd0tIYzdmYUxBaU5uLUpfaXE3SWdtTnBOZXB6eUNfc3Q0SnRxd1NUV0NOakRIRXpNYXY4ejZlRW9iczBXZVB4NURNTWdVTy1aLVIzelkxX01Kd3gyZ2l3aUtvVVg5WTZCRW1y?oc=5",
+     "date": "2026-12-16T21:47:13+00:00"
     },
     {
      "title": "ISHARES MSCI EMERGING MARKETS SWAP PEA UCITS ETF EUR (ACC) (IE000K49GS28) - FranceTransactions.com",
@@ -300,15 +300,15 @@
       "source": "Google News"
      },
      {
-      "title": "UBS MSCI WORLD SOCIALLY RESPONSIBLE UCITS ETF (LU) DIS - USD - Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDZ0ejFGaG0xUTZTekkzZkg1VVhCWk9kZEZ0OS1WSG9ZN0xIbm9ldFY1SVVjNEtucTg2VnU2ZF9qcWZJTnV1RUs3amVBd0pmcS1wUWlCS1FkMGxTTm9PVExLby0zdjdXUnc3Sk8yWWxrNVp5c2pqNU15TS02emxRR1ZOQnhTZ1lHSUh1aHU4VDVER0U?oc=5",
-      "date": "2026-12-16T18:15:40+00:00",
-      "source": "Google News"
-     },
-     {
       "title": "Avis PER Bourse Direct : vaut-il le coup face aux meilleurs PER ? - avenue des investisseurs",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IRzBqQy11d3JkZEt3MU56SzFjTU9zX19nZ2FzMjVFaDVWYVNCdm92V0tGNWgzSXh4aVBLUUNOMkRKYk5ZUzZBblVfRDRnVGVjc2lUTm5LRi1jNW9MalhYWlhNSkhYWFNX?oc=5",
       "date": "2026-12-16T19:09:58+00:00",
+      "source": "Google News"
+     },
+     {
+      "title": "XTRACKERS MSCI WORLD INFORMATION TECHNOLOGY UCITS ETF 1D - USD - Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGtXcS13NUxNekVHWjBBQkRaZXRsTExQeW5wS0xldWNrUHpQc1ZCWmdPd0tIYzdmYUxBaU5uLUpfaXE3SWdtTnBOZXB6eUNfc3Q0SnRxd1NUV0NOakRIRXpNYXY4ejZlRW9iczBXZVB4NURNTWdVTy1aLVIzelkxX01Kd3gyZ2l3aUtvVVg5WTZCRW1y?oc=5",
+      "date": "2026-12-16T21:47:13+00:00",
       "source": "Google News"
      },
      {
@@ -385,7 +385,7 @@
  },
  "crypto": {
   "available": true,
-  "updated_at": "2026-12-17T07:25:52.180983+00:00",
+  "updated_at": "2026-12-17T07:30:31.781991+00:00",
   "age_h": 0.0,
   "stale": false,
   "items": [
@@ -397,11 +397,11 @@
     "summary": "ETH a bien baissé, mais pas encore de stabilisation.",
     "coin": null,
     "reasons": [
-     "ETH 1409.57 USDT (≈ 1319.18 EUR) : -7.7 % sur 7 j, -22.6 % sur 30 j, -49.8 % sous le plus haut 90 j (2807.67), -71.6 % sous son record de 4957.98",
-     "Stabilisation ETH : 5/5 critères (✅ pas de nouveau plus bas 30 j depuis ≥ 5 j; ✅ volatilité qui se calme (7 j/30 j = 0.54 ≤ 0.8); ✅ plus bas plus haut (bas 7 j 1309.59 > bas 7 j précédents 1243); ✅ prix au-dessus de l'EMA20 4h (1397.46); ✅ variation 7 j contenue (|-7.7 %| ≤ 8 %))",
+     "ETH 1406.84 USDT (≈ 1316.86 EUR) : -7.9 % sur 7 j, -22.7 % sur 30 j, -49.9 % sous le plus haut 90 j (2807.67), -71.6 % sous son record de 4957.98",
+     "Stabilisation ETH : 5/5 critères (✅ pas de nouveau plus bas 30 j depuis ≥ 5 j; ✅ volatilité qui se calme (7 j/30 j = 0.54 ≤ 0.8); ✅ plus bas plus haut (bas 7 j 1309.59 > bas 7 j précédents 1243); ✅ prix au-dessus de l'EMA20 4h (1397.46); ✅ variation 7 j contenue (|-7.9 %| ≤ 8 %))",
      "Fear & Greed 8 (« Extreme Fear »), il y a 7 j : 5, plus bas 30 j : 5",
      "ETF ETH US : -12.0 M$ le 16 Dec 2026, -28.4 M$ sur 5 jours de bourse",
-     "Funding ETH moy. 3 j 0.0015 % / 8 h ; OI contrats +2.6 % sur 7 j ; ratio comptes long/short 2.63"
+     "Funding ETH moy. 3 j 0.0015 % / 8 h ; OI contrats +2.3 % sur 7 j ; ratio comptes long/short 2.65"
     ]
    },
    {
@@ -412,23 +412,23 @@
     "summary": "Marché en chute : ne pas lancer le bot maintenant. Crypto prévue le moment venu : PEPE-USDT.",
     "coin": "PEPE-USDT",
     "reasons": [
-     "Régime marché (BTC) : chute — BTC 45300 USDT, -10.4 % sur 7 j, -29.7 % sur 30 j, -48.2 % sous le plus haut 90 j ; stabilisation 4/5",
-     "Dominance BTC 53.4 %, capitalisation totale -1.6 % sur 24 h",
+     "Régime marché (BTC) : chute — BTC 45200 USDT, -10.6 % sur 7 j, -29.9 % sur 30 j, -48.3 % sous le plus haut 90 j ; stabilisation 4/5",
+     "Dominance BTC 53.4 %, capitalisation totale -1.4 % sur 24 h",
      "ETF BTC US : -281.6 M$ le 16 Dec 2026, -1059.4 M$ sur 5 jours de bourse",
      "Liquidations BTC sur OKX (100 derniers ordres, 2.7 h) : longs 0.0 M$, shorts 0.4 M$",
-     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, HYPE-USDT, SUI-USDT, ADA-USDT, LINK-USDT, BCH-USDT, XRP-USDT, XLM-USDT, OKB-USDT, BNB-USDT, LTC-USDT, DOGE-USDT, SOL-USDT, ETH-USDT) ; rapport du 17/12 08:24"
+     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, HYPE-USDT, SUI-USDT, ADA-USDT, LINK-USDT, BCH-USDT, XRP-USDT, XLM-USDT, OKB-USDT, BNB-USDT, LTC-USDT, DOGE-USDT, SOL-USDT, ETH-USDT) ; rapport du 17/12 08:29"
     ]
    }
   ],
   "market": {
-   "btc": 45299.9,
-   "eth": 1409.57,
+   "btc": 45200.0,
+   "eth": 1406.84,
    "fng": 8,
    "regime": "chute"
   },
-  "eth_eur": 1319.18,
+  "eth_eur": 1316.01,
   "vetoes": [
-   "V1 régime de marché = chute (BTC) : variation 7 j -10.4 % (≤ -10 %)",
+   "V1 régime de marché = chute (BTC) : variation 7 j -10.6 % (≤ -10 %)",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK »",
    "V3 hack ≥ 100 M$ : « North Korean hackers stole a record $7.4B in cryptocurrency in 2026 - TechCrunch »",
    "V3 hack ≥ 100 M$ : « Crypto Theft Hit a Record $9.6 Billion in 2026. Is Your Crypto Any Safer After a Record Year of Cryptocurrency »",
@@ -460,7 +460,6 @@
    "V3 hack ≥ 100 M$ : « Historic Crypto Security Crisis as Hackers Steal Nearly $9 Billion in 2026 - Kriptofoni »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Reach Nearly $9 Billion Through Dec. 15 - www.tokenpost.com »",
    "V3 hack ≥ 100 M$ : « Crypto theft surges 210% in 2026 as hackers steal nearly $9B – Report - AMBCrypto »",
-   "V3 hack ≥ 100 M$ : « Drift Updates Recovery of Funds Frozen After $285M Protocol Exploit - The Crypto Times »",
    "V3 hack ≥ 100 M$ : « CertiK Finds Crypto Hack Losses Hit a Record $9.6 Billion This Year - CryptoDaily »",
    "V3 hack ≥ 100 M$ : « Crypto Hack Losses Reach $9.62B in 2026, Driven by Binance Breach and North Korean Theft - Crypto Economy »",
    "V3 hack ≥ 100 M$ : « Crypto Hacks Nearly Triple in 2026 as Losses Approach $9 Billion - Coin Edition »"
@@ -519,7 +518,7 @@
     "sector_family": "Matériaux de base",
     "price": 243.66,
     "currency": "USD",
-    "price_eur": 228.12,
+    "price_eur": 228.15,
     "market_cap_musd": 54810.0,
     "pe": 15.5,
     "target_upside_pct": 27.0,
@@ -763,7 +762,7 @@
      "vol_pct": 34.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 266.9,
+     "price_eur": 266.94,
      "price_local": 285.08
     },
     "spark": [
@@ -801,7 +800,7 @@
      "entry_eur": 240.87,
      "entry_gap_pct": 6.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 257.28
+     "entry_local": 257.24
     },
     "isin": "US6703461052",
     "pros": {
@@ -1124,6 +1123,11 @@
     "altman": 4.16,
     "news": [
      {
+      "title": "Dorian LPG Ltd. (LPG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjNHc2dTZ3TGJOZFhfRFVOc0VOSDBqRldZR3pJTE5kSkVxZ0pTdE9wbVJyYkhjcTVQMHF1QmZIQU9zSTVDMEIxeGEzems5ZE5y?oc=5",
+      "date": "2026-12-15T04:52:12+00:00"
+     },
+     {
       "title": "Dorian LPG Ltd. Announces Forward Chartering Estimates for Quarter Ending December 31, 2026 - Nasdaq",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0tqNnNOenlRZmhOQnBxMUJvY2cxbWtnazlZeW9JNDRla01BelFUTXJJbTgzVjlNc0tIdlpkYnpyMWxzeFM2Rm5vS1E5LXVzSVJQZVBSc1FsRXpmbHdsS2xlZTJRTGdPV1VXQ096a0piaHZIUUE5Nmc4YTRyWkk5UV95ckFWcHNXdHZnODhLYnVLU2hqcDdXamZFVm9oWmJEMFFwX2VVODlyQ2lBbkRxMENTbGpWcm82?oc=5",
       "date": "2026-12-11T00:59:00+00:00"
@@ -1134,19 +1138,14 @@
       "date": "2026-12-14T08:00:00+00:00"
      },
      {
-      "title": "Dorian LPG Ltd. (LPG) Stock Forecasts - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFpOT2g3YWxkNGxMdUpHWlJaWjZqY25jZUZPb0d0bXF0LXN3ZEdfcm42MUprY2R3dlQwbWptZkx5U1RKN1dxQUh2c0lVQWhiWnY1bUQ1NU1CaU16ZFotOERrZHExTjBIeEp4VmM3YjRtS2Z1TkhfdGNveldmd0lwQ1FaNUVScFNFcHdFeER0RVM?oc=5",
-      "date": "2026-12-16T22:19:34+00:00"
-     },
-     {
       "title": "Dorian LPG Ltd (LPG) Shares Surge 6.9% -- What GF Score of 85 Tells Investors - GuruFocus",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazhfbHVkdjYzeGZTYk14WV9reDNxMGtFNlFHTWVCSnVlaFFJcmUxWmhIOFkwZ0VYUFlGRzF3NjEtNGpnSWhGV0I1UXdmcmNXWFVxdGpBa2Z5djJLaXhTQ1B4amFhOEpVV1FkTFdrYVpfSzhRNExLRU91MEp1bmFlb3JxRE1felh1bnhkWXdWUXh5S0JxdlFCeGFBNU15MkJfRFRDNExrRkJ4b005dlE?oc=5",
       "date": "2026-12-17T01:31:29+00:00"
      },
      {
-      "title": "Dorian LPG Estimates It Fixed Over 99% of Dec. Quarter Days | LPG 8-K Filing - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGhodFpLa1Q5VWdTMldKWE90dFphQ0VZUXprY0o5Q1c2YVhmd1N6Q1dpMEhZZkdPX19SWjM2a1hIZlVYZU9iOTk2a3hwY01qYUV6Y2JydDZnUnM5c1dCZzVVYWR2SzFEQWdnalVoMzVVSHVnT3Z4NldCN25FdDdhM2E0UHhsUjRoSmduaGxhTTV3ZVAzS1pjajN3X0dIM3lhR0JldA?oc=5",
-      "date": "2026-12-10T21:34:13+00:00"
+      "title": "Dorian LPG Ltd. (LPG) Stock Forecasts - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFpOT2g3YWxkNGxMdUpHWlJaWjZqY25jZUZPb0d0bXF0LXN3ZEdfcm42MUprY2R3dlQwbWptZkx5U1RKN1dxQUh2c0lVQWhiWnY1bUQ1NU1CaU16ZFotOERrZHExTjBIeEp4VmM3YjRtS2Z1TkhfdGNveldmd0lwQ1FaNUVScFNFcHdFeER0RVM?oc=5",
+      "date": "2026-12-16T22:19:34+00:00"
      }
     ],
     "reddit": null,
@@ -1213,6 +1212,12 @@
      ],
      "news": [
       {
+       "title": "Dorian LPG Ltd. (LPG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjNHc2dTZ3TGJOZFhfRFVOc0VOSDBqRldZR3pJTE5kSkVxZ0pTdE9wbVJyYkhjcTVQMHF1QmZIQU9zSTVDMEIxeGEzems5ZE5y?oc=5",
+       "date": "2026-12-15T04:52:12+00:00",
+       "source": "Google News"
+      },
+      {
        "title": "Dorian LPG Ltd. Announces Forward Chartering Estimates for Quarter Ending December 31, 2026 - Nasdaq",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0tqNnNOenlRZmhOQnBxMUJvY2cxbWtnazlZeW9JNDRla01BelFUTXJJbTgzVjlNc0tIdlpkYnpyMWxzeFM2Rm5vS1E5LXVzSVJQZVBSc1FsRXpmbHdsS2xlZTJRTGdPV1VXQ096a0piaHZIUUE5Nmc4YTRyWkk5UV95ckFWcHNXdHZnODhLYnVLU2hqcDdXamZFVm9oWmJEMFFwX2VVODlyQ2lBbkRxMENTbGpWcm82?oc=5",
        "date": "2026-12-11T00:59:00+00:00",
@@ -1225,21 +1230,15 @@
        "source": "Google News"
       },
       {
-       "title": "Dorian LPG Ltd. (LPG) Stock Forecasts - Yahoo Finance",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFpOT2g3YWxkNGxMdUpHWlJaWjZqY25jZUZPb0d0bXF0LXN3ZEdfcm42MUprY2R3dlQwbWptZkx5U1RKN1dxQUh2c0lVQWhiWnY1bUQ1NU1CaU16ZFotOERrZHExTjBIeEp4VmM3YjRtS2Z1TkhfdGNveldmd0lwQ1FaNUVScFNFcHdFeER0RVM?oc=5",
-       "date": "2026-12-16T22:19:34+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Dorian LPG Ltd (LPG) Shares Surge 6.9% -- What GF Score of 85 Tells Investors - GuruFocus",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazhfbHVkdjYzeGZTYk14WV9reDNxMGtFNlFHTWVCSnVlaFFJcmUxWmhIOFkwZ0VYUFlGRzF3NjEtNGpnSWhGV0I1UXdmcmNXWFVxdGpBa2Z5djJLaXhTQ1B4amFhOEpVV1FkTFdrYVpfSzhRNExLRU91MEp1bmFlb3JxRE1felh1bnhkWXdWUXh5S0JxdlFCeGFBNU15MkJfRFRDNExrRkJ4b005dlE?oc=5",
        "date": "2026-12-17T01:31:29+00:00",
        "source": "Google News"
       },
       {
-       "title": "Dorian LPG Estimates It Fixed Over 99% of Dec. Quarter Days | LPG 8-K Filing - StockTitan",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcGhodFpLa1Q5VWdTMldKWE90dFphQ0VZUXprY0o5Q1c2YVhmd1N6Q1dpMEhZZkdPX19SWjM2a1hIZlVYZU9iOTk2a3hwY01qYUV6Y2JydDZnUnM5c1dCZzVVYWR2SzFEQWdnalVoMzVVSHVnT3Z4NldCN25FdDdhM2E0UHhsUjRoSmduaGxhTTV3ZVAzS1pjajN3X0dIM3lhR0JldA?oc=5",
-       "date": "2026-12-10T21:34:13+00:00",
+       "title": "Dorian LPG Ltd. (LPG) Stock Forecasts - Yahoo Finance",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFpOT2g3YWxkNGxMdUpHWlJaWjZqY25jZUZPb0d0bXF0LXN3ZEdfcm42MUprY2R3dlQwbWptZkx5U1RKN1dxQUh2c0lVQWhiWnY1bUQ1NU1CaU16ZFotOERrZHExTjBIeEp4VmM3YjRtS2Z1TkhfdGNveldmd0lwQ1FaNUVScFNFcHdFeER0RVM?oc=5",
+       "date": "2026-12-16T22:19:34+00:00",
        "source": "Google News"
       }
      ],
@@ -1314,7 +1313,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 84.56,
     "currency": "USD",
-    "price_eur": 79.17,
+    "price_eur": 79.18,
     "market_cap_musd": 2935.0,
     "pe": 4.2,
     "target_upside_pct": 31.0,
@@ -1525,7 +1524,7 @@
      "vol_pct": 42.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 95.8,
+     "price_eur": 95.81,
      "price_local": 102.32
     },
     "spark": [
@@ -1563,7 +1562,7 @@
      "entry_eur": 87.96,
      "entry_gap_pct": 11.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 93.95
+     "entry_local": 93.94
     },
     "isin": "BMG8726X1065",
     "pros": {
@@ -2045,7 +2044,7 @@
     "sector_family": "Consommation de base",
     "price": 34.91,
     "currency": "USD",
-    "price_eur": 32.68,
+    "price_eur": 32.69,
     "market_cap_musd": 1181.0,
     "pe": 10.1,
     "target_upside_pct": 16.0,
@@ -2256,7 +2255,7 @@
      "vol_pct": 43.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 39.87,
+     "price_eur": 39.88,
      "price_local": 42.59
     },
     "spark": [
@@ -2294,7 +2293,7 @@
      "entry_eur": 32.44,
      "entry_gap_pct": -0.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 34.65
+     "entry_local": 34.64
     },
     "isin": "US8170705011",
     "pros": {
@@ -2382,7 +2381,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 234.98,
     "currency": "USD",
-    "price_eur": 220.0,
+    "price_eur": 220.02,
     "market_cap_musd": 91659.0,
     "pe": 7.5,
     "target_upside_pct": 22.0,
@@ -2619,7 +2618,7 @@
      "vol_pct": 34.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 257.4,
+     "price_eur": 257.42,
      "price_local": 274.93
     },
     "spark": [
@@ -2657,7 +2656,7 @@
      "entry_eur": 248.24,
      "entry_gap_pct": 13.7,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 265.14
+     "entry_local": 265.12
     },
     "isin": "US7185461040"
    },
@@ -2960,7 +2959,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 123.54,
     "currency": "USD",
-    "price_eur": 115.66,
+    "price_eur": 115.67,
     "market_cap_musd": 146066.0,
     "pe": 13.0,
     "target_upside_pct": 26.0,
@@ -3197,7 +3196,7 @@
      "vol_pct": 32.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 134.17,
+     "price_eur": 134.18,
      "price_local": 143.31
     },
     "spark": [
@@ -3235,7 +3234,7 @@
      "entry_eur": 130.85,
      "entry_gap_pct": 14.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 139.76
+     "entry_local": 139.75
     },
     "isin": "US20825C1045"
    },
@@ -3249,7 +3248,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 333.48,
     "currency": "USD",
-    "price_eur": 312.22,
+    "price_eur": 312.25,
     "market_cap_musd": 93002.0,
     "pe": 7.5,
     "target_upside_pct": 22.0,
@@ -3486,7 +3485,7 @@
      "vol_pct": 40.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 374.66,
+     "price_eur": 374.7,
      "price_local": 400.18
     },
     "spark": [
@@ -3524,7 +3523,7 @@
      "entry_eur": 357.97,
      "entry_gap_pct": 15.5,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 382.35
+     "entry_local": 382.31
     },
     "isin": "US91913Y1001"
    },
@@ -3538,7 +3537,7 @@
     "sector_family": "Technologie",
     "price": 41.65,
     "currency": "USD",
-    "price_eur": 38.99,
+    "price_eur": 39.0,
     "market_cap_musd": 6965.0,
     "pe": 12.2,
     "target_upside_pct": 16.0,
@@ -3742,11 +3741,6 @@
     "altman": 3.21,
     "news": [
      {
-      "title": "Genpact Limited (G) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqbWczT09aeFNSWlc1TWo2a2hUMmJnazNZdVRIV1BYMTRja3RNMzFiTm1LY19HU1pjWFRTVkRRZVlHRmxHZEM5QzVyMENLdw?oc=5",
-      "date": "2026-12-16T01:36:37+00:00"
-     },
-     {
       "title": "Genpact Limited (G) Stock Forecasts - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTdVMXlCZDNVVmdhdldhcTJPQTZmTFhuSE1fVWtZZm5FSTgyci12YUJGajV4OTNQUDMybENwYkZOa1JJZ3lzU2ZtT0thSG5fMno3ZVlBaUFTakV6dXhvQ01JOHNsZGFEUW1kZDRDZF9rSmVKbTlwd185WUlOdUdsb3pvWTdmSDZYWm84a2VRSQ?oc=5",
       "date": "2026-12-16T20:07:13+00:00"
@@ -3762,6 +3756,11 @@
       "date": "2026-12-11T04:40:02+00:00"
      },
      {
+      "title": "Infosys Limited (INFY) stock price, news, quote and history - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81Vk82d2I1M1JmYWJ2QktDV01ncWo2TVgwbzlfU0FyQ1VodnJnZmw1THBTdkNLcjNRalFtM0QxMGtuNFNSaEV0ZUZiUUlPUjNYemc?oc=5",
+      "date": "2026-12-15T18:05:31+00:00"
+     },
+     {
       "title": "IBEX: IBEX Limited filed SEC Form 8-K: Submission of Matters to a Vote of Security Holders - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSmduU0c1UC1zSDFNSTJCaEwwZlZXY1ZFVVdqNlhNRExtWXlST09UN1NHM29yenBjVFZ6MEZYUWhnOFVYXzZKbEIySXdNOGZWbHFBcmVwYzlmd1ppTnBmZTgwWDhpNGJpWjQxaVdGNEdIQmdJaXFjVnpOQXVYOXNkblpUek5UaVdkbDRuSzNuOUF4a2wxZGh4Mks3QVVaSnd4?oc=5",
       "date": "2026-12-16T22:09:16+00:00"
@@ -3775,7 +3774,7 @@
      "vol_pct": 38.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 46.4,
+     "price_eur": 46.41,
      "price_local": 49.56
     },
     "spark": [
@@ -3813,7 +3812,7 @@
      "entry_eur": 39.22,
      "entry_gap_pct": 1.3,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 41.9
+     "entry_local": 41.88
     },
     "isin": "BMG3922B1072"
    },
@@ -4116,7 +4115,7 @@
     "sector_family": "Finance",
     "price": 97.37,
     "currency": "USD",
-    "price_eur": 91.16,
+    "price_eur": 91.17,
     "market_cap_musd": 2032.0,
     "pe": 6.2,
     "target_upside_pct": 32.0,
@@ -4353,7 +4352,7 @@
      "vol_pct": 41.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 110.3,
+     "price_eur": 110.32,
      "price_local": 117.82
     },
     "spark": [
@@ -4391,7 +4390,7 @@
      "entry_eur": 97.93,
      "entry_gap_pct": 8.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 104.6
+     "entry_local": 104.59
     },
     "isin": "US2925541029"
    },
@@ -4694,7 +4693,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 376.8,
     "currency": "NOK",
-    "price_eur": 34.85,
+    "price_eur": 34.84,
     "market_cap_musd": 10823.0,
     "pe": 16.1,
     "target_upside_pct": -90.0,
@@ -4921,7 +4920,7 @@
      "vol_pct": 35.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 41.12,
+     "price_eur": 41.11,
      "price_local": 444.62
     },
     "spark": [
@@ -4972,7 +4971,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 89.15,
     "currency": "NOK",
-    "price_eur": 8.25,
+    "price_eur": 8.24,
     "market_cap_musd": 4601.0,
     "pe": 6.4,
     "target_upside_pct": -88.0,
@@ -5183,7 +5182,7 @@
      "vol_pct": 37.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 9.82,
+     "price_eur": 9.81,
      "price_local": 106.09
     },
     "spark": [
@@ -5758,7 +5757,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 340.47,
     "currency": "USD",
-    "price_eur": 318.76,
+    "price_eur": 318.79,
     "market_cap_musd": 92704.0,
     "pe": 6.7,
     "target_upside_pct": 28.0,
@@ -5995,7 +5994,7 @@
      "vol_pct": 39.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 382.51,
+     "price_eur": 382.55,
      "price_local": 408.56
     },
     "spark": [
@@ -6033,7 +6032,7 @@
      "entry_eur": 385.77,
      "entry_gap_pct": 21.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 412.04
+     "entry_local": 412.01
     },
     "isin": "US56585A1025"
    },
@@ -6047,7 +6046,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 43.22,
     "currency": "USD",
-    "price_eur": 40.46,
+    "price_eur": 40.47,
     "market_cap_musd": 9622.0,
     "pe": 4.6,
     "target_upside_pct": 26.0,
@@ -6284,7 +6283,7 @@
      "vol_pct": 48.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 50.17,
+     "price_eur": 50.18,
      "price_local": 53.59
     },
     "spark": [
@@ -6322,7 +6321,7 @@
      "entry_eur": 46.99,
      "entry_gap_pct": 17.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 50.2
+     "entry_local": 50.18
     },
     "isin": "CY0200352116"
    },
@@ -6555,9 +6554,9 @@
       "date": "2026-12-15T18:25:31+00:00"
      },
      {
-      "title": "IBEX 35 : Nos derniers articles - I BME - Zonebourse",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtR3lRaHZfenRick11X2RCTXFmSWtlTmtUbG9xQThVUWN5WjNwbWlPdWw0VWZKM3FYYXYwd1ZqWTVtcGpsWm1nWW9FMkNkczdtZ09FOE9vdVBXNTBkQmhuQ1g0ZFlhQ0ZZanRwbzZxMmZ3LWxnRjEzSmpn?oc=5",
-      "date": "2026-12-11T16:35:30+00:00"
+      "title": "L’IBEX 35 prolonge sa baisse, le marché attentif au virage restrictif de la Fed et au passage à vide de l’IA - Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUTdSWEV4M05fVkV1czJiTXFoRkdPQzBjR0g3T2F3aTdSZGFHdVd6dk1TOUhjb0dCY04waTVPUlRPdnFvNkdRQlhzaG9nbDRYZk5WTy01c28xVlV2NFZnRTUxdUFyamFrVWxoQWNJSjBVZFE5UDBISjV1Z25PWWVoU0l2VGNOS3hlU2pNQ0NaZXFBcURySm00MmFNYkxUYXJuUUtoRHV1aHE4M0E0Tk1VUjZsVkEwaXVCWHJjSlRoNEhWRGlrYkI2dV8yYmdQOWM0aVcwZWVLb1Njd2lWdWtxZzdUUGZLaDVoRjZBanBEb1o?oc=5",
+      "date": "2026-12-16T08:18:50+00:00"
      },
      {
       "title": "L’IBEX 35 recule légèrement tandis que le marché réévalue le message de la Fed - Zonebourse",
@@ -7374,11 +7373,6 @@
     "altman": 4.85,
     "news": [
      {
-      "title": "Cairn Homes plc (CRN) Repurchased 100,000 Shares for Cancellation - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdFNRdmUwUk1NV3hPZ3lscC1WdkZhZXhqd3FGa1JoNlpyRU5kbU9ZUGswdDJMVEtPbkZocU4tWU5xR196by1BX0FqbFI5R2lWLWpndnNyZ2RndEdvMnpBb0haZDY5TU1zZHZTZWlGcWtJd3phbjBhMVhNazJTSmZLU096ekVxaHZTWF9DT19TdWxyZ1Jhank5WFAxX2xneGJ6ampUaG9WVHFMcFJSMFZnd2NNRXdSMnhUeHRiWHgzMXowdw?oc=5",
-      "date": "2026-12-10T10:30:06+00:00"
-     },
-     {
       "title": "LIGHTON: Information relative au nombre total de droits de vote et d'actions composant le capital social au 30 novembre 2026. - TradingView",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SdkhFeXRGOGtJSUExbnBxOGtZWU1SSVliT1pqUjZiek9wV3c2YkdrZTZ5M1gyQmFDOU1UTlFKMWE0Z0JtZlNUZ2d5QS1fNER4VEpVWm5UZXRoQTI0OVBnazZfbw?oc=5",
       "date": "2026-12-16T16:40:06+00:00"
@@ -7973,7 +7967,7 @@
     "sector_family": "Industrie",
     "price": 169.21,
     "currency": "USD",
-    "price_eur": 158.42,
+    "price_eur": 158.44,
     "market_cap_musd": 25231.0,
     "pe": 8.7,
     "target_upside_pct": 10.0,
@@ -8210,7 +8204,7 @@
      "vol_pct": 26.8,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 179.01,
+     "price_eur": 179.04,
      "price_local": 191.21
     },
     "spark": [
@@ -8248,7 +8242,7 @@
      "entry_eur": 155.01,
      "entry_gap_pct": -1.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 165.57
+     "entry_local": 165.55
     },
     "isin": "NL0000687663"
    },
@@ -13404,7 +13398,7 @@
   "Yahoo chart": "HTTP Error 404: Not Found",
   "Yahoo quoteSummary": "HTTP Error 404: Not Found"
  },
- "duration_s": 50.0,
+ "duration_s": 64.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -13466,7 +13460,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 42.94,
+    "now_price_eur": 42.95,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": 0.6,
@@ -13511,7 +13505,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 312.25,
+    "now_price_eur": 312.31,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -4.7,
@@ -13556,7 +13550,7 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Matériaux de base",
-    "now_price_eur": 228.15,
+    "now_price_eur": 228.19,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -9.5,
@@ -13601,12 +13595,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 79.18,
+    "now_price_eur": 79.19,
     "cw8_now_eur": 673.99,
     "since": {
-     "stock_pct": -4.8,
+     "stock_pct": -4.7,
      "cw8_pct": -3.3,
-     "diff_pts": -1.5
+     "diff_pts": -1.4
     },
     "horizons": {
      "1m": {
@@ -13646,12 +13640,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 318.79,
+    "now_price_eur": 318.85,
     "cw8_now_eur": 673.99,
     "since": {
-     "stock_pct": -7.9,
+     "stock_pct": -7.8,
      "cw8_pct": -3.3,
-     "diff_pts": -4.6
+     "diff_pts": -4.5
     },
     "horizons": {
      "1m": {
@@ -13693,7 +13687,7 @@
     "score": 86,
     "rank": 4,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 94.23,
+    "now_price_eur": 94.25,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": 0.5,
@@ -13740,7 +13734,7 @@
     "score": 86,
     "rank": 5,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 54.67,
+    "now_price_eur": 54.68,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -8.0,
@@ -13787,7 +13781,7 @@
     "score": 90,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 69.04,
+    "now_price_eur": 69.05,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": -8.9,
@@ -13881,7 +13875,7 @@
     "score": 86,
     "rank": 1,
     "source": "radar",
-    "now_price_eur": 220.02,
+    "now_price_eur": 220.06,
     "cw8_now_eur": 673.99,
     "since": {
      "stock_pct": 2.8,
@@ -13928,12 +13922,12 @@
     "score": 82,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 39.0,
+    "now_price_eur": 39.01,
     "cw8_now_eur": 673.99,
     "since": {
-     "stock_pct": 0.4,
+     "stock_pct": 0.5,
      "cw8_pct": -1.7,
-     "diff_pts": 2.1
+     "diff_pts": 2.2
     },
     "horizons": {
      "1m": {
@@ -14012,7 +14006,7 @@
   "stats": {
    "n": 13,
    "n_compared": 12,
-   "avg_stock_pct": -3.5,
+   "avg_stock_pct": -3.4,
    "avg_cw8_pct": -2.9,
    "beat_cw8": 6,
    "beat_cw8_pct": 50,
@@ -14035,11 +14029,11 @@
     "beat_cw8_pct": null
    }
   },
-  "summary": "Bilan du radar : 13 actions suivies ; depuis l'entrée, moyenne −3,5 % contre −2,9 % pour le CW8 ; 6 sur 12 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "summary": "Bilan du radar : 13 actions suivies ; depuis l'entrée, moyenne −3,4 % contre −2,9 % pour le CW8 ; 6 sur 12 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
   "added_today": []
  },
  "briefing": {
-  "bilan_radar": "Bilan du radar : 13 actions suivies ; depuis l'entrée, moyenne −3,5 % contre −2,9 % pour le CW8 ; 6 sur 12 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "bilan_radar": "Bilan du radar : 13 actions suivies ; depuis l'entrée, moyenne −3,4 % contre −2,9 % pour le CW8 ; 6 sur 12 battent le CW8 (50 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
   "achats": "À acheter : NUE (11 % sous son plus haut), LPG (18 % sous son plus haut), TNK (19 % sous son plus haut), DFIN (15 % sous son plus haut), SENEA (9 % sous son plus haut)",
   "comparatif": {
    "summary": "Test des règles de vente (papier) : A « +20 % fixe » −50,20 € brut (−63,20 € net) ; B « Ta règle +8 % » −39,53 € brut (−56,08 € net) ; C « Objectif adapté » −50,20 € brut (−63,20 € net) ; CW8 −29,40 € brut — sur 13 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
@@ -14103,7 +14097,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-17T08:27:00+01:00",
+  "updated_at": "2026-12-17T08:31:46+01:00",
   "as_of_close": "2026-12-16",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -14255,7 +14249,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14394,7 +14388,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14547,7 +14541,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -14686,7 +14680,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -14825,7 +14819,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14964,7 +14958,7 @@
       "altman": 4.17,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15103,7 +15097,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -15242,7 +15236,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -15381,7 +15375,7 @@
       "altman": 4.93546905326397,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -15511,7 +15505,7 @@
       "altman": 4.23,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -15596,7 +15590,7 @@
       "altman": 4.57,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -15681,7 +15675,7 @@
       "altman": 3.21,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-17T08:27:00+01:00"
+      "checked_at": "2026-12-17T08:31:46+01:00"
      }
     },
     "adapted_target_pct": 19,
