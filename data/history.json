@@ -151,5 +151,22 @@
    "HAFNI",
    "SENEA"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "etfs": {
+   "CW8.PA": "buy"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "NUE",
+   "LPG",
+   "TNK",
+   "DFIN",
+   "SENEA"
+  ]
  }
 ]
