@@ -183,7 +183,22 @@
    "score": 81,
    "rank": 4,
    "source": "radar"
+  },
+  {
+   "ticker": "COP",
+   "name": "ConocoPhillips",
+   "yahoo_symbol": "COP",
+   "currency": "USD",
+   "first_date": "2026-12-18",
+   "first_time": null,
+   "entry_price": 127.07,
+   "entry_price_eur": 118.46,
+   "cw8_entry_eur": 673.99,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 90,
+   "rank": 2,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-17T08:39:49+01:00"
+ "updated_at": "2026-12-18T08:28:33+01:00"
 }
