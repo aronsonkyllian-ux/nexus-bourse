@@ -440,3 +440,71 @@ html,body{background:var(--bg);font-variant-numeric:tabular-nums}
   .urow.term .umono{width:28px;height:28px;font-size:9px}
   .ucolh{grid-template-columns:minmax(0,1fr) 44px 76px;gap:6px;padding:5px 8px}
 }
+
+/* ===== v23 : Design Pro Complet (Top segmented nav, Gauge, Heatmap, Quick Filters, TradingView Charts) ===== */
+body{padding-bottom:calc(20px + env(safe-area-inset-bottom))!important}
+.top{justify-content:space-between}
+.top-r{display:flex;align-items:center;gap:8px}
+.info-btn{width:28px;height:28px;border-radius:50%;border:1px solid var(--rowl);background:#0d141e;color:#93a9bf;font:600 14px/1 var(--sans);display:grid;place-items:center;cursor:pointer;padding:0;transition:all .18s}
+.info-btn:active{transform:scale(.92)}
+.info-btn.on{color:var(--cy);border-color:rgba(56,228,255,.5);background:rgba(56,228,255,.12);box-shadow:0 0 10px rgba(56,228,255,.25)}
+/* Top segmented pill switcher (replaces bottom tab bar) */
+.topseg-wrap{position:sticky;top:calc(88px + env(safe-area-inset-top));z-index:5;padding:7px 12px 6px;background:rgba(6,9,14,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(25,35,48,.7)}
+.topseg{max-width:612px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:3px;padding:3px;background:#0c121b;border:1px solid #1b2736;border-radius:12px}
+.topseg button{position:relative;border:0;background:transparent;color:#8297ad;font:600 12.5px/1 var(--sans);padding:8px 6px;border-radius:9px;cursor:pointer;transition:all .18s}
+.topseg button:active{transform:scale(.97)}
+.topseg button.on{color:#eef6ff;background:linear-gradient(180deg,#182638,#111c2b);box-shadow:0 2px 8px rgba(0,0,0,.4),inset 0 1px 0 rgba(56,228,255,.18);color:var(--cy)}
+.topseg button.udot::after{content:"";position:absolute;top:5px;right:10px;width:6px;height:6px;border-radius:50%;background:var(--o);box-shadow:0 0 6px rgba(255,176,32,.8)}
+/* Jauge Météo Marché + KPI 1 ligne */
+.ugauge{margin:10px 0 8px;background:linear-gradient(180deg,#0e1520,#0a1017);border:1px solid var(--rowl);border-radius:12px;overflow:hidden}
+.ugauge-top{display:flex;align-items:center;gap:12px;padding:10px 12px 8px}
+.ugauge-svg{width:96px;flex:0 0 96px}
+.ugauge-svg svg{width:100%;height:auto;display:block}
+.ugauge-info{min-width:0;flex:1}
+.ugauge-k{font:700 9px var(--mono);letter-spacing:.12em;color:var(--mut)}
+.ugauge-v{font:700 16px/1.15 var(--sans);margin-top:2px}
+.ugauge-v.cy{color:var(--cy)}.ugauge-v.pos{color:var(--g)}.ugauge-v.warn{color:var(--o)}.ugauge-v.neg{color:var(--r)}
+.ugauge-pills{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.upill{font:600 10px/1 var(--mono);color:#9eb2c6;background:#131d2b;border:1px solid #223144;border-radius:6px;padding:3px 6px}
+.upill b{color:#eef5fc}
+.ugauge-n{font-size:11.5px;color:#8fa4b8;margin-top:4px;line-height:1.3}
+.ukpi{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:7px 12px;background:#080d14;border-top:1px solid var(--rowl);font:500 11px/1 var(--mono);color:#8fa4b8}
+.ukpi b{color:#eef5fc;font-weight:700}
+.ukpi i{font-style:normal;opacity:.45}
+.ukpi-w{margin-left:auto;color:var(--o);font-weight:700;font-size:10px}
+/* Heatmap 5j façon Finviz */
+.uheat{margin:8px 0 10px;background:var(--row);border:1px solid var(--rowl);border-radius:12px;padding:8px 9px 9px}
+.uheat-h{display:flex;align-items:center;justify-content:space-between;font:700 9.5px var(--mono);letter-spacing:.1em;color:#9eb2c6;margin-bottom:7px;padding:0 2px}
+.uheat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.uhtile{border-radius:8px;padding:7px 6px;border:1px solid transparent;text-align:center;cursor:pointer;min-width:0;transition:transform .12s,filter .12s}
+.uhtile:active{transform:scale(.96);filter:brightness(1.12)}
+.uhtile.feat{padding:10px 6px}
+.uhtile.is-g{box-shadow:inset 0 2px 0 rgba(56,228,255,.55)}
+.uhtk{font:700 12.5px/1.1 var(--mono);color:#f0f7ff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.uhpc{font:700 11.5px/1.2 var(--mono);margin-top:2px}
+.uhm{font:500 9px/1 var(--mono);opacity:.78;margin-top:3px;color:#d6e4f0}
+.h-up2{background:#0b3d28;border-color:#158053}.h-up2 .uhpc{color:#5affb8}
+.h-up1{background:#0c2b20;border-color:#16593e}.h-up1 .uhpc{color:#34eb9f}
+.h-neu{background:#121a24;border-color:#243345}.h-neu .uhpc{color:#c5d4e3}
+.h-dn1{background:#33151e;border-color:#6b2336}.h-dn1 .uhpc{color:#ff7a92}
+.h-dn2{background:#4a1420;border-color:#9e253e}.h-dn2 .uhpc{color:#ff5c78}
+/* Filtres rapides 1 clic */
+.ufilters{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;margin:2px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.ufilters::-webkit-scrollbar{display:none}
+.ufpill{flex:0 0 auto;border:1px solid #1e2c3d;background:#0c131d;color:#93a8be;font:600 11.5px/1 var(--sans);padding:7px 10px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:all .15s}
+.ufpill span{font:600 10px var(--mono);opacity:.75}
+.ufpill.on{background:rgba(56,228,255,.14);border-color:rgba(56,228,255,.55);color:var(--cy)}
+.ufpill.on span{opacity:1}
+/* TradingView Lightweight Chart dans les fiches */
+.utv-wrap{margin:10px 0 6px;background:#070b10;border:1px solid var(--rowl);border-radius:12px;overflow:hidden}
+.utv-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;background:#0b111a;border-bottom:1px solid var(--rowl);font:500 11.5px var(--mono)}
+.utv-read b{color:#eef6ff;font-weight:700;margin-right:5px}
+.utv-hint{font-size:9.5px;color:var(--mut)}
+.utv-box{width:100%;height:220px;touch-action:pan-y}
+.utv-leg{display:flex;flex-wrap:wrap;gap:10px;padding:6px 10px;background:#0b111a;border-top:1px solid var(--rowl);font:600 9.5px var(--mono);color:#9eb2c6}
+.utv-t{display:inline-flex;align-items:center;gap:4px}
+.utv-t i{width:10px;height:2px;border-radius:2px;display:inline-block}
+
+.chrome{position:sticky;top:0;z-index:10;background:rgba(6,9,14,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.chrome .top,.chrome .mktstrip,.chrome .topseg-wrap{position:static;top:auto;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
+.chrome .mktstrip{background:rgba(9,14,21,.85)}

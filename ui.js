@@ -158,6 +158,248 @@ function U_pfRangeBar(pru, priceEur, target, compact) {
     '</div></div>';
 }
 
+
+// ---------- v23 : TradingView Lightweight Charts, Jauge Météo Marché, Heatmap 5j & Filtres Rapides
+var U_TV_CHART = null;
+var U_TV_RO = null;
+var U_TV_PENDING = null;
+var U_FILTER = "all";
+
+function U_destroyTvChart() {
+  if (U_TV_RO) { try { U_TV_RO.disconnect(); } catch (e) {} U_TV_RO = null; }
+  if (U_TV_CHART) { try { U_TV_CHART.remove(); } catch (e) {} U_TV_CHART = null; }
+  U_TV_PENDING = null;
+}
+
+function U_tvChartHtml(chart60, opts, fallbackSpark) {
+  if (!chart60 || chart60.length < 5 || typeof window.LightweightCharts === "undefined") {
+    return fallbackSpark ? U_chart(fallbackSpark, 165, opts) : "";
+  }
+  var id = "utv-" + (++U_N);
+  U_TV_PENDING = { id: id, data: chart60, opts: opts || {} };
+  var last = chart60[chart60.length - 1], first = chart60[0];
+  var chg = first[1] ? (last[1] / first[1] - 1) * 100 : null;
+  var tags = '<span class="utv-t"><i style="background:#38e4ff"></i>MM20</span>';
+  if (opts && opts.pru) tags += '<span class="utv-t"><i style="background:#f59e0b"></i>PRU ' + U_f(opts.pru) + '€</span>';
+  if (opts && opts.target) tags += '<span class="utv-t"><i style="background:#22c55e"></i>Obj ' + U_f(opts.target) + '€</span>';
+  if (opts && opts.alert) tags += '<span class="utv-t"><i style="background:#ef4444"></i>Alerte ' + U_f(opts.alert) + '€</span>';
+  return '<div class="utv-wrap">' +
+    '<div class="utv-bar"><span class="utv-read" id="' + id + '-r"><b>' + U_f(last[1]) + ' €</b> <span class="' + U_cl(chg) + '">' + U_pc(chg) + ' (60j)</span></span><span class="utv-hint">Glisse le doigt</span></div>' +
+    '<div class="utv-box" id="' + id + '"></div>' +
+    '<div class="utv-leg">' + tags + '</div></div>';
+}
+
+function U_mountTvChart() {
+  var cfg = U_TV_PENDING;
+  if (!cfg || typeof window.LightweightCharts === "undefined") return;
+  var el = document.getElementById(cfg.id);
+  if (!el) return;
+  U_destroyTvChart();
+  var LC = window.LightweightCharts;
+  var data = cfg.data, opts = cfg.opts || {};
+  var up = data[data.length - 1][1] >= data[0][1];
+  var lineCol = up ? "#00e68a" : "#ff4766";
+  var chart = LC.createChart(el, {
+    width: el.clientWidth || 320,
+    height: 220,
+    layout: { background: { type: "solid", color: "#070b10" }, textColor: "#7c8fa3", fontFamily: "JetBrains Mono, monospace", fontSize: 10 },
+    grid: { vertLines: { color: "rgba(25,35,48,.55)" }, horzLines: { color: "rgba(25,35,48,.55)" } },
+    rightPriceScale: { borderColor: "#192330", scaleMargins: { top: 0.1, bottom: 0.26 } },
+    timeScale: { borderColor: "#192330", timeVisible: false },
+    crosshair: { mode: LC.CrosshairMode ? LC.CrosshairMode.Normal : 0 },
+    handleScroll: { mouseWheel: false, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
+    handleScale: { mouseWheel: false, pinch: true, axisPressedMouseMove: false }
+  });
+  var area = chart.addAreaSeries({
+    lineColor: lineCol,
+    topColor: up ? "rgba(0,230,138,.26)" : "rgba(255,71,102,.24)",
+    bottomColor: "rgba(7,11,16,0)",
+    lineWidth: 2,
+    priceLineVisible: false,
+    lastValueVisible: true
+  });
+  var pData = data.map(function (r) { return { time: r[0], value: Number(r[1]) }; });
+  area.setData(pData);
+
+  // MM20 line
+  if (data.length >= 20) {
+    var maData = [];
+    for (var i = 19; i < data.length; i++) {
+      var sum = 0;
+      for (var j = i - 19; j <= i; j++) sum += Number(data[j][1]);
+      maData.push({ time: data[i][0], value: Number((sum / 20).toFixed(3)) });
+    }
+    var maSeries = chart.addLineSeries({ color: "#38e4ff", lineWidth: 1.4, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false });
+    maSeries.setData(maData);
+  }
+
+  // Volume histogram in bottom 22%
+  var hasVol = data.some(function (r) { return r[2] > 0; });
+  if (hasVol) {
+    var vol = chart.addHistogramSeries({ priceFormat: { type: "volume" }, priceScaleId: "" });
+    vol.priceScale().applyOptions({ scaleMargins: { top: 0.78, bottom: 0 } });
+    vol.setData(data.map(function (r, idx) {
+      var prev = idx > 0 ? data[idx - 1][1] : r[1];
+      return { time: r[0], value: Number(r[2] || 0), color: r[1] >= prev ? "rgba(0,230,138,.32)" : "rgba(255,71,102,.32)" };
+    }));
+  }
+
+  // Horizontal reference lines (PRU, Alerte -8%, Objectif, Entrée)
+  var LS = LC.LineStyle || { Dashed: 2, Dotted: 1 };
+  if (opts.pru > 0) area.createPriceLine({ price: Number(opts.pru), color: "#f59e0b", lineWidth: 1.5, lineStyle: LS.Dashed, axisLabelVisible: true, title: "PRU" });
+  if (opts.alert > 0) area.createPriceLine({ price: Number(opts.alert), color: "#ef4444", lineWidth: 1.2, lineStyle: LS.Dotted, axisLabelVisible: true, title: "Alerte −8%" });
+  if (opts.target > 0) area.createPriceLine({ price: Number(opts.target), color: "#22c55e", lineWidth: 1.5, lineStyle: LS.Dashed, axisLabelVisible: true, title: "Obj." });
+  if (opts.entry > 0) area.createPriceLine({ price: Number(opts.entry), color: "#f59e0b", lineWidth: 1.2, lineStyle: LS.Dashed, axisLabelVisible: true, title: "Entrée" });
+
+  // Interactive crosshair readout
+  var readEl = document.getElementById(cfg.id + "-r");
+  var defHtml = readEl ? readEl.innerHTML : "";
+  var byTime = {};
+  data.forEach(function (r) { byTime[r[0]] = r; });
+  chart.subscribeCrosshairMove(function (param) {
+    if (!readEl) return;
+    if (!param || !param.time) { readEl.innerHTML = defHtml; return; }
+    var row = byTime[String(param.time)];
+    if (!row) return;
+    var volTxt = row[2] > 0 ? (" · vol " + (row[2] >= 1e6 ? U_f(row[2] / 1e6, 1) + "M" : row[2] >= 1e3 ? U_f(row[2] / 1e3, 0) + "k" : row[2])) : "";
+    readEl.innerHTML = '<b>' + U_f(row[1]) + ' €</b> <span class="mut">' + U_e(U_frDateShort(row[0])) + volTxt + '</span>';
+  });
+
+  chart.timeScale().fitContent();
+  U_TV_CHART = chart;
+  if (typeof ResizeObserver !== "undefined") {
+    U_TV_RO = new ResizeObserver(function () {
+      if (U_TV_CHART && el.clientWidth > 0) U_TV_CHART.applyOptions({ width: el.clientWidth });
+    });
+    U_TV_RO.observe(el);
+  }
+}
+
+function U_marketGauge(d, items) {
+  var vixObj = (d && d.market && d.market.vix) || {};
+  var vix = vixObj.last != null ? Number(vixObj.last) : null;
+  var fng = (d && d.market && d.market.fng_crypto) || null;
+  // Score 0 (Peur extrême) -> 100 (Euphorie) derived from VIX (35 -> 0, 12 -> 100)
+  var score = vix != null ? Math.max(0, Math.min(100, (35 - vix) / (35 - 12) * 100)) : 50;
+  var mood, moodCls, note;
+  if (vix == null) { mood = "Indisponible"; moodCls = "mut"; note = "Indice VIX indisponible aujourd'hui."; }
+  else if (vix <= 14) { mood = "Euphorie"; moodCls = "cy"; note = "Volatilité très basse · marchés très confiants."; }
+  else if (vix <= 19) { mood = "Marché calme"; moodCls = "pos"; note = "Climat sain pour les actions US."; }
+  else if (vix <= 25) { mood = "Prudence"; moodCls = "warn"; note = "Nervosité modérée · privilégier les reprises confirmées."; }
+  else { mood = "Tension élevée"; moodCls = "neg"; note = "Forte peur (VIX > 25) · mouvements brusques possibles."; }
+
+  var angle = -90 + (score / 100) * 180;
+  var gCount = items.filter(function (x) { return x.light === "green"; }).length;
+  var repCount = items.filter(function (x) { return x.light === "green" && x.timing && x.timing.state === "reprise"; }).length;
+  var oc = U_overCap();
+  var ocChip = (oc && oc.length) ? '<span class="ukpi-w">⚠️ ' + U_e(oc[0].family.split(" ")[0]) + ' ' + U_f(oc[0].pct, 0) + '%</span>' : "";
+
+  return '<div class="ugauge">' +
+    '<div class="ugauge-top">' +
+      '<div class="ugauge-svg">' +
+        '<svg viewBox="0 0 120 70" aria-hidden="true">' +
+          '<defs><linearGradient id="ugarc" x1="0%" y1="0%" x2="100%" y2="0%">' +
+            '<stop offset="0%" stop-color="#ff4766"/><stop offset="38%" stop-color="#ffb020"/>' +
+            '<stop offset="72%" stop-color="#00e68a"/><stop offset="100%" stop-color="#38e4ff"/>' +
+          '</linearGradient></defs>' +
+          '<path d="M 14 60 A 46 46 0 0 1 106 60" fill="none" stroke="#182330" stroke-width="9" stroke-linecap="round"/>' +
+          '<path d="M 14 60 A 46 46 0 0 1 106 60" fill="none" stroke="url(#ugarc)" stroke-width="9" stroke-linecap="round"/>' +
+          '<g transform="rotate(' + angle.toFixed(1) + ' 60 60)">' +
+            '<line x1="60" y1="60" x2="60" y2="20" stroke="#eef5fc" stroke-width="2.4" stroke-linecap="round"/>' +
+          '</g>' +
+          '<circle cx="60" cy="60" r="4.5" fill="#eef5fc"/>' +
+        '</svg>' +
+      '</div>' +
+      '<div class="ugauge-info">' +
+        '<div class="ugauge-k">MÉTÉO MARCHÉ</div>' +
+        '<div class="ugauge-v ' + moodCls + '">' + U_e(mood) + '</div>' +
+        '<div class="ugauge-pills">' +
+          (vix != null ? '<span class="upill">VIX <b>' + U_f(vix, 1) + '</b></span>' : "") +
+          (fng && fng.value != null ? '<span class="upill">F&amp;G Crypto <b>' + U_e(fng.value) + '</b></span>' : "") +
+        '</div>' +
+        '<div class="ugauge-n">' + U_e(note) + '</div>' +
+      '</div>' +
+    '</div>' +
+    '<div class="ukpi"><span><b>' + gCount + '</b> verte' + (gCount > 1 ? "s" : "") + '</span><i>·</i><span><b>' + repCount + '</b> en reprise</span><i>·</i><span><b>' + items.length + '</b> analysées</span>' + ocChip + '</div>' +
+  '</div>';
+}
+
+function U_heatTone(p) {
+  if (p == null || isNaN(p)) return "h-neu";
+  if (p >= 4) return "h-up2";
+  if (p >= 1) return "h-up1";
+  if (p <= -4) return "h-dn2";
+  if (p <= -1) return "h-dn1";
+  return "h-neu";
+}
+
+function U_heatmap(items) {
+  if (!items || !items.length) return "";
+  var top = items.slice(0, 12);
+  var tiles = top.map(function (x, i) {
+    var p5 = (x.timing && x.timing.ret_5d != null) ? x.timing.ret_5d : U_chg(x.spark, 5);
+    var sid = U_reg(function () { return U_stockSheet(x); });
+    var meta = (x.score != null ? x.score : "—") + (x.timing && x.timing.rel_vol != null ? " · ×" + U_f(x.timing.rel_vol, 1) : "");
+    return '<div class="uhtile ' + U_heatTone(p5) + (i < 3 ? " feat" : "") + (x.light === "green" ? " is-g" : "") + '" role="button" tabindex="0" data-sheet="' + sid + '">' +
+      '<div class="uhtk">' + U_e(x.ticker) + '</div>' +
+      '<div class="uhpc">' + U_pc(p5) + '</div>' +
+      '<div class="uhm">' + U_e(meta) + '</div>' +
+    '</div>';
+  }).join("");
+  return '<div class="uheat"><div class="uheat-h"><span>HEATMAP 5J · TOP 12</span><span class="mut">Touche un titre</span></div><div class="uheat-grid">' + tiles + '</div></div>';
+}
+
+function U_filterMatch(x, key) {
+  if (key === "buy") return x.light === "green" && !(x.entry && x.entry.too_high);
+  if (key === "reprise") return !!(x.timing && x.timing.state === "reprise");
+  if (key === "vol") return !!(x.timing && x.timing.rel_vol != null && x.timing.rel_vol >= 1.5);
+  if (key === "no_energy") return (x.sector_family || "") !== "Énergie & transport pétrolier";
+  if (key === "earnings") return !!(x.earnings && x.earnings.days != null && x.earnings.days >= 0 && x.earnings.days <= 45);
+  return true;
+}
+
+function U_renderStockList(items, filterKey) {
+  var colHead = '<div class="ucolh"><span>TITRE · SIGNAL</span><span>COURBE</span><span>COURS / 5J</span></div>';
+  if (filterKey && filterKey !== "all") {
+    var matched = items.filter(function (x) { return U_filterMatch(x, filterKey); });
+    if (!matched.length) return '<div class="uempty">Aucune action ne correspond à ce filtre aujourd\'hui.</div>';
+    return '<div class="ulist">' + colHead + matched.map(U_stockRow).join("") + '</div>';
+  }
+  var g = items.filter(function (x) { return x.light === "green"; });
+  var buy = g.filter(function (x) { return !(x.entry && x.entry.too_high); }), wait = g.filter(function (x) { return x.entry && x.entry.too_high; });
+  var rest = items.filter(function (x) { return x.light !== "green"; });
+  var h = U_sec("buy", "À acheter", buy.length);
+  h += buy.length ? '<div class="ulist">' + colHead + buy.map(U_stockRow).join("") + '</div>' : '<div class="uempty">' + (g.length ? "Aucune action au bon prix aujourd\'hui : les vertes sont trop proches de leur plus haut." : "Aucune action verte aujourd\'hui.") + '</div>';
+  if (wait.length) h += U_sec("wait", "Attendre un repli", wait.length) + '<div class="ulist">' + colHead + wait.map(U_stockRow).join("") + '</div>';
+  h += U_sec("other", "Autres", rest.length) + '<details class="ufold"><summary>Voir les ' + rest.length + ' autres actions analysées</summary><div class="ulist">' + colHead + rest.map(U_stockRow).join("") + '</div></details>';
+  return h;
+}
+
+function U_filterBar(items) {
+  var defs = [
+    ["all", "Tous"],
+    ["buy", "À acheter"],
+    ["reprise", "Reprise"],
+    ["vol", "Gros vol."],
+    ["no_energy", "Hors énergie"],
+    ["earnings", "Résultats"]
+  ];
+  return '<div class="ufilters" id="ufilters" role="tablist" aria-label="Filtres rapides">' + defs.map(function (f) {
+    var cnt = f[0] === "all" ? items.length : items.filter(function (x) { return U_filterMatch(x, f[0]); }).length;
+    return '<button type="button" class="ufpill' + (U_FILTER === f[0] ? " on" : "") + '" data-flt="' + f[0] + '">' + U_e(f[1]) + ' <span>' + cnt + '</span></button>';
+  }).join("") + '</div>';
+}
+
+document.addEventListener("click", function (ev) {
+  var b = ev.target.closest && ev.target.closest("[data-flt]");
+  if (!b || !U_D || !U_D.stocks) return;
+  U_FILTER = b.getAttribute("data-flt") || "all";
+  var bar = document.getElementById("ufilters");
+  if (bar) bar.querySelectorAll(".ufpill").forEach(function (x) { x.classList.toggle("on", x === b); });
+  var box = document.getElementById("ustock-list");
+  if (box) box.innerHTML = U_renderStockList(U_D.stocks.items || [], U_FILTER);
+});
+
 // ---------- Salle de marché (v22) : bandeau marché + fil d'alertes scanner/positions
 function U_renderTickerStrip(d) {
   var el = document.getElementById("mktstrip");
@@ -267,7 +509,8 @@ function U_stockSheet(x) {
   var c1 = U_chg(x.spark, 22);
   var h = U_head(x.ticker, null, x.ticker, U_short(x.name) + " · " + (x.exchange || "") + (x.sector_family ? " · " + x.sector_family : ""), U_f(x.price_eur) + " €",
     '<div class="usub">' + (x.currency && x.currency !== "EUR" ? U_f(x.price, 2) + " " + U_e(x.currency) : "") + '</div>', U_badge(st[0], st[1]));
-  h += U_chart(x.spark, 180);
+  var tvOpts = { target: t.price_eur || null, entry: (st[0] === "wait" && e.entry_eur) ? e.entry_eur : null };
+  h += U_tvChartHtml(x.chart_60d, tvOpts, x.spark);
   var metaHtml = "";
   if (x.timing) metaHtml += '<div class="umeta-row">' + U_timingBadge(x.timing, true) + '</div>';
   if (x.earnings) metaHtml += '<div class="umeta-row">' + U_earningsChip(x.earnings, false) + '</div>';
@@ -337,13 +580,9 @@ window.stocks = function (d) {
   var buy = g.filter(function (x) { return !(x.entry && x.entry.too_high); }), wait = g.filter(function (x) { return x.entry && x.entry.too_high; });
   var rest = items.filter(function (x) { return x.light !== "green"; });
   U_renderTickerStrip(d);
-  var colHead = '<div class="ucolh"><span>TITRE · SIGNAL</span><span>COURBE</span><span>COURS / 5J</span></div>';
-  var h = U_scannerAlerts(items) + U_month(d);
-  h += U_sec("buy", "À acheter", buy.length);
-  h += buy.length ? '<div class="ulist">' + colHead + buy.map(U_stockRow).join("") + '</div>' : '<div class="uempty">' + (g.length ? "Aucune action au bon prix aujourd'hui : les vertes sont trop proches de leur plus haut." : "Aucune action verte aujourd'hui.") + '</div>';
-  if (wait.length) h += U_sec("wait", "Attendre un repli", wait.length) + '<div class="ulist">' + colHead + wait.map(U_stockRow).join("") + '</div>';
-  h += U_sec("other", "Autres", rest.length) + '<details class="ufold"><summary>Voir les ' + rest.length + ' autres actions analysées</summary>' + U_list(rest.map(U_stockRow)) + '</details>';
-  h += '<div class="unote">' + U_e(s.screened) + ' actions passent le filtre aujourd\'hui. Couleur du point = secteur. Papier : ce n\'est pas un ordre d\'achat.</div>';
+  var h = U_marketGauge(d, items) + U_scannerAlerts(items) + U_heatmap(items) + U_filterBar(items);
+  h += '<div id="ustock-list">' + U_renderStockList(items, U_FILTER) + '</div>';
+  h += '<div class="unote">' + U_e(s.screened) + ' actions passent le filtre aujourd\'hui. Papier : ce n\'est pas un ordre d\'achat.</div>';
   return h;
 };
 // ---------- CW8
@@ -449,8 +688,10 @@ function U_pfSheet(k, a, l) {
   if (!t && ri && ri.it.adapted_target) t = ri.it.adapted_target;
   var PRU = l && l.pru_eur != null ? +l.pru_eur : (a && a.q ? a.c / a.q : null);
   var pfSpark = (l && l.spark && l.spark.length >= 2) ? l.spark : (ri && ri.spark ? ri.spark : null);
-  var lv = (a.kind === "stock" && PRU) ? { pru: PRU, target: (t && t.pct != null) ? (t.price_eur || PRU * (1 + t.pct / 100)) : null } : null;
-  if (pfSpark) h += U_chart(pfSpark, 160, lv);
+  var pfChart60 = (l && l.chart_60d && l.chart_60d.length >= 5) ? l.chart_60d : (ri && ri.it && ri.it.chart_60d ? ri.it.chart_60d : null);
+  var lv = (a.kind === "stock" && PRU) ? { pru: PRU, alert: PRU * 0.92, target: (t && t.pct != null) ? (t.price_eur || PRU * (1 + t.pct / 100)) : null } : null;
+  if (pfChart60 && typeof window.LightweightCharts !== "undefined") h += U_tvChartHtml(pfChart60, lv, pfSpark);
+  else if (pfSpark) h += U_chart(pfSpark, 160, lv);
   var pnl = rv.value != null ? rv.value - rv.cost : null, pnlp = l && l.pnl_pct != null ? l.pnl_pct : (rv.value != null && rv.cost ? (rv.value / rv.cost - 1) * 100 : null);
   var tiles = [U_tile("Valeur", U_f(rv.value) + " €", "investi " + U_f(rv.cost) + " €"), U_tile("Gain ou perte", '<span class="' + U_cl(pnl) + '">' + U_eu(pnl) + '</span>', U_pc(pnlp) + (l && l.pru_eur != null ? " · PRU " + U_f(l.pru_eur) + " €" : ""))];
   if (t && t.pct != null && PRU && a.kind !== "crypto") tiles.push(U_tile("🎯 Objectif adapté", '<span class="pos">+' + U_f(t.pct, 0) + ' %</span> → ' + U_f(PRU * (1 + t.pct / 100)) + ' €', (pnlp != null ? U_pc(pnlp) + " sur +" + U_f(t.pct, 0) + " %" : "") + (pfIsIntel(k, a, l) ? " · Intel bloqué jusqu'en mars 2027" : " · depuis ton PRU"), "", pnlp != null ? pnlp / t.pct * 100 : 0));
@@ -542,15 +783,18 @@ window.pfRender = function () {
 var U_sheetOpen = false;
 function U_open(id) {
   var fn = U_SH[id]; if (!fn) return;
+  U_destroyTvChart();
   var sh = document.getElementById("usheet");
   sh.querySelector(".usbody").innerHTML = fn();
   sh.scrollTop = 0; sh.style.transform = "";
   document.body.classList.add("usheet-on");
+  if (U_TV_PENDING) setTimeout(U_mountTvChart, 40);
   if (!U_sheetOpen) { U_sheetOpen = true; try { history.pushState({ usheet: 1 }, ""); } catch (x) { } }
 }
 function U_close(fromPop) {
   if (!U_sheetOpen) return;
   U_sheetOpen = false;
+  U_destroyTvChart();
   var sh = document.getElementById("usheet"); sh.style.transform = "";
   document.body.classList.remove("usheet-on");
   if (!fromPop && history.state && history.state.usheet) { try { history.back(); } catch (x) { } }
@@ -598,7 +842,7 @@ function U_afterData() {
   if (ch) try { localStorage.setItem("ri_seen", JSON.stringify(seen)); } catch (x) { }
 }
 document.addEventListener("click", function (ev) {
-  var b = ev.target.closest && ev.target.closest("#tabs button");
+  var b = ev.target.closest && ev.target.closest("#tabs button,#info-btn");
   if (!b) return;
   U_close();
   var k = b.dataset.tab, s = U_sigs(), seen = U_seen();
