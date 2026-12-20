@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-20T17:03:10+01:00",
+ "updated_at": "2026-12-20T17:05:14+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -386,7 +386,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-20T07:24:46.729970+00:00",
-  "age_h": 8.6,
+  "age_h": 8.7,
   "stale": false,
   "items": [
    {
@@ -426,7 +426,7 @@
    "fng": 13,
    "regime": "stabilisation"
   },
-  "eth_eur": 1437.3,
+  "eth_eur": 1436.06,
   "vetoes": [
    "V3 hack ≥ 100 M$ : « Binance’s $6.3 billion hack puts a fake blockchain startup in the spotlight - Crypto News »",
    "V3 hack ≥ 100 M$ : « State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion — a single heist a »",
@@ -779,7 +779,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,1 % (5j) · vol, ×2,4",
+     "note": "au-dessus MM10 · +6,1 % (5j) · vol. ×2,4",
      "ret_5d": 6.1,
      "above_ma5": true,
      "above_ma10": true,
@@ -1168,7 +1168,7 @@
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · +1,1 % (5j) · vol, ×2,7",
+     "note": "sous MM10 · +1,1 % (5j) · vol. ×2,7",
      "ret_5d": 1.1,
      "above_ma5": true,
      "above_ma10": false,
@@ -1557,7 +1557,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +1,8 % (5j) · vol, ×1,2",
+     "note": "au-dessus MM10 · +1,8 % (5j) · vol. ×1,2",
      "ret_5d": 1.8,
      "above_ma5": true,
      "above_ma10": true,
@@ -1946,7 +1946,7 @@
     "timing": {
      "state": "baisse",
      "label": "En baisse · attendre",
-     "note": "sous MM10 · −3,9 % (5j) · vol, ×2,4",
+     "note": "sous MM10 · −3,9 % (5j) · vol. ×2,4",
      "ret_5d": -3.9,
      "above_ma5": true,
      "above_ma10": false,
@@ -2335,7 +2335,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +0,1 % (5j) · vol, ×3,2",
+     "note": "au-dessus MM10 · +0,1 % (5j) · vol. ×3,2",
      "ret_5d": 0.1,
      "above_ma5": true,
      "above_ma10": true,
@@ -2724,7 +2724,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +2,1 % (5j) · vol, ×2,9",
+     "note": "au-dessus MM10 · +2,1 % (5j) · vol. ×2,9",
      "ret_5d": 2.1,
      "above_ma5": true,
      "above_ma10": true,
@@ -3020,7 +3020,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +4,3 % (5j) · vol, ×1,8",
+     "note": "au-dessus MM10 · +4,3 % (5j) · vol. ×1,8",
      "ret_5d": 4.3,
      "above_ma5": true,
      "above_ma10": true,
@@ -3316,7 +3316,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,7 % (5j) · vol, ×3,6",
+     "note": "au-dessus MM10 · +6,7 % (5j) · vol. ×3,6",
      "ret_5d": 6.7,
      "above_ma5": true,
      "above_ma10": true,
@@ -3612,7 +3612,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +3,7 % (5j) · vol, ×0,8",
+     "note": "au-dessus MM10 · +3,7 % (5j) · vol. ×0,8",
      "ret_5d": 3.7,
      "above_ma5": true,
      "above_ma10": true,
@@ -3908,7 +3908,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,0 % (5j) · vol, ×5,4",
+     "note": "au-dessus MM10 · +6,0 % (5j) · vol. ×5,4",
      "ret_5d": 6.0,
      "above_ma5": true,
      "above_ma10": true,
@@ -4204,7 +4204,7 @@
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · −1,0 % (5j) · vol, ×3,0",
+     "note": "sous MM10 · −1,0 % (5j) · vol. ×3,0",
      "ret_5d": -1.0,
      "above_ma5": true,
      "above_ma10": false,
@@ -4500,7 +4500,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +7,5 % (5j) · vol, ×2,4",
+     "note": "au-dessus MM10 · +7,5 % (5j) · vol. ×2,4",
      "ret_5d": 7.5,
      "above_ma5": true,
      "above_ma10": true,
@@ -4796,7 +4796,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,9 % (5j) · vol, ×3,6",
+     "note": "au-dessus MM10 · +6,9 % (5j) · vol. ×3,6",
      "ret_5d": 6.9,
      "above_ma5": true,
      "above_ma10": true,
@@ -5031,10 +5031,10 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdXo3QjdLVWdQckFVODBzS1BJMUd1LW5VcjF3TW0zaDlkbE16VXRWLVY0Z0RMY0ZJb1Q5Ynk0V2xOVmxCRFpzWkkzTHJRM2pnQ050NWRhYnpMZkpEZlVyeUpzUTJhcU80bng2UnQ0akZjb0RNTVhkRVFSSnJBNVJXWm9majNZNDNWRURXQkRfWVlyREN0?oc=5"
      },
      {
-      "title": "International Seaways, Inc. (INSW) stock price, news, quote and history - Yahoo Finance Singapore",
+      "title": "7 Tanker Stocks to Watch in 2027 - Investing.com",
       "source": null,
-      "date": "2026-12-17T13:09:36+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Selc5Smg0Y1E4TVRsY3Y4WTMzODJRVmh1WFlhQnZTVHUtMVRta0RuczN5aElMaENfSTA3VzZSWVFqejVJcGVEZ3NfMzZ1OVlhb2c?oc=5"
+      "date": "2026-12-19T11:11:34+00:00",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUtuWWZ1eE5RWFphYmk1dUNQRllBaFgzLUo0U01IRFFEaXM5aThKV2plaFc1NFZqMlEzTmxjajZiMEQzRVBpdEkwM0U5WE9kU0tRUFZFaHNFQ1VYcmVMSG5wZ2dfX1pHak55c3RLOURSNmh5QldxZlFDemZ6X2lfN3BSaw?oc=5"
      }
     ],
     "reddit": null,
@@ -5088,7 +5088,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +2,8 % (5j) · vol, ×1,6",
+     "note": "au-dessus MM10 · +2,8 % (5j) · vol. ×1,6",
      "ret_5d": 2.8,
      "above_ma5": true,
      "above_ma10": true,
@@ -5380,7 +5380,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +10,1 % (5j) · vol, ×1,5",
+     "note": "au-dessus MM10 · +10,1 % (5j) · vol. ×1,5",
      "ret_5d": 10.1,
      "above_ma5": true,
      "above_ma10": true,
@@ -5652,7 +5652,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,6 % (5j) · vol, ×1,5",
+     "note": "au-dessus MM10 · +6,6 % (5j) · vol. ×1,5",
      "ret_5d": 6.6,
      "above_ma5": true,
      "above_ma10": true,
@@ -5924,7 +5924,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +4,7 % (5j) · vol, ×2,0",
+     "note": "au-dessus MM10 · +4,7 % (5j) · vol. ×2,0",
      "ret_5d": 4.7,
      "above_ma5": true,
      "above_ma10": true,
@@ -6215,7 +6215,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +3,0 % (5j) · vol, ×1,3",
+     "note": "au-dessus MM10 · +3,0 % (5j) · vol. ×1,3",
      "ret_5d": 3.0,
      "above_ma5": true,
      "above_ma10": true,
@@ -6507,7 +6507,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,5 % (5j) · vol, ×0,9",
+     "note": "au-dessus MM10 · +6,5 % (5j) · vol. ×0,9",
      "ret_5d": 6.5,
      "above_ma5": true,
      "above_ma10": true,
@@ -6780,7 +6780,7 @@
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "au-dessus MM10 · −0,5 % (5j) · vol, ×1,5",
+     "note": "au-dessus MM10 · −0,5 % (5j) · vol. ×1,5",
      "ret_5d": -0.5,
      "above_ma5": true,
      "above_ma10": true,
@@ -7071,7 +7071,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +3,4 % (5j) · vol, ×2,2",
+     "note": "au-dessus MM10 · +3,4 % (5j) · vol. ×2,2",
      "ret_5d": 3.4,
      "above_ma5": true,
      "above_ma10": true,
@@ -7362,7 +7362,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +2,0 % (5j) · vol, ×2,9",
+     "note": "au-dessus MM10 · +2,0 % (5j) · vol. ×2,9",
      "ret_5d": 2.0,
      "above_ma5": true,
      "above_ma10": true,
@@ -7634,7 +7634,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +0,2 % (5j) · vol, ×1,5",
+     "note": "au-dessus MM10 · +0,2 % (5j) · vol. ×1,5",
      "ret_5d": 0.2,
      "above_ma5": true,
      "above_ma10": true,
@@ -7906,7 +7906,7 @@
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · −0,4 % (5j) · vol, ×1,5",
+     "note": "sous MM10 · −0,4 % (5j) · vol. ×1,5",
      "ret_5d": -0.4,
      "above_ma5": true,
      "above_ma10": false,
@@ -8198,7 +8198,7 @@
     "timing": {
      "state": "baisse",
      "label": "En baisse · attendre",
-     "note": "sous MM10 · −2,5 % (5j) · vol, ×2,2",
+     "note": "sous MM10 · −2,5 % (5j) · vol. ×2,2",
      "ret_5d": -2.5,
      "above_ma5": true,
      "above_ma10": false,
@@ -8490,7 +8490,7 @@
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · −1,0 % (5j) · vol, ×1,1",
+     "note": "sous MM10 · −1,0 % (5j) · vol. ×1,1",
      "ret_5d": -1.0,
      "above_ma5": true,
      "above_ma10": false,
@@ -8762,7 +8762,7 @@
     "timing": {
      "state": "baisse",
      "label": "En baisse · attendre",
-     "note": "sous MM10 · −1,6 % (5j) · vol, ×0,9",
+     "note": "sous MM10 · −1,6 % (5j) · vol. ×0,9",
      "ret_5d": -1.6,
      "above_ma5": true,
      "above_ma10": false,
@@ -9264,7 +9264,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +0,2 % (5j) · vol, ×0,9",
+     "note": "au-dessus MM10 · +0,2 % (5j) · vol. ×0,9",
      "ret_5d": 0.2,
      "above_ma5": true,
      "above_ma10": true,
@@ -9489,12 +9489,6 @@
     "altman": 4.71,
     "news": [
      {
-      "title": "Okeanis Eco Tankers Corp. (OET.OL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "source": null,
-      "date": "2026-12-15T16:39:30+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40WGJ4NjRMVHJkQnk1OWFLRTIwQkJPYkVDTDQ2d1M5NGJkbjBHU1VhNFJFZkpxMGxMN2daMXRGVm1SLVlzUkRJX3h1dEpRNkEydGpPMg?oc=5"
-     },
-     {
       "title": "Okeanis Eco Tankers: The Windfall Is Booked Into February But Not Beyond That (Hold) - Seeking Alpha",
       "source": null,
       "date": "2026-12-19T12:20:02+00:00",
@@ -9505,6 +9499,12 @@
       "source": null,
       "date": "2026-12-17T00:49:28+00:00",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkxjQTBHSlNNY2piZVdDMjZVZXZycmV2aWpSZC1hLXU0VmpOLUZWcFF1UDhQT2RsQzRINGdqbU5yQ0dra1oza3JMdmlMM1lnbHB0ZTFpRzF5dFE2TDUzbUNlUHBlZXhTaldBVEIzbURtMnZ6Qm1mS1lQOFQ5NEFuXzBSZWRpTGxRMzJrRmJyNFBJUzJXSFVCc1ZhdWt1WHNhcDdhZTJMTUZ2b2oyMGVjMmhlMXVwMGVFLWpJ?oc=5"
+     },
+     {
+      "title": "Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INSW - TradingView",
+      "source": null,
+      "date": "2026-12-14T21:30:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcWVkRXk0b01VZExqS050TTRjcDdYaGtwTkRZVEpyLVZETWpRM3JudWJmX013VmduZGRrd2VfWTdBdnNLZ3hXWVU3VTFqamRPWnAyUS1fWlpkY1F2U2MtYk1zNXhBTHZOSUVkbXQ5TXZIWVBKMlk0VHFIRnc3enFZRmlXY3lCWkVfT0JUSkNPVjdNZlJSUG9Qa01lSXhSRTZNUG0yLUVXRlJfNjBteTJuNjRQXzVrbVBob1dhUFVMUFJtM1VheC1pQ2JGSk5BVGJm?oc=5"
      }
     ],
     "reddit": null,
@@ -9558,7 +9558,7 @@
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +4,0 % (5j) · vol, ×1,3",
+     "note": "au-dessus MM10 · +4,0 % (5j) · vol. ×1,3",
      "ret_5d": 4.0,
      "above_ma5": true,
      "above_ma10": true,
@@ -13740,7 +13740,7 @@
   "Yahoo quoteSummary": "HTTP Error 404: Not Found",
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found"
  },
- "duration_s": 58.0,
+ "duration_s": 57.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -14486,7 +14486,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-20T17:03:10+01:00",
+  "updated_at": "2026-12-20T17:05:14+01:00",
   "as_of_close": "2026-12-18",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -14656,7 +14656,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14813,7 +14813,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14984,7 +14984,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15141,7 +15141,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -15298,7 +15298,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -15455,7 +15455,7 @@
       "altman": 4.16520298389415,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15612,7 +15612,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -15769,7 +15769,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -15926,7 +15926,7 @@
       "altman": 4.94,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -16074,7 +16074,7 @@
       "altman": 4.23,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -16177,7 +16177,7 @@
       "altman": 4.57,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -16280,7 +16280,7 @@
       "altman": 3.21,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -16440,7 +16440,7 @@
       "altman": 3.37,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:03:10+01:00"
+      "checked_at": "2026-12-20T17:05:14+01:00"
      }
     },
     "adapted_target_pct": 16,
