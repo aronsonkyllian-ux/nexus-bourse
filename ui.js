@@ -68,13 +68,86 @@ document.addEventListener("click", function (ev) {
   b.parentNode.querySelectorAll("button").forEach(function (x) { x.classList.toggle("on", x === b); });
 });
 function U_badge(k, t) { return '<span class="ubdg ' + k + '">' + U_e(t) + '</span>'; }
-// une ligne de liste : r = {sheet, tk, label, title, sub, sec, spark, price, chg, chgTxt, bk, bt}
+
+// ---------- Timing, Résultats, News & Barre Alerte→PRU→Objectif (v21)
+function U_frDateShort(iso) {
+  if (!iso) return "";
+  try {
+    var d = new Date(String(iso).slice(0, 10) + "T12:00:00Z");
+    if (isNaN(d.getTime())) return String(iso);
+    return d.toLocaleDateString("fr-FR", { day: "numeric", month: "short", timeZone: "UTC" });
+  } catch (e) { return String(iso); }
+}
+function U_timingBadge(tm, withNote) {
+  if (!tm || !tm.state) return "";
+  var ic = tm.state === "reprise" ? "↗ " : tm.state === "baisse" ? "↘ " : "→ ";
+  var h = '<span class="utimb ' + U_e(tm.state) + '">' + ic + U_e(tm.label || tm.state) + '</span>';
+  if (withNote && tm.note) h += '<div class="utimnote">' + U_e(tm.note) + '</div>';
+  return h;
+}
+function U_earningsChip(e, compact) {
+  if (!e || !e.date) return "";
+  var dStr = U_frDateShort(e.date);
+  var jStr = e.days === 0 ? "Aujourd'hui" : e.days === 1 ? "Demain" : (e.days > 1 ? "J-" + e.days : "");
+  var soon = e.soon || (e.days != null && e.days >= 0 && e.days <= 14);
+  var txt = compact
+    ? ("📅 " + dStr + (jStr ? " · " + jStr : ""))
+    : ("📅 Résultats : " + dStr + (jStr ? " (" + jStr + ")" : ""));
+  return '<span class="uearn' + (soon ? " soon" : "") + '">' + U_e(txt) + '</span>';
+}
+function U_newsBlock(news, openDef) {
+  if (!news || !news.length) return "";
+  var items = news.slice(0, 3).map(function (n) {
+    var meta = [n.source, n.date ? U_frDateShort(n.date) : ""].filter(Boolean).join(" · ");
+    var ttl = n.link
+      ? '<a href="' + U_e(n.link) + '" target="_blank" rel="noopener">' + U_e(n.title || "") + '</a>'
+      : U_e(n.title || "");
+    return '<div class="unews-item"><div class="unews-t">' + ttl + '</div>' + (meta ? '<div class="unews-m">' + U_e(meta) + '</div>' : "") + '</div>';
+  }).join("");
+  return '<details class="unews"' + (openDef ? " open" : "") + ' onclick="event.stopPropagation()"><summary>📰 Actualités (' + Math.min(3, news.length) + ')</summary><div class="unews-list">' + items + '</div></details>';
+}
+function U_pfRangeBar(pru, priceEur, target, compact) {
+  if (!pru || pru <= 0 || !target || target.pct == null || target.pct <= 0 || priceEur == null) return "";
+  var alertPct = -8;
+  var tgtPct = Number(target.pct);
+  var alertPx = pru * (1 + alertPct / 100);
+  var tgtPx = target.price_eur != null ? Number(target.price_eur) : pru * (1 + tgtPct / 100);
+  var span = tgtPct - alertPct;
+  var pruPos = ((0 - alertPct) / span) * 100;
+  var curPct = (priceEur / pru - 1) * 100;
+  var curPos = Math.max(0, Math.min(100, ((curPct - alertPct) / span) * 100));
+  var stat = "";
+  if (curPct >= tgtPct) stat = '<span class="upfstat ok">🎯 Objectif atteint</span>';
+  else if (curPct >= tgtPct * 0.8) stat = '<span class="upfstat ok">🎯 Proche objectif</span>';
+  else if (curPct <= alertPct) stat = '<span class="upfstat alert">🔴 Alerte −8 %</span>';
+  else if (curPct <= -6) stat = '<span class="upfstat warn">⚠️ Proche alerte</span>';
+  var dotCls = curPct >= 0 ? "pos" : (curPct <= -6 ? "alert" : "neg");
+  var head = (!compact || stat)
+    ? '<div class="upfbar-head"><span>' + (compact ? "" : "Suivi Alerte → PRU → Objectif") + '</span><span class="upfbar-right">' + stat + (!compact ? '<b class="' + U_cl(curPct) + '">' + U_pc(curPct) + '</b>' : "") + '</span></div>'
+    : "";
+  return '<div class="upfbar' + (compact ? " compact" : "") + '">' + head +
+    '<div class="upfbar-track" aria-label="Position entre alerte -8 %, PRU et objectif">' +
+      '<div class="upfbar-neg" style="width:' + pruPos.toFixed(1) + '%"></div>' +
+      '<div class="upfbar-pos" style="left:' + pruPos.toFixed(1) + '%;width:' + (100 - pruPos).toFixed(1) + '%"></div>' +
+      '<span class="upfbar-pru" style="left:' + pruPos.toFixed(1) + '%" title="PRU"></span>' +
+      '<span class="upfbar-dot ' + dotCls + '" style="left:' + curPos.toFixed(1) + '%" title="' + U_e(U_f(priceEur) + " € (" + U_pc(curPct) + ")") + '"></span>' +
+    '</div>' +
+    '<div class="upfbar-caps">' +
+      '<span class="cap-l">Alerte −8 %<b>' + U_f(alertPx) + ' €</b></span>' +
+      '<span class="cap-c">PRU<b>' + U_f(pru) + ' €</b></span>' +
+      '<span class="cap-r">Obj. +' + U_f(tgtPct, 0) + ' %<b>' + U_f(tgtPx) + ' €</b></span>' +
+    '</div></div>';
+}
+// une ligne de liste : r = {sheet, tk, label, title, sub, sec, spark, price, chg, chgTxt, bk, bt, extraBadges, subLine, foot}
 function U_row(r) {
-  if (r.price === "") return '<div class="urow simple" role="button" tabindex="0" data-sheet="' + r.sheet + '">' + U_mono(r.tk, r.label) + '<div class="unm"><div class="ut">' + U_e(r.title) + '</div><div class="us">' + U_e(r.sub || "") + '</div>' + (r.bt ? U_badge(r.bk, r.bt) : "") + '</div><span class="uchev">›</span></div>';
-  return '<div class="urow' + (r.cls ? ' ' + r.cls : '') + '" role="button" tabindex="0" data-sheet="' + r.sheet + '">' + U_mono(r.tk, r.label) +
-    '<div class="unm"><div class="ut">' + (r.sec ? '<i class="usec" style="background:' + U_secCol(r.sec) + '" title="' + U_e(r.sec) + '"></i>' : "") + U_e(r.title) + '</div><div class="us">' + U_e(r.sub || "") + '</div>' + (r.bt ? U_badge(r.bk, r.bt) : "") + '</div>' +
+  var bdgs = (r.bt ? U_badge(r.bk, r.bt) : "") + (r.extraBadges || "");
+  var bdgHtml = bdgs ? '<div class="ubadges">' + bdgs + '</div>' : "";
+  if (r.price === "") return '<div class="urow simple" role="button" tabindex="0" data-sheet="' + r.sheet + '">' + U_mono(r.tk, r.label) + '<div class="unm"><div class="ut">' + U_e(r.title) + '</div><div class="us">' + U_e(r.sub || "") + '</div>' + bdgHtml + (r.subLine || "") + '</div><span class="uchev">›</span></div>';
+  var main = '<div class="urow' + (r.cls ? ' ' + r.cls : '') + (r.foot ? ' has-foot' : '') + '" role="button" tabindex="0" data-sheet="' + r.sheet + '">' + U_mono(r.tk, r.label) +
+    '<div class="unm"><div class="ut">' + (r.sec ? '<i class="usec" style="background:' + U_secCol(r.sec) + '" title="' + U_e(r.sec) + '"></i>' : "") + U_e(r.title) + '</div><div class="us">' + U_e(r.sub || "") + '</div>' + bdgHtml + (r.subLine || "") + '</div>' +
     '<div class="uspk">' + (r.spark ? U_svg(r.spark, 30, 100, false) : "") + '</div>' +
     '<div class="upx"><div class="up">' + U_e(r.price) + '</div><div class="uc ' + U_cl(r.chg) + '">' + U_e(r.chgTxt != null ? r.chgTxt : U_pc(r.chg)) + '</div></div></div>';
+  return r.foot ? '<div class="urow-wrap">' + main + '<div class="urow-foot" data-sheet="' + r.sheet + '">' + r.foot + '</div></div>' : main;
 }
 function U_reg(fn) { var id = "s" + (++U_N); U_SH[id] = fn; return id; }
 function U_list(rows) { return '<div class="ulist">' + rows.join("") + '</div>'; }
@@ -98,6 +171,10 @@ function U_stockSheet(x) {
   var h = U_head(x.ticker, null, x.ticker, U_short(x.name) + " · " + (x.exchange || "") + (x.sector_family ? " · " + x.sector_family : ""), U_f(x.price_eur) + " €",
     '<div class="usub">' + (x.currency && x.currency !== "EUR" ? U_f(x.price, 2) + " " + U_e(x.currency) : "") + '</div>', U_badge(st[0], st[1]));
   h += U_chart(x.spark, 180);
+  var metaHtml = "";
+  if (x.timing) metaHtml += '<div class="umeta-row">' + U_timingBadge(x.timing, true) + '</div>';
+  if (x.earnings) metaHtml += '<div class="umeta-row">' + U_earningsChip(x.earnings, false) + '</div>';
+  if (metaHtml) h += '<div class="umetabox">' + metaHtml + '</div>';
   var tiles = [];
   if (t.pct != null) tiles.push(U_tile("🎯 Objectif adapté", '<span class="pos">+' + U_f(t.pct, 0) + ' %</span> → ' + U_f(t.price_eur) + ' €', "depuis le cours actuel · ≈ " + (t.months || 3) + " mois · volatilité " + U_f(t.vol_pct, 0) + " %/an", "", 0));
   if (st[0] === "wait") tiles.push(U_tile("Acheter en dessous de", U_f(e.entry_eur) + " €", (e.entry_local != null && x.currency !== "EUR" ? U_f(e.entry_local, 2) + " " + U_e(x.currency) + " · " : "") + U_pc(e.entry_gap_pct) + " pour y arriver", "wait"));
@@ -110,6 +187,7 @@ function U_stockSheet(x) {
     : st[0] === "buy" ? "Verte au radar et prix correct. Petite ligne possible (5 % max du budget, compte-titres), fractions possibles chez Trade Republic."
       : String(x.reason || "");
   h += U_expl(ex);
+  h += U_newsBlock(x.news, true);
   var held = U_held(x.ticker);
   if (held) h += '<div class="uverd"><div class="k">Ta ligne</div><b>Achat : ' + U_e(held.verdict) + '</b>' + (held.sell ? '<br><b>Vente : ' + U_e(held.sell.label) + '</b>' : "") + '</div>';
   var more = '<div class="sub">PER ' + fmt(x.pe) + ' · objectif analystes ' + (x.target_upside_pct == null ? "—" : U_pc(x.target_upside_pct)) + ' · 3 mois ' + U_pc(x.perf_3m) + ' · 12 mois ' + U_pc(x.perf_12m) + ' · cap. ' + fmt(x.market_cap_musd, 0) + ' M$</div>' +
@@ -120,7 +198,10 @@ function U_stockSheet(x) {
 }
 function U_stockRow(x) {
   var st = U_status(x);
-  return U_row({ sheet: U_reg(function () { return U_stockSheet(x); }), tk: x.ticker, title: x.ticker, sub: U_short(x.name), sec: x.sector_family, spark: x.spark, price: U_f(x.price_eur) + " €", chg: U_chg(x.spark, 22), bk: st[0], bt: st[1] });
+  var extra = U_timingBadge(x.timing, false) + U_earningsChip(x.earnings, true);
+  var subLine = (x.timing && x.timing.note && (st[0] === "buy" || st[0] === "wait"))
+    ? '<div class="utimnote">' + U_e(x.timing.note) + '</div>' : "";
+  return U_row({ sheet: U_reg(function () { return U_stockSheet(x); }), tk: x.ticker, title: x.ticker, sub: U_short(x.name), sec: x.sector_family, spark: x.spark, price: U_f(x.price_eur) + " €", chg: U_chg(x.spark, 22), bk: st[0], bt: st[1], extraBadges: extra, subLine: subLine });
 }
 function U_overCap() { var v = (typeof PFS !== "undefined") && PFS.data && PFS.data.verdicts; var sc = v && v.sector_cap; if (!sc || !sc.families) return null; return sc.families.filter(function (f) { return f.over_cap; }); }
 function U_month(d) {
@@ -270,11 +351,18 @@ function U_pfSheet(k, a, l) {
   if (l && l.entry && l.entry.too_high) tiles.push(U_tile("Renforcer en dessous de", U_f(l.entry.entry_eur) + " €", U_pc(l.entry.entry_gap_pct) + " pour y arriver", "wait"));
   else if (l && l.entry) tiles.push(U_tile("Plus haut 52 sem.", U_f(l.entry.high_52w_eur) + " €", "cours " + U_pc(l.entry.pct_from_high) + " · prix OK"));
   if (ri && ri.kind === "stock" && ri.it.score != null) tiles.push(U_tile("Score radar", U_f(ri.it.score, 0) + '<small>/100</small>', null, "", ri.it.score));
+  var pxEur = l && l.price_eur != null ? Number(l.price_eur) : (rv.value != null && a.q ? rv.value / a.q : null);
+  if (a.kind === "stock" && PRU && pxEur != null && t && t.pct != null) h += U_pfRangeBar(PRU, pxEur, t, false);
+  var pfMeta = "";
+  if (l && l.earnings) pfMeta += '<div class="umeta-row">' + U_earningsChip(l.earnings, false) + '</div>';
+  if (l && l.timing) pfMeta += '<div class="umeta-row">' + U_timingBadge(l.timing, true) + '</div>';
+  if (pfMeta) h += '<div class="umetabox">' + pfMeta + '</div>';
   h += '<div class="utiles">' + tiles.join("") + '</div>';
   if (l) {
     h += '<div class="uverd"><div class="k">Verdicts</div><b>Achat : ' + U_e(l.verdict) + '</b>' + (l.sell ? '<br><b>Vente : ' + U_e(l.sell.label) + '</b>' + (l.sell.fraction_label ? " · vendre " + U_e(l.sell.fraction_label) : "") : "") + '</div>';
     if (l.isin && a.kind !== "crypto") h += '<div class="uisin">' + isinHtml(l.isin, true) + '</div>';
     h += U_expl((l.reasons || []).join(" "));
+    h += U_newsBlock(l.news, true);
     h += U_more('<div class="sub">' + (l.reasons || []).map(U_e).join("<br>") + '</div>' + pfSell(l.sell) + (l.roles ? roles(l.roles, l.kind === "etf" ? R : RS) : "") + (l.checklist ? checklist(l) : "") + pfPros(l.pros), "Tout le détail (raisons, vente, pros)");
   } else h += '<div class="unote">En attente du prochain passage du radar (8h).</div>';
   return h;
@@ -312,7 +400,12 @@ window.pfLines = function () {
     var a = agg[k], l = byT[k], rv = pfRowVal(a, l), b = U_pfBadge(k, a, l), ri = U_radarItem(k);
     var pnl = rv.value != null ? rv.value - rv.cost : null, pnlp = l && l.pnl_pct != null ? l.pnl_pct : (rv.value != null && rv.cost ? (rv.value / rv.cost - 1) * 100 : null);
     var sec = l && l.sector_family ? l.sector_family : (a.kind === "etf" ? "Diversifié (ETF monde)" : a.kind === "crypto" ? null : null);
-    return U_row({ sheet: U_reg(function () { return U_pfSheet(k, a, l); }), tk: k, title: U_tk(k), sub: U_short((l && l.name) || a.name || ""), sec: sec, spark: ri && ri.spark ? ri.spark.slice(-23) : null, price: U_f(rv.value) + " €", chg: pnl, chgTxt: U_eu(pnl) + " · " + U_pc(pnlp), bk: b[0], bt: b[1], cls: "pf" });
+    var PRU = l && l.pru_eur != null ? Number(l.pru_eur) : (a && a.q ? a.c / a.q : null);
+    var pxEur = l && l.price_eur != null ? Number(l.price_eur) : (rv.value != null && a.q ? rv.value / a.q : null);
+    var tgt = (l && l.target) || (ri && ri.it && ri.it.adapted_target) || null;
+    var extra = (l && l.earnings) ? U_earningsChip(l.earnings, true) : "";
+    var foot = (a.kind === "stock" && PRU && pxEur != null && tgt && tgt.pct != null) ? U_pfRangeBar(PRU, pxEur, tgt, true) : "";
+    return U_row({ sheet: U_reg(function () { return U_pfSheet(k, a, l); }), tk: k, title: U_tk(k), sub: U_short((l && l.name) || a.name || ""), sec: sec, spark: ri && ri.spark ? ri.spark.slice(-23) : null, price: U_f(rv.value) + " €", chg: pnl, chgTxt: U_eu(pnl) + " · " + U_pc(pnlp), bk: b[0], bt: b[1], extraBadges: extra, foot: foot, cls: "pf" });
   };
   var tr = keys.filter(isTR), cr = keys.filter(isC);
   if (tr.length) h += U_sec("other", "Actions + ETF · Trade Republic", tr.length) + U_list(tr.map(mk));

@@ -70,6 +70,9 @@ function pfCard(k,a,l){
  if(!l)return `<div class="card"><div class="row">${mono(k)}<div><div class="t">${esc(k)} · ${esc(a.name||"")}</div><div class="sub">${pfKn(a)} · ${fmt(a.q,4)} × PRU ${eur(a.c/a.q)}</div>${pfTgt(k,a,l)}</div></div><div class="reason">En attente du prochain passage (8h).</div></div>`;
  return `<div class="card" onclick="this.classList.toggle('open')"><div class="row">${mono(l.ticker)}<div><div class="t">${esc(l.ticker)} · ${esc(l.name)}</div><div class="sub">${pfKn(l)} · ${esc((l.accounts||[]).join(" + "))} · ${fmt(l.quantity,4)} × PRU ${eur(l.pru_eur)}${l.weight_pct!=null?` · ${fmt(l.weight_pct,0)} % du portefeuille`:""}${l.sector_family?` · ${esc(l.sector_family)}`:""}</div></div><div class="right"><div class="big">${eur(l.price_eur)}</div>${/Attendre un repli/.test(l.verdict||"")?badge("orange","Attendre un repli"):badge(l.light,{green:"Renforcer",orange:"Conserver",red:"Attention",partial:"Vendre 1/3"}[(l.sell&&l.sell.action==="partial")?"partial":l.light]||l.light)}<div class="sub ${(l.pnl_eur||0)>=0?"pos":"neg"}">${eur(l.pnl_eur)} (${sgn(l.pnl_pct)})</div></div></div>
   ${l.kind!=="crypto"&&typeof isinHtml==="function"?isinHtml(l.isin,true):""}${l.kind!=="crypto"?pfTgt(k,a,l):""}
+  ${l.kind==="stock"&&typeof U_pfRangeBar==="function"?U_pfRangeBar(l.pru_eur,l.price_eur,l.target,false):""}
+  ${l.earnings&&typeof U_earningsChip==="function"?'<div style="margin-top:6px">'+U_earningsChip(l.earnings,false)+'</div>':""}
+  ${l.news&&l.news.length&&typeof U_newsBlock==="function"?U_newsBlock(l.news,false):""}
   <div class="reason"><b>Achat : ${esc(l.verdict)}</b></div><div class="sub">${(l.reasons||[]).map(esc).join("<br>")}</div>
   ${pfSell(l.sell)}
   ${l.roles?roles(l.roles,l.kind==="etf"?R:RS):""}${l.checklist?checklist(l):""}${pfPros(l.pros)}</div>`}
