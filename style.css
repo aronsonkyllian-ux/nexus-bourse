@@ -379,3 +379,64 @@ details.fold{border-radius:18px!important;background:var(--row)!important;border
 .unews-t a{color:#cfeae0;text-decoration:none}
 .unews-t a:hover{color:var(--cy);text-decoration:underline}
 .unews-m{font:500 10.5px var(--mono);color:var(--mut);margin-top:2px}
+
+/* ===== v22 : Look « Salle de marché » (Bloomberg-lite mobile terminal) ===== */
+:root{--bg:#06090e;--row:#0b1017;--rowl:#192330;--cy:#38e4ff;--g:#00e68a;--r:#ff4766;--o:#ffb020;--mut:#7c8fa3}
+html,body{background:var(--bg);font-variant-numeric:tabular-nums}
+.top{background:rgba(6,9,14,.94);border-bottom:1px solid var(--rowl);padding:calc(9px + env(safe-area-inset-top)) 14px 8px}
+.brand{font-size:13px;letter-spacing:.16em}
+.tabs{background:rgba(6,9,14,.96);border-top:1px solid var(--rowl)}
+/* Bandeau marché en haut */
+.mktstrip{position:sticky;top:calc(38px + env(safe-area-inset-top));z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#090e15;border-bottom:1px solid var(--rowl);font-family:var(--mono);font-variant-numeric:tabular-nums}
+.mkcell{padding:6px 6px 5px;border-right:1px solid var(--rowl);min-width:0;text-align:center}
+.mkcell:last-child{border-right:0}
+.mkl{font-size:8.5px;font-weight:700;letter-spacing:.08em;color:var(--mut);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mkv{font-size:11.5px;font-weight:700;color:#e6f0f8;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mkc{font-size:10px;font-weight:600;margin-top:1px;white-space:nowrap}
+/* Fil d'alertes scanner & positions */
+.ualerts{margin:10px 0 8px;background:var(--row);border:1px solid var(--rowl);border-left:2px solid var(--cy);border-radius:10px;overflow:hidden}
+.ualerts.pf-alerts{border-left-color:var(--o)}
+.ualerts-h{display:flex;align-items:center;gap:6px;padding:6px 10px;background:#0e1520;border-bottom:1px solid var(--rowl);font:700 9.5px var(--mono);letter-spacing:.12em;color:#a7bdd4}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--g);box-shadow:0 0 8px var(--g);animation:upulse 1.8s ease-in-out infinite}
+.live-dot.warn{background:var(--o);box-shadow:0 0 8px var(--o)}
+@keyframes upulse{0%,100%{opacity:1}50%{opacity:.35}}
+.ualert{display:flex;align-items:center;gap:7px;padding:7px 10px;border-bottom:1px solid rgba(25,35,48,.75);font:500 11.5px/1.25 var(--mono);cursor:pointer;min-width:0}
+.ualert:last-child{border-bottom:0}
+.ualert:active{background:#121b28}
+.ualert b{color:#eef5fc;font-weight:700;flex:0 0 auto}
+.ualert .utxt{color:#b6c6d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;font-size:11px}
+.ualert .uchev{font-size:15px;color:var(--mut)}
+.utag{font:700 8.5px/1 var(--mono);letter-spacing:.05em;padding:3px 5px;border-radius:4px;flex:0 0 auto;border:1px solid transparent}
+.utag.cy{color:var(--cy);background:rgba(56,228,255,.1);border-color:rgba(56,228,255,.35)}
+.utag.pos{color:var(--g);background:rgba(0,230,138,.1);border-color:rgba(0,230,138,.35)}
+.utag.warn{color:var(--o);background:rgba(255,176,32,.12);border-color:rgba(255,176,32,.4)}
+.utag.neg{color:var(--r);background:rgba(255,71,102,.12);border-color:rgba(255,71,102,.4)}
+.utag.mut{color:#9fb2c4;background:rgba(159,178,196,.1);border-color:rgba(159,178,196,.25)}
+/* Surfaces et listes compactes façon terminal */
+.ulist{border-radius:10px;border-color:var(--rowl);background:var(--row)}
+.ucolh{display:grid;grid-template-columns:minmax(0,1fr) 52px 84px;gap:8px;padding:5px 10px;background:#0e1520;border-bottom:1px solid var(--rowl);font:700 8.5px var(--mono);letter-spacing:.1em;color:var(--mut)}
+.ucolh span:nth-child(2){text-align:center}.ucolh span:nth-child(3){text-align:right}
+.urow.term{grid-template-columns:32px minmax(0,1fr) 52px 84px;gap:8px;padding:7px 10px}
+.urow.term .umono{width:32px;height:32px;border-radius:8px;font-size:10px}
+.urow.term .unm .ut{font-size:13.5px;letter-spacing:.01em}
+.urow.term .unm .us{font-size:11px;margin-top:0}
+.urow.term .ubadges{gap:4px;margin-top:3px}
+.urow.term .upx .up{font-size:13px}
+.urow.term .upx .uc{font-size:10.5px}
+.uterm-m{display:flex;flex-wrap:wrap;gap:8px;margin-top:3px;font:500 9.5px/1.1 var(--mono);color:var(--mut)}
+.uterm-m b{color:#d3e2f0;font-weight:700}
+.uterm-m .soon,.uterm-m .soon b{color:var(--o)}
+.urow-wrap{border-radius:10px;border-color:var(--rowl);background:var(--row)}
+.urow-wrap+.urow-wrap{margin-top:7px}
+.ulist:has(>.urow-wrap){background:transparent;border:0;border-radius:0;overflow:visible}
+.uhero,.utile,.udonut,.umonth,.umetabox,.upfbar,.unews,.uisin,.uverd{border-radius:10px;border-color:var(--rowl)}
+.uhero,.utile,.udonut,.umetabox,.upfbar,.unews,.uisin{background:#0b1017}
+#usheet{background:#080c12;border-top-color:rgba(56,228,255,.32);border-radius:18px 18px 0 0}
+.ushandle{background:#080c12}
+.usect{margin:14px 2px 6px;font-size:11px;letter-spacing:.14em}
+@media (max-width:360px){
+  .mktstrip .mkv{font-size:10.5px}.mktstrip .mkc{font-size:9.5px}
+  .urow.term{grid-template-columns:28px minmax(0,1fr) 44px 76px;gap:6px;padding:7px 8px}
+  .urow.term .umono{width:28px;height:28px;font-size:9px}
+  .ucolh{grid-template-columns:minmax(0,1fr) 44px 76px;gap:6px;padding:5px 8px}
+}

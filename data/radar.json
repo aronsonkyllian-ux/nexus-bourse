@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-20T17:05:14+01:00",
+ "updated_at": "2026-12-20T17:27:13+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -18,7 +18,41 @@
   "fng_crypto": {
    "value": 13,
    "label": "Extreme Fear"
-  }
+  },
+  "ticker_strip": [
+   {
+    "id": "SPX",
+    "label": "S&P 500",
+    "price": 7301.0,
+    "chg_pct": 1.46,
+    "decimals": 0,
+    "unit": ""
+   },
+   {
+    "id": "VIX",
+    "label": "VIX",
+    "price": 17.4,
+    "chg_pct": -14.67,
+    "decimals": 1,
+    "unit": ""
+   },
+   {
+    "id": "OIL",
+    "label": "WTI",
+    "price": 80.69,
+    "chg_pct": -1.01,
+    "decimals": 2,
+    "unit": "$"
+   },
+   {
+    "id": "EURUSD",
+    "label": "EUR/USD",
+    "price": 1.0669,
+    "chg_pct": -0.58,
+    "decimals": 4,
+    "unit": ""
+   }
+  ]
  },
  "etfs": [
   {
@@ -267,14 +301,14 @@
      "date": "2026-12-17T17:50:01+00:00"
     },
     {
-     "title": "CM-AM MSCI World UCITS ETF C - EUR - Graphique Temps réel | ETF | CMWL | FR0014018UE6 - Zonebourse",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR3BsWUI5WWxENkZnV0g5R3lMT3FMczNJZTNrRGJFU1RfeXBNTkdXdW9BRFcyY2l4VXNpVG9FRTByRy01Y1gxaVRKTnl5VTdPVlRSZEktb0dmU3AzWFBqcWpZNUROVm9xWGdvLVNOdUF4aGhORnNuaG9XMndEN0thYkU5d25ma3lFQTJjYjBoNmlWZ1pi?oc=5",
-     "date": "2026-12-18T16:55:00+00:00"
-    },
-    {
      "title": "ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels - FranceTransactions.com",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODFKU0dkQ1dQdlllRUlHNHpQQVV6Um5XZUtTSU4xaE9aSC1IeUVoTHVSWEctaW5VWWZzVnQxdE9wenQ3MjhxUUlxbktPeGc2V1ItbDlOT3ZkUE9ZcjBZT3VqSlNmMkQ2REpQWWp6MG9MMFh4WEY1M0JIaGpGZjZFYTZpc2hEV3VMYkpzYVhUNEZMUEl6aVJaZTV4RWZCdEE?oc=5",
      "date": "2026-12-17T05:57:55+00:00"
+    },
+    {
+     "title": "CM-AM MSCI World UCITS ETF C - EUR - Graphique Temps réel | ETF | CMWL | FR0014018UE6 - Zonebourse",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR3BsWUI5WWxENkZnV0g5R3lMT3FMczNJZTNrRGJFU1RfeXBNTkdXdW9BRFcyY2l4VXNpVG9FRTByRy01Y1gxaVRKTnl5VTdPVlRSZEktb0dmU3AzWFBqcWpZNUROVm9xWGdvLVNOdUF4aGhORnNuaG9XMndEN0thYkU5d25ma3lFQTJjYjBoNmlWZ1pi?oc=5",
+     "date": "2026-12-17T16:55:00+00:00"
     },
     {
      "title": "Prix et graphique de l'ETF XAWD — FWB:XAWD - TradingView",
@@ -306,15 +340,15 @@
       "source": "Google News"
      },
      {
-      "title": "CM-AM MSCI World UCITS ETF C - EUR - Graphique Temps réel | ETF | CMWL | FR0014018UE6 - Zonebourse",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR3BsWUI5WWxENkZnV0g5R3lMT3FMczNJZTNrRGJFU1RfeXBNTkdXdW9BRFcyY2l4VXNpVG9FRTByRy01Y1gxaVRKTnl5VTdPVlRSZEktb0dmU3AzWFBqcWpZNUROVm9xWGdvLVNOdUF4aGhORnNuaG9XMndEN0thYkU5d25ma3lFQTJjYjBoNmlWZ1pi?oc=5",
-      "date": "2026-12-18T16:55:00+00:00",
-      "source": "Google News"
-     },
-     {
       "title": "ETF PEA : BlackRock casse les prix avec trois nouveaux ETF iShares, à partir de 0,15 % de frais annuels - FranceTransactions.com",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODFKU0dkQ1dQdlllRUlHNHpQQVV6Um5XZUtTSU4xaE9aSC1IeUVoTHVSWEctaW5VWWZzVnQxdE9wenQ3MjhxUUlxbktPeGc2V1ItbDlOT3ZkUE9ZcjBZT3VqSlNmMkQ2REpQWWp6MG9MMFh4WEY1M0JIaGpGZjZFYTZpc2hEV3VMYkpzYVhUNEZMUEl6aVJaZTV4RWZCdEE?oc=5",
       "date": "2026-12-17T05:57:55+00:00",
+      "source": "Google News"
+     },
+     {
+      "title": "CM-AM MSCI World UCITS ETF C - EUR - Graphique Temps réel | ETF | CMWL | FR0014018UE6 - Zonebourse",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR3BsWUI5WWxENkZnV0g5R3lMT3FMczNJZTNrRGJFU1RfeXBNTkdXdW9BRFcyY2l4VXNpVG9FRTByRy01Y1gxaVRKTnl5VTdPVlRSZEktb0dmU3AzWFBqcWpZNUROVm9xWGdvLVNOdUF4aGhORnNuaG9XMndEN0thYkU5d25ma3lFQTJjYjBoNmlWZ1pi?oc=5",
+      "date": "2026-12-17T16:55:00+00:00",
       "source": "Google News"
      },
      {
@@ -386,7 +420,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-20T07:24:46.729970+00:00",
-  "age_h": 8.7,
+  "age_h": 9.0,
   "stale": false,
   "items": [
    {
@@ -426,7 +460,7 @@
    "fng": 13,
    "regime": "stabilisation"
   },
-  "eth_eur": 1436.06,
+  "eth_eur": 1442.29,
   "vetoes": [
    "V3 hack ≥ 100 M$ : « Binance’s $6.3 billion hack puts a fake blockchain startup in the spotlight - Crypto News »",
    "V3 hack ≥ 100 M$ : « State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion — a single heist a »",
@@ -2969,7 +3003,7 @@
       "link": "https://finance.yahoo.com/energy/articles/mizuho-outlines-preferred-oil-gas-160007728.html"
      }
     ],
-    "reddit": "Reddit 1 mentions/24 h (rang 141)",
+    "reddit": "Reddit 1 mentions/24 h (rang 137)",
     "yahoo_symbol": "PSX",
     "tv_symbol": "NYSE:PSX",
     "adapted_target": {
@@ -5031,10 +5065,10 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdXo3QjdLVWdQckFVODBzS1BJMUd1LW5VcjF3TW0zaDlkbE16VXRWLVY0Z0RMY0ZJb1Q5Ynk0V2xOVmxCRFpzWkkzTHJRM2pnQ050NWRhYnpMZkpEZlVyeUpzUTJhcU80bng2UnQ0akZjb0RNTVhkRVFSSnJBNVJXWm9majNZNDNWRURXQkRfWVlyREN0?oc=5"
      },
      {
-      "title": "7 Tanker Stocks to Watch in 2027 - Investing.com",
+      "title": "International Seaways, Inc. (INSW) stock price, news, quote and history - Yahoo Finance Singapore",
       "source": null,
-      "date": "2026-12-19T11:11:34+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUtuWWZ1eE5RWFphYmk1dUNQRllBaFgzLUo0U01IRFFEaXM5aThKV2plaFc1NFZqMlEzTmxjajZiMEQzRVBpdEkwM0U5WE9kU0tRUFZFaHNFQ1VYcmVMSG5wZ2dfX1pHak55c3RLOURSNmh5QldxZlFDemZ6X2lfN3BSaw?oc=5"
+      "date": "2026-12-17T13:09:36+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Selc5Smg0Y1E4TVRsY3Y4WTMzODJRVmh1WFlhQnZTVHUtMVRta0RuczN5aElMaENfSTA3VzZSWVFqejVJcGVEZ3NfMzZ1OVlhb2c?oc=5"
      }
     ],
     "reddit": null,
@@ -13740,7 +13774,7 @@
   "Yahoo quoteSummary": "HTTP Error 404: Not Found",
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found"
  },
- "duration_s": 57.0,
+ "duration_s": 68.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -14486,7 +14520,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-20T17:05:14+01:00",
+  "updated_at": "2026-12-20T17:27:13+01:00",
   "as_of_close": "2026-12-18",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -14656,7 +14690,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14813,7 +14847,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14984,7 +15018,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15141,7 +15175,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -15298,7 +15332,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -15455,7 +15489,7 @@
       "altman": 4.16520298389415,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15612,7 +15646,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -15769,7 +15803,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -15926,7 +15960,7 @@
       "altman": 4.94,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -16074,7 +16108,7 @@
       "altman": 4.23,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -16177,7 +16211,7 @@
       "altman": 4.57,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -16280,7 +16314,7 @@
       "altman": 3.21,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -16440,7 +16474,7 @@
       "altman": 3.37,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T17:05:14+01:00"
+      "checked_at": "2026-12-20T17:27:13+01:00"
      }
     },
     "adapted_target_pct": 16,
