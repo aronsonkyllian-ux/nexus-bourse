@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-20T08:25:48+01:00",
+ "updated_at": "2026-12-20T10:07:09+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -386,7 +386,7 @@
  "crypto": {
   "available": true,
   "updated_at": "2026-12-20T07:24:46.729970+00:00",
-  "age_h": 0.0,
+  "age_h": 1.7,
   "stale": false,
   "items": [
    {
@@ -426,7 +426,7 @@
    "fng": 13,
    "regime": "stabilisation"
   },
-  "eth_eur": 1447.47,
+  "eth_eur": 1454.22,
   "vetoes": [
    "V3 hack ≥ 100 M$ : « Binance’s $6.3 billion hack puts a fake blockchain startup in the spotlight - Crypto News »",
    "V3 hack ≥ 100 M$ : « State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion — a single heist a »",
@@ -710,14 +710,14 @@
     "altman": 5.25,
     "news": [
      {
-      "title": "Nucor Corporation (NUE) Expects Q4 Earnings of $6.70–$6.80 Per Share - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjNoelotOEUyVTc5eHBTZjFuTFZRSndmY3BHRUNMX3dIMVpINEd2VTFlWXNmMkNDRTYxelRiak9taUN4dmpmX2hkMm40OExnN1JiUloxS2JEMGZSUXk2VjlKSkhuNDVMdmVVS0drRXVvSjk2elphd21UMGc4cnZTTm5pdkhfNVktSjNxZjJuYkFGMGdidUdBYXRDeDd3cXpvQngzTF9HaFAyRk95b09DVlZ2N2ZVSW1nem5FRjVjeXdBWi01?oc=5",
-      "date": "2026-12-17T12:30:00+00:00"
-     },
-     {
       "title": "Nucor, Ecolab among large-cap materials stocks with strongest momentum grades (BALL) - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVBsWUQ5T2RjVXpheDAyTEl3c0F0aUIySkhFd2RwYnoxM2dPQUtOYTZxQnJIeXZwanMtaDRvOU1OakhDT3RrQ3Z2ZkFiWGdicks3a1BmdFNPeDI2Z3Q4UEpZRWpjZXhnOUVzLV9pZG9hUHZxVi02ME42NE9ZekVPZG91cEFHek41TGZnbFNYd0w4bXd2SFdWT3dkd2p4TkhSSl9tWF9iRDFxR2hqMEFHazMwTjE?oc=5",
       "date": "2026-12-16T14:35:34+00:00"
+     },
+     {
+      "title": "Nucor Projects Strong Q4 Earnings on Steel Mills Unit Strength - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVnRHViZWNJbGVLLXFzcks4U25oRnhKSDVXMnphWWZXenY2ZXJjbnViRG9oMUJxZ2d3VW00UDgzR0huVHhLbjlKa0pFYTkycWZua3JHbUN0b2ZRbXBsd3FwTjVNU0dCekV1NmhidzVMOWE1Q1UzWENGSVhzWHVfNWJaU2QwU1BnSkM4RnVqbzJsd2JDb3JlNkhnSlVJbC1XV3VtNVB3UjM5UjZRMnpyQ0JjRUl6QW43anc?oc=5",
+      "date": "2026-12-18T13:57:00+00:00"
      },
      {
       "title": "Nucor Shares Rise After Issuing Higher-Than-Expected Q4 Earnings Outlook - marketscreener.com",
@@ -725,14 +725,14 @@
       "date": "2026-12-17T19:27:11+00:00"
      },
      {
-      "title": "Nucor Raises Quarterly Cash Dividend to $0.58 per Share - StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVdXR2x1YjZvRjlkVTZfREtnV3N1SzllaWVKUTBUbnZUUXVvbDB6RVgwcFZmeUpVcHpyR1JYVi0wQnJUVXgwQjdDTXBBc3JkdzdmLVRoZTZmamQ4MVZQUGdrRGhzUmF0emhWMklPb3BxaVVCdXVxaWdrcS1mMS1fZi1JTXFWdE8yYlRNODdSWQ?oc=5",
-      "date": "2026-12-15T19:00:00+00:00"
-     },
-     {
       "title": "Nucor Announces Guidance for the Fourth Quarter of 2026 Earnings - Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkE0RFRoSjctS1dsM3d3Z0lRV2pMQ2hsSFNLR21Ib3hJdTdjOG9sMG9PZVNhRlN4Vko3NmY4Smw0OFV6OXJ6dnVlVUJ6WmFuUG1NVGRydGp3eTdnX3c2S3M3Zm91d3kxUzhoYkVGTHMtamRoMmtRcFNBUWUxLTBSb0k3RVZWOUJBRk5EcHdyXy1kUzJ5NGN6Y1p2dHNrOXViUlYtSXlFNlRPSmM?oc=5",
       "date": "2026-12-17T13:54:17+00:00"
+     },
+     {
+      "title": "Nucor rises, Steel Dynamics slides after issuing Q4 guidance (NUE:NYSE) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmNUa2piUHZyQmRfLTFkMU9sQ0VxTWpqMVpKcHczcmlKa1MxYnBVYm5sNXVBNkl6TlNaX3EzWHJ0WHprQ0I4eVcwTng0YjJaMTUyQVNycUkwRS00aVAwaWJkWEw3bXpIaGxCYkNEU0hNa09FN0FqNW91c2xxZ2x6YWxIV3ppVFB0cm5lMTROWm5VRGtGaEhLSE1xNVV0dw?oc=5",
+      "date": "2026-12-17T13:38:38+00:00"
      }
     ],
     "reddit": null,
@@ -799,15 +799,15 @@
      ],
      "news": [
       {
-       "title": "Nucor Corporation (NUE) Expects Q4 Earnings of $6.70–$6.80 Per Share - TradingView",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjNoelotOEUyVTc5eHBTZjFuTFZRSndmY3BHRUNMX3dIMVpINEd2VTFlWXNmMkNDRTYxelRiak9taUN4dmpmX2hkMm40OExnN1JiUloxS2JEMGZSUXk2VjlKSkhuNDVMdmVVS0drRXVvSjk2elphd21UMGc4cnZTTm5pdkhfNVktSjNxZjJuYkFGMGdidUdBYXRDeDd3cXpvQngzTF9HaFAyRk95b09DVlZ2N2ZVSW1nem5FRjVjeXdBWi01?oc=5",
-       "date": "2026-12-17T12:30:00+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Nucor, Ecolab among large-cap materials stocks with strongest momentum grades (BALL) - Seeking Alpha",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVBsWUQ5T2RjVXpheDAyTEl3c0F0aUIySkhFd2RwYnoxM2dPQUtOYTZxQnJIeXZwanMtaDRvOU1OakhDT3RrQ3Z2ZkFiWGdicks3a1BmdFNPeDI2Z3Q4UEpZRWpjZXhnOUVzLV9pZG9hUHZxVi02ME42NE9ZekVPZG91cEFHek41TGZnbFNYd0w4bXd2SFdWT3dkd2p4TkhSSl9tWF9iRDFxR2hqMEFHazMwTjE?oc=5",
        "date": "2026-12-16T14:35:34+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Nucor Projects Strong Q4 Earnings on Steel Mills Unit Strength - TradingView",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWjVnRHViZWNJbGVLLXFzcks4U25oRnhKSDVXMnphWWZXenY2ZXJjbnViRG9oMUJxZ2d3VW00UDgzR0huVHhLbjlKa0pFYTkycWZua3JHbUN0b2ZRbXBsd3FwTjVNU0dCekV1NmhidzVMOWE1Q1UzWENGSVhzWHVfNWJaU2QwU1BnSkM4RnVqbzJsd2JDb3JlNkhnSlVJbC1XV3VtNVB3UjM5UjZRMnpyQ0JjRUl6QW43anc?oc=5",
+       "date": "2026-12-18T13:57:00+00:00",
        "source": "Google News"
       },
       {
@@ -817,23 +817,23 @@
        "source": "Google News"
       },
       {
-       "title": "Nucor Raises Quarterly Cash Dividend to $0.58 per Share - StockTitan",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVdXR2x1YjZvRjlkVTZfREtnV3N1SzllaWVKUTBUbnZUUXVvbDB6RVgwcFZmeUpVcHpyR1JYVi0wQnJUVXgwQjdDTXBBc3JkdzdmLVRoZTZmamQ4MVZQUGdrRGhzUmF0emhWMklPb3BxaVVCdXVxaWdrcS1mMS1fZi1JTXFWdE8yYlRNODdSWQ?oc=5",
-       "date": "2026-12-15T19:00:00+00:00",
-       "source": "Google News"
-      },
-      {
        "title": "Nucor Announces Guidance for the Fourth Quarter of 2026 Earnings - Quantisnow",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkE0RFRoSjctS1dsM3d3Z0lRV2pMQ2hsSFNLR21Ib3hJdTdjOG9sMG9PZVNhRlN4Vko3NmY4Smw0OFV6OXJ6dnVlVUJ6WmFuUG1NVGRydGp3eTdnX3c2S3M3Zm91d3kxUzhoYkVGTHMtamRoMmtRcFNBUWUxLTBSb0k3RVZWOUJBRk5EcHdyXy1kUzJ5NGN6Y1p2dHNrOXViUlYtSXlFNlRPSmM?oc=5",
        "date": "2026-12-17T13:54:17+00:00",
+       "source": "Google News"
+      },
+      {
+       "title": "Nucor rises, Steel Dynamics slides after issuing Q4 guidance (NUE:NYSE) - Seeking Alpha",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMmNUa2piUHZyQmRfLTFkMU9sQ0VxTWpqMVpKcHczcmlKa1MxYnBVYm5sNXVBNkl6TlNaX3EzWHJ0WHprQ0I4eVcwTng0YjJaMTUyQVNycUkwRS00aVAwaWJkWEw3bXpIaGxCYkNEU0hNa09FN0FqNW91c2xxZ2x6YWxIV3ppVFB0cm5lMTROWm5VRGtGaEhLSE1xNVV0dw?oc=5",
+       "date": "2026-12-17T13:38:38+00:00",
        "source": "Google News"
       }
      ],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 4 messages haussiers / 0 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/NUE"
       }
      ],
      "blackrock": {
@@ -1225,9 +1225,9 @@
      ],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 1 messages haussiers / 0 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/COP"
       }
      ],
      "blackrock": {
@@ -1562,9 +1562,9 @@
      "news": [],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 9 messages haussiers / 0 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/TNK"
       }
      ],
      "blackrock": {
@@ -1856,8 +1856,8 @@
      },
      {
       "title": "Donnelley Financial Solutions, (DFIN) Stock Forecasts - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWRaLWdOa255UWM4ZS0zZm1rcW1iREc0ZjRfMXROU25UeHM2ZUJXR0hXbEZ3blR5MURZa21qazFCNTdUQzQyWmtVRG5VMFpKZk1wZF92NWZmY0QzRVNUR2hrT3pDUlhRT0UxcXJXUjhXRlVnQzR2c01HT19wMGx0ZmJkcmlYeXhMSW8ySGo2Umc5aVk?oc=5",
-      "date": "2026-12-16T21:45:27+00:00"
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkRqcVJtMkZ4NXJGREtxNTF1cEprN1RrSjVJTldzNm53Yjk5QjVlNTdlSF93Zjl1d3hHRmJDNnBhZWwtemVvakNDcVU2dHZPODZVblFhZDFPdUVhcklmQm80T2c0N3hTTGYwUHI1LVd1bHQ5OWRKYWtpYV9GYzFkOWd3X0NUY1JQOFg3bGJnamxLQ1U?oc=5",
+      "date": "2026-12-16T21:25:48+00:00"
      }
     ],
     "reddit": null,
@@ -1949,16 +1949,16 @@
       },
       {
        "title": "Donnelley Financial Solutions, (DFIN) Stock Forecasts - Yahoo! Finance Canada",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLWRaLWdOa255UWM4ZS0zZm1rcW1iREc0ZjRfMXROU25UeHM2ZUJXR0hXbEZ3blR5MURZa21qazFCNTdUQzQyWmtVRG5VMFpKZk1wZF92NWZmY0QzRVNUR2hrT3pDUlhRT0UxcXJXUjhXRlVnQzR2c01HT19wMGx0ZmJkcmlYeXhMSW8ySGo2Umc5aVk?oc=5",
-       "date": "2026-12-16T21:45:27+00:00",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSkRqcVJtMkZ4NXJGREtxNTF1cEprN1RrSjVJTldzNm53Yjk5QjVlNTdlSF93Zjl1d3hHRmJDNnBhZWwtemVvakNDcVU2dHZPODZVblFhZDFPdUVhcklmQm80T2c0N3hTTGYwUHI1LVd1bHQ5OWRKYWtpYV9GYzFkOWd3X0NUY1JQOFg3bGJnamxLQ1U?oc=5",
+       "date": "2026-12-16T21:25:48+00:00",
        "source": "Google News"
       }
      ],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 2 messages haussiers / 0 baissiers sur les 29 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/DFIN"
       }
      ],
      "blackrock": {
@@ -2306,9 +2306,9 @@
      ],
      "forum": [
       {
-       "text": "Pas de sentiment de forum accessible aujourd'hui (inconnu).",
-       "source": null,
-       "url": null
+       "text": "Stocktwits : 2 messages haussiers / 1 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "source": "Stocktwits",
+       "url": "https://stocktwits.com/symbol/IDT"
       }
      ],
      "blackrock": {
@@ -2594,14 +2594,14 @@
       "date": "2026-12-19T13:39:22+00:00"
      },
      {
+      "title": "Lennar Posts Downbeat Q4 Results, Joins MillerKnoll, T1 Energy And Other Big Stocks Moving Lower In Thurs - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNQkpqQmtVZHVYeHpwTzE5eldlS3JDN25kODVjNDN3MGd1RldIVms0VHN1YkNqdnJrSEN1RHN3Mm52QWo2Sm9INXMtWmtGZjR3WVpGUElOeVZXN2lIcVFyWUg2WTZjazBJcEFXdGpTaVRjMmM4eTUxTEdDbXNhSFdyWkVtV0VzWDhsZlM4RVZ6QXEyVElxUUs0RGJ0Sjd4Y0NYRmhNZ3Z3em5KR3NqR3dvRW43cDVzNE5JZkowQlpnQnQzVzllWW40MlA1dXRpUkduQ014ZDRPMEN2eFRDS013ajdWVU1XcGNLMV81M2R6MUZ0SWtyUmNyNDN1RFU3dnJKTkpvQ3NZdWVZN3FCLXB2WUY0RUg0QQ?oc=5",
+      "date": "2026-12-17T13:03:06+00:00"
+     },
+     {
       "title": "Navigator Gas plc (NVGS) stock price, news, quote and history - Yahoo Finance Australia",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zR1FLZmVRUmlwWVU2U2pOOUlJZ2RHNmplOFlxcXhwbzVwN0VFc0FFaEZYajNzRUg4UDdUZ05uR0ZXNEhRSzlDTGFzV0dkeGJHelE?oc=5",
       "date": "2026-12-16T00:06:43+00:00"
-     },
-     {
-      "title": "7 Tanker Stocks to Watch in 2027 - Investing.com India",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYU12VXp4eEJfOWdqOHBsQ3EwVVlSbkh6VE5GYkFWS2dJOVdGcFNPOFVYNFBpb2tBRHBBS3phbFVsMndwYl9EeXlYbHg3SHZBcUpHc01WM2IwVERlWTFuT19ISTQ2cjRjb0lNYVY1NElKWl9fVUVIVGp0UkZyNDBsR0x3?oc=5",
-      "date": "2026-12-19T11:13:07+00:00"
      }
     ],
     "reddit": null,
@@ -2893,7 +2893,7 @@
       "date": "2026-12-17T13:06:00+00:00"
      }
     ],
-    "reddit": "Reddit 1 mentions/24 h (rang 142)",
+    "reddit": "Reddit 1 mentions/24 h (rang 144)",
     "yahoo_symbol": "PSX",
     "tv_symbol": "NYSE:PSX",
     "adapted_target": {
@@ -3157,11 +3157,6 @@
     "altman": 6.18,
     "news": [
      {
-      "title": "International Seaways, Inc. (INSW) stock price, news, quote and history - Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Selc5Smg0Y1E4TVRsY3Y4WTMzODJRVmh1WFlhQnZTVHUtMVRta0RuczN5aElMaENfSTA3VzZSWVFqejVJcGVEZ3NfMzZ1OVlhb2c?oc=5",
-      "date": "2026-12-17T13:09:36+00:00"
-     },
-     {
       "title": "International Seaways Stock Price Forecast. Should You Buy INSW? - StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BT2F6STkyN2pOY242dUd0MUlRUlV0bFJJNEpBc0JpcjFqak5IS0ZoTHA5YjRzaTBTZW5nMmNkYnN4b05LRVJiRg?oc=5",
       "date": "2026-12-16T08:00:00+00:00"
@@ -3170,6 +3165,11 @@
       "title": "International Seaways' Attractive Dividend Policy Cannot Offset The Projected Decline In Its Share Price - Seeking Alpha",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemFqM05sZEZHRzBaUWt5QlFYVnRlcVZGb1hBdzQ5cjFlSEY4eXZWV01lSTdjcTNWUThQR3dqMklFSVJsNy1sQlkxbF9aamptdFJiOTdZRk84NUh5TTJMYVJwM0puRkQyS1NaVGlaanJsZXdnNjBJQVBCT2dmbG9zRGlpN3ZYRERTZERKaUFFN0Z3XzNfTTNKTXc4OWlwcU5peXFZdDk2MU4xRzI3N3NiMkJMNDVvRjdES3Fpb05xNTM2RFVUVVB4cDRlSk44QnJMWmdqeGIzbWU4cDdR?oc=5",
       "date": "2026-12-16T10:47:04+00:00"
+     },
+     {
+      "title": "International Seaways, Inc. (INSWN.MX) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NRnFYWFBYUmVnMk5WZWNVRU03MEY0V282ZTJISTJfV1o5ekYyS1VGSk0xdzA2b2czTEpUWFplTFVsejNFNmtBaEtBVWp5NGxiOGVTb0FDd2F4U250TFF0STVHc0g?oc=5",
+      "date": "2026-12-16T09:46:45+00:00"
      },
      {
       "title": "International Seaways (INSW) Stock Looks Reasonable Based On Earnings - Simply Wall St",
@@ -3745,9 +3745,9 @@
       "date": "2026-12-15T22:20:00+00:00"
      },
      {
-      "title": "HF Sinclair Corporation (DINO) Stock Forecasts - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTk5TN3dHTjVLazVyUVJWWWpFb1pFc2s2QzNsMUlPeHVHSmRObjQ0WHdZRE5LWWcxZVJteDREaUVha1lJb0U1T001aHlNMGNQbHBHeG43OFdHRjNpX1cxdnAxNXdJdV9fOFltWkU0bjZfRWItOW02dlR3SzBXeTJMVldLcWpiampWS0V6NW5yY2JFQQ?oc=5",
-      "date": "2026-12-18T08:00:00+00:00"
+      "title": "HF Sinclair vs. Valero: Which Refining Stock is the Better Buy Now? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjIzQmlBN2tqWWVjM1k3aTdTZFdKeUpUM2o0ZXJhSmMzeFFXSmJjaE9oa3F2bVNxWENLVVFHdVZkdTJxaDJBZDZ0OWV4OTJ3SEJydnAtRUZqMG9uVzdIYVZGTjNmSzRaMzNMZlFVaTl5a1VsTWNnMUJpMDF3SmpIOXYtbmtLeFh3TzFZbEx2aUI?oc=5",
+      "date": "2026-12-18T14:10:00+00:00"
      },
      {
       "title": "Refiner HF Sinclair earns Buy-equivalent ratings at J.P. Morgan, RBC (DINO:NYSE) - Seeking Alpha",
@@ -3755,9 +3755,9 @@
       "date": "2026-12-15T20:41:23+00:00"
      },
      {
-      "title": "HF Sinclair vs. Valero: Which Refining Stock is the Better Buy Now? - The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcmJ6S2QxclVvWGFOQTZRcTFTTno1M1k0ZGpDTnVKYmxfQVQwOVBEMFZqUXo4TE5vNHhmTjJWUWhwNVRuTldKVldNY2J3ekFpS0RGenIxRzdPUGNRX2RySWlsRUJOc0kydXRkQ2lrVHpCYmluVmlXN1FOZWJjRUhOdEtNVFlIcTd5a2JxV1M1VkFrRmNPTjhmQ3BudFJkX2Nqa0ZGU1pzWl9mb0NrTXViNk9YLXRxZGE0S3JwSFNmS2xBekFKdlZFZFdfb05nUnlJZ3FpNnhKTGQ1cVFYVU54OGxn?oc=5",
-      "date": "2026-12-18T22:05:06+00:00"
+      "title": "Will HF Sinclair's Refining & Midstream Network Drive Growth? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejd6SF84R1R2NElLR0JjT05GT3EzM2VDWDA2XzNLZDZpc0tTMnctRHlZZWZkVkpuYTNoX0NrY1kxcjVzanVxT25kdTJteWhOaUFzanVXd1cxemppYzY4Z2tYVGUzZnFpa3ltYWM0aVBXQmZXN1dKNzZPODBtNnd5M2wtdE50MURHdWxwQlNkaUtCZ0E?oc=5",
+      "date": "2026-12-14T14:01:00+00:00"
      }
     ],
     "reddit": null,
@@ -4604,7 +4604,7 @@
      {
       "title": "Pbf Energy Stock Price Forecast. Should You Buy PBF? - StockInvest.us",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBQTzZNd1B0RFFtZTk0SW53NGRBdjhUd2RIZm9wUkJHLWd4cVNMYXJURlpyVHhBd09KLXNxVURNLW8zUkZCcVNr?oc=5",
-      "date": "2026-12-15T08:00:00+00:00"
+      "date": "2026-12-17T08:00:00+00:00"
      },
      {
       "title": "Delek vs. PBF Energy: Which Refining Stock Is a More Compelling Buy? - Yahoo Finance",
@@ -4901,9 +4901,9 @@
       "date": "2026-12-13T12:07:00+00:00"
      },
      {
-      "title": "International Seaways, Inc. (INSW) stock price, news, quote and history - Yahoo Finance Singapore",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Selc5Smg0Y1E4TVRsY3Y4WTMzODJRVmh1WFlhQnZTVHUtMVRta0RuczN5aElMaENfSTA3VzZSWVFqejVJcGVEZ3NfMzZ1OVlhb2c?oc=5",
-      "date": "2026-12-17T13:09:36+00:00"
+      "title": "7 Tanker Stocks to Watch in 2027 - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbUtuWWZ1eE5RWFphYmk1dUNQRllBaFgzLUo0U01IRFFEaXM5aThKV2plaFc1NFZqMlEzTmxjajZiMEQzRVBpdEkwM0U5WE9kU0tRUFZFaHNFQ1VYcmVMSG5wZ2dfX1pHak55c3RLOURSNmh5QldxZlFDemZ6X2lfN3BSaw?oc=5",
+      "date": "2026-12-19T11:11:34+00:00"
      },
      {
       "title": "Product Tanker Market Enters 2027 With Strong Freight Rates, Tight Vessel Supply - Benzinga",
@@ -4911,9 +4911,9 @@
       "date": "2026-12-16T12:41:38+00:00"
      },
      {
-      "title": "7 Tanker Stocks to Watch in 2027 - Investing.com Canada",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1dqRU5vNHJsZ1JnQzZVaVNvZDZqMFJGcF9teXVKUVBGZklFdXNvQUdVams3bnRSYXBPQ1M1SjlnS3pnUlVZY3JqbFdaR28xTGpHRldZNHoxemM4SmUxMFg0QVVHcmV6VnpZNHROVjEweUtsXzR3SzR2SlVJelNIS29R?oc=5",
-      "date": "2026-12-19T11:16:03+00:00"
+      "title": "Perfect Stock Portfolio: December 2026 Edition - Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDdKbHdqb0FPam40SVdIaDRyOEV0elhRTFZJTDhwcDQyNUJHcEJtb0FORjRBQ2RnSDlnQkNDa0lZQWliY0YtNTUwQUJZUlVScDM0XzhVRVkyN3dWWnVZOXc1OUFscTItLVZrVTdJeG84WHFoVHFqZGpqQXRITmhKN3NmeGxnbElfc01abldHR2VhX0ZmYjJXdw?oc=5",
+      "date": "2026-12-16T18:30:15+00:00"
      }
     ],
     "reddit": null,
@@ -6272,8 +6272,8 @@
     "news": [
      {
       "title": "Frontline plc (FRO) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTBsMVZtemFFdGlMbUYzVnJ2WjFyNVI4NTNERHNNNlZtZk9QeklUVTYxYzBPRUlFTXpweVlOekJJc2JsOEdnZC1RNjVVOFpNNXFSTGZYSHEwaEJDa1ZVM243SUJjWHhtS0RaZ0VrdG82WnVzVmZDWnZSVlJham1PVFRZYw?oc=5",
-      "date": "2026-12-19T09:40:06+00:00"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcGY5V2h2NWRKMFNjaEYtU2tselI1Mm5pV3VpN1dJSXFDOGdieERrTm5yalpnTWdJVUVFeDVGd2pXU1ZjQS1IN0k3Ty1oZjF6TzBDSzIxTUNTYjBuczk2UTlBdGJhUWtNWU12UkFjZUVTZVdwWnBLc19qSGk4SVdYcG1BNA?oc=5",
+      "date": "2026-12-20T06:04:50+00:00"
      },
      {
       "title": "Frontline PLC (FRO) Shares Fall 7.1% -- What GF Score of 77 Tells Investors - GuruFocus",
@@ -6843,9 +6843,9 @@
       "date": "2026-12-16T08:18:50+00:00"
      },
      {
-      "title": "Rodríguez demande à l’Union européenne d’abandonner les discussions sur les sanctions - Zonebourse",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSXI3SXpxVUVyWERhbzVJY2dybXp2Rjl6SHFBcHI5NDk4eXhDVXU3MWFEblE0ZHVzVmtUVFNUSWp2RWtzYl9hY1BvalozMERoTUtMdG9SQTBFT1RFeXYtbllDODhNZy1CTzZfb2I0NmdqWDFWVUY5TWl4Wm9IVGw2R3h0UXBuZmJYaXRMMXhDZ1lhdm5HOURIdlpzbU5PWlA4OXNMa2NuN0ZwekNxZWFVbTFOMk5ya2tJMTRNTHV1cFVURTdYcmxlZFQ0dlZFX015Z2d6Zi00TXp0djFsNWRDLXVB?oc=5",
-      "date": "2026-12-15T18:25:31+00:00"
+      "title": "L’IBEX 35 ouvre stable dans l’attente des banques centrales - Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcVJvZUlleWJNM0RHOElYbWJicTNoa0c5NmYwdkU1MUc1bklZUHppQm1OMVBzX2FfeXI5LWQ2Y2ZZemJ0bTRRbWlUb3dKTUVhSmZkYk1XTmVGSmtXRGw0TGZZSlhYb3JxNFA5WU5SMnlFVHZZSlFZbzhDZDdXajI2b0VDVVpRdHVJX0pfeWpmUnczcWVlMTRXRTEyZVctYUlRLWtpai1RSUM3NFYxN3Zja3ZYYktENEYyZTA5WkhYbw?oc=5",
+      "date": "2026-12-14T08:19:56+00:00"
      }
     ],
     "reddit": null,
@@ -7111,6 +7111,11 @@
     "altman": 2.67,
     "news": [
      {
+      "title": "Action Shell plc | Cours SHEL Bourse London S.E. - Zonebourse",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mcXBaZVVhTkJ3ZTUxbnJpNFdaeXVWaFBGNmY5eTJ0QzMxZGxuUHZGUzMxOFg4QXBvN2lKSlh3NXRqMV9MeVlTVlRLUTdTRXV5RWl6dFdwZGVwXzUwUk9HOVl2YVRobUVUQWJhXw?oc=5",
+      "date": "2026-12-18T16:35:12+00:00"
+     },
+     {
       "title": "Shell plc : Scotiabank conserve son opinion neutre - Zonebourse",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFdQM0UtLTVsT3FjUHhjYU5hX2REalRDcHdrc1JHX3NOWkU5ODFzNm1pM2tVWV9OQ0RYQ1FLUm42eHFRNUlrSlZzdmExRVJtQlRsanB1YmNMWFNmSXpnalhYbWpsU01UaWdnYkh4cER3YzVLZXFmVUVjbGdHam92ajFmS3VrY21nNUc4RlAtSXJieGRSZW1TUi1STEJsak5URmdxOHFtWkE4c0Q1WWc?oc=5",
       "date": "2026-12-14T12:05:56+00:00"
@@ -7129,11 +7134,6 @@
       "title": "Shell signe un accord en vue de céder à DCC Energy ses activités de mobilité et de commerce de proximité en France, comprenant un réseau de 70 sites - Zonebourse",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMkpZYzlMSXpnajh5WWZqNFZtOHFKUnl0LW95ZEZGejU1WnlELVhsQ21YdHBTN0QtNVlkRzhSSVZlWG5jeloxTnE4VkZFbmpnUFByUUFqS1lLdkl5X0NvbzNlVF9rbWE1cy1oc1JQa2tnU0dPb2xwSmFobnhId2FuTlA5VVJqUHNvMFh4dnpNTTZteUtOaGh0SDhkU0NCMG9sMkZzdGMxbTZlcFlJa0hqZzVEUERHOURJT3J0OXFtUWxLN3J1TVJtTTVEMHlNby1tMHQ1dm5MbnQyNE5scldLcDVSdml0VmRRcEJmclBORHZXZVU?oc=5",
       "date": "2026-12-18T15:18:03+00:00"
-     },
-     {
-      "title": "HAUSSES ET BAISSES : les actions liées à l’intelligence artificielle (IA) progressent, les majors pétrolières suivent la reprise du brut - Zonebourse Suisse",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORzRGbTBBM0hiREhyakZ6RXZDVEowUzdzaDREX3pBcll6cnE0dFgzVlRKSk04dy1OTF9qRVZiVjV4N3puY05RbHZ2VnQtZHhuV0hCUHJpZjZzVlJTUlF1d0Raa2NoSmxLX1lxeHJ0aERfVUIweU5YNjRIemNWbUF4dElYcHpGT3hwQXZveVhDWEpHQmF0OTIzM2ZqN2I2T2NPeVhlX0pQcld0QVVFNGtTS29pVU9taVdRa0J5MzA2OUpsRldjWG1uaUljVkJmTF9McnVSRy04dEk0cy1VNUpNeTluSEpFX1NE?oc=5",
-      "date": "2026-12-18T10:51:34+00:00"
      }
     ],
     "reddit": null,
@@ -8222,14 +8222,14 @@
       "date": "2026-12-18T06:57:09+00:00"
      },
      {
-      "title": "Should You Buy AER Stock as Low Valuation Meets an Earnings Reset? - TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGkyWlNLUGRoR1BVZUltc2hZVUpjdjJ6eTd1YUR0RGlYX29jVGVTWnpaeWxvUWRVSXlKZDRTRF9TMjRnUnN0Sm9LckZiaTNjR0thdFptanpnSEFfdlp6eFZOUXVja0wyZlM5cXpYZDI0b0pxUmIwVk9LX0ZTMTJ4aUxadm5xTExxYVdSOVdEb3F3X2ctZmg2YlV3amE1aTVnc2V5WTRCS0J5TWdzdXF3dmZ2ejNDOG9qZUdrenNR?oc=5",
-      "date": "2026-12-18T14:49:00+00:00"
+      "title": "Should You Buy AER Stock as Low Valuation Meets an Earnings Reset? - NewsBreak: Local News & Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXZnRlZmT2xZZjBTVnRBNkVaZTJwNXRWbEU2ZzdOeUU4WDREVDVnQi1RVV9rYnFFZUJic0NQVlNvUkFSWFNlX3dLRzAtVmxCa2hTVC1VdnNyMUVXZGJCejlvQ1FjTkh2eTNYRUxBME1hcWVJbVJuZlFrdWcwWk5NNEdXNUNEbTVTRGtuV3JveU9mT3RLajN0elNwdHRvbGpDZGdNekU3YlVBb1BTRDNFdUwzcFk4VEVCY3R1eHlXenZ1SWpmVWdodUl2NTFMb0NhWDdUMVVSTVg?oc=5",
+      "date": "2026-12-18T14:49:27+00:00"
      },
      {
-      "title": "AerCap Holdings N.V.(NYSE: AER) added to Russell Small Cap Completeness Index - marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTR3S195Uk1RVTFMWXd2cWszMW5HY0tKU1FhSEpPWlpxOFRjY0lPQTNIQ0paRGV0VVdOY2Q1RnRmbEUwSThHZ1NjRnB0V1NSTFlmUVNDRnJPRU5ON2NISFFPT0NRS2hJSndEbldmWWREOE9DQ1kwYnFXMFJ4TXpRRk1JSDhPdjFSM01kb2RGbjNRYS1tQUdPTC1rc1J3MXRGRlZWRE1HZTJZeW83WjFwR3kzVnBUS1NmeVJNZUVNVGFsQmd0c1E?oc=5",
-      "date": "2026-12-14T02:48:15+00:00"
+      "title": "AerCap Holdings N.V.(NYSE: AER) added to Russell 1000 Dynamic Index - marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3l5a2hGbHBFWndONDdVNTZsd1paR0EwU0JYNjJocE83bUl6d1hQMmxIakxMTkl5dmRCSnZsVUVvMG1ESmI5SEtDNmVFWlNreHc1enlYTmxRTDZnUVNHaG15V2pScy1hSUVIWDVER1R6Rm0wX3hRTDdzVWxseUxsNlowTmF5QjNveE1jRzV6SUhPdU5Qa1YxNTB5M2RzaUFsVGhjSGNuU1l4Wmg3R3lYV3REOUp5c0tp?oc=5",
+      "date": "2026-12-14T04:36:41+00:00"
      },
      {
       "title": "AER Gains 16.4% in 3 Months as Lease Demand Holds Up: Still a Buy? - The Globe and Mail",
@@ -13494,15 +13494,14 @@
   "Yahoo quoteSummary": "partiel",
   "Yahoo nombre d'actions": "ok",
   "Yahoo achats d'initiés": "partiel",
-  "Stocktwits": "échec"
+  "Stocktwits": "ok"
  },
  "source_errors": {
   "Yahoo chart": "HTTP Error 404: Not Found",
   "Yahoo quoteSummary": "HTTP Error 404: Not Found",
-  "Yahoo achats d'initiés": "HTTP Error 404: Not Found",
-  "Stocktwits": "'NoneType' object has no attribute 'get'"
+  "Yahoo achats d'initiés": "HTTP Error 404: Not Found"
  },
- "duration_s": 87.0,
+ "duration_s": 51.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -14248,7 +14247,7 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-20T08:25:48+01:00",
+  "updated_at": "2026-12-20T10:07:09+01:00",
   "as_of_close": "2026-12-18",
   "stake_eur_per_pick": 100.0,
   "rules": {
@@ -14418,7 +14417,7 @@
       "altman": 6.52747263993288,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14575,7 +14574,7 @@
       "altman": 4.16,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -14746,7 +14745,7 @@
       "altman": 6.38,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -14903,7 +14902,7 @@
       "altman": 5.25,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -15060,7 +15059,7 @@
       "altman": 10.81,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -15217,7 +15216,7 @@
       "altman": 4.16520298389415,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -15374,7 +15373,7 @@
       "altman": 3.4331876124763,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -15531,7 +15530,7 @@
       "altman": 4.67,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -15688,7 +15687,7 @@
       "altman": 4.94,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -15836,7 +15835,7 @@
       "altman": 4.23,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -15939,7 +15938,7 @@
       "altman": 4.57,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -16042,7 +16041,7 @@
       "altman": 3.21,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -16202,7 +16201,7 @@
       "altman": 3.37,
       "quality": "green",
       "reasons": [],
-      "checked_at": "2026-12-20T08:25:48+01:00"
+      "checked_at": "2026-12-20T10:07:09+01:00"
      }
     },
     "adapted_target_pct": 16,

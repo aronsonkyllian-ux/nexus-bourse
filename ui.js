@@ -384,7 +384,7 @@ function U_sigs() {
   return s;
 }
 function U_seen() { try { return JSON.parse(localStorage.getItem("ri_seen") || "{}"); } catch (x) { return {}; } }
-function U_cur() { var b = document.querySelector("#tabs button.on"); return b ? b.dataset.tab : "etf"; }
+function U_cur() { var b = document.querySelector("#tabs button.on"); return b ? b.dataset.tab : "stocks"; }
 function U_afterData() {
   if (!U_D) return;
   var s = U_sigs(), seen = U_seen(), cur = U_cur(), ch = false;
