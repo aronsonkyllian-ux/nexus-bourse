@@ -350,7 +350,7 @@ function U_heatmap(items) {
 }
 
 function U_filterMatch(x, key) {
-  if (key === "buy") return x.light === "green" && !(x.entry && x.entry.too_high);
+  if (key === "buy") return U_status(x)[0] === "buy";
   if (key === "reprise") return !!(x.timing && x.timing.state === "reprise");
   if (key === "vol") return !!(x.timing && x.timing.rel_vol != null && x.timing.rel_vol >= 1.5);
   if (key === "no_energy") return (x.sector_family || "") !== "Énergie & transport pétrolier";
@@ -366,11 +366,15 @@ function U_renderStockList(items, filterKey) {
     return '<div class="ulist">' + colHead + matched.map(U_stockRow).join("") + '</div>';
   }
   var g = items.filter(function (x) { return x.light === "green"; });
-  var buy = g.filter(function (x) { return !(x.entry && x.entry.too_high); }), wait = g.filter(function (x) { return x.entry && x.entry.too_high; });
+  var cap = g.filter(function (x) { return U_status(x)[0] === "cap"; });
+  var g2 = g.filter(function (x) { return cap.indexOf(x) < 0; });
+  var buy = g2.filter(function (x) { return !(x.entry && x.entry.too_high); }), wait = g2.filter(function (x) { return x.entry && x.entry.too_high; });
   var rest = items.filter(function (x) { return x.light !== "green"; });
   var h = U_sec("buy", "À acheter", buy.length);
+  var capH = cap.length ? U_sec("wait", "Secteur plein chez toi", cap.length) + '<div class="ulist">' + colHead + cap.map(U_stockRow).join("") + '</div>' : "";
   h += buy.length ? '<div class="ulist">' + colHead + buy.map(U_stockRow).join("") + '</div>' : '<div class="uempty">' + (g.length ? "Aucune action au bon prix aujourd\'hui : les vertes sont trop proches de leur plus haut." : "Aucune action verte aujourd\'hui.") + '</div>';
   if (wait.length) h += U_sec("wait", "Attendre un repli", wait.length) + '<div class="ulist">' + colHead + wait.map(U_stockRow).join("") + '</div>';
+  h += capH;
   h += U_sec("other", "Autres", rest.length) + '<details class="ufold"><summary>Voir les ' + rest.length + ' autres actions analysées</summary><div class="ulist">' + colHead + rest.map(U_stockRow).join("") + '</div></details>';
   return h;
 }
@@ -498,7 +502,9 @@ function U_head(tk, label, title, sub, price, chgHtml, bdg) {
 function U_more(html, title) { return html ? '<details class="umore"><summary>' + U_e(title || "Tout le détail") + '</summary><div class="umorebody">' + html + '</div></details>' : ""; }
 function U_expl(t) { return t ? '<div class="uexpl">' + U_e(t) + '</div>' : ""; }
 // ---------- Actions
+function U_capOf(x) { var oc = U_overCap(); if (!oc || !x || !x.sector_family) return null; return oc.find(function (f) { return f.family === x.sector_family; }) || null; }
 function U_status(x) {
+  if (x.light === "green") { var cf = U_capOf(x); if (cf) return ["cap", "Secteur plein · " + U_f(cf.pct, 0) + " %"]; }
   if (x.light === "green") return (x.entry && x.entry.too_high) ? ["wait", "Attendre un repli"] : ["buy", "À acheter"];
   if (x.light === "orange") return ["watch", "Surveiller"];
   return ["no", "Non"];
@@ -523,7 +529,9 @@ function U_stockSheet(x) {
   if (e.high_52w_eur != null) tiles.push(U_tile("Plus haut 52 sem.", U_f(e.high_52w_eur) + " €", "cours " + U_pc(e.pct_from_high) + " · " + U_pc(e.pct_vs_ma50) + " vs moy. 50 j"));
   h += '<div class="utiles">' + tiles.join("") + '</div>';
   h += '<div class="uisin">' + (x.isin ? isinHtml(x.isin, true) : '<span class="us">ISIN introuvable – cherche le nom</span>') + '</div>';
-  var ex = st[0] === "wait" ? "Verte au radar, mais trop proche de son plus haut : on attend un repli sous " + U_f(e.entry_eur) + " € avant d'acheter."
+  var cfx = U_capOf(x);
+  var ex = st[0] === "cap" ? "Signal radar : " + ((x.entry && x.entry.too_high) ? "Attendre un repli" : "À acheter") + ", mais secteur « " + x.sector_family + " » déjà à " + U_f(cfx.pct, 0) + " % de ton portefeuille (plafond 30 %) : ne pas renforcer ce secteur."
+    : st[0] === "wait" ? "Verte au radar, mais trop proche de son plus haut : on attend un repli sous " + U_f(e.entry_eur) + " € avant d'acheter."
     : st[0] === "buy" ? "Verte au radar et prix correct. Petite ligne possible (5 % max du budget, compte-titres), fractions possibles chez Trade Republic."
       : String(x.reason || "");
   h += U_expl(ex);
@@ -538,7 +546,7 @@ function U_stockSheet(x) {
 }
 function U_stockRow(x) {
   var st = U_status(x);
-  var extra = U_timingBadge(x.timing, false);
+  var extra = (U_held(x.ticker) ? '<span class="ubdg held">Détenue</span>' : "") + U_timingBadge(x.timing, false);
   var metrics = [];
   if (x.score != null) metrics.push('<span>SC <b>' + U_f(x.score, 0) + '</b></span>');
   if (x.timing && x.timing.rel_vol != null) metrics.push('<span>VOL <b>×' + U_f(x.timing.rel_vol, 1) + '</b></span>');
@@ -762,8 +770,14 @@ window.pfLines = function () {
   if (cr.length) h += U_sec("other", "Crypto · OKX", cr.length) + U_list(cr.map(mk));
   return h + '</div>';
 };
+var U_pfSeen = null;
 window.pfRender = function () {
   U_o.pfRender();
+  if (U_D && typeof PFS !== "undefined" && PFS.data && U_pfSeen !== PFS.data) {
+    U_pfSeen = PFS.data;
+    var se = document.getElementById("stocks");
+    if (se && window.stocks) { try { se.innerHTML = window.stocks(U_D); } catch (x) { } }
+  }
   var el = document.getElementById("portfolio");
   if (el && PFS.data) {
     var app = document.getElementById("pf-app");

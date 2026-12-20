@@ -508,3 +508,7 @@ body{padding-bottom:calc(20px + env(safe-area-inset-bottom))!important}
 .chrome{position:sticky;top:0;z-index:10;background:rgba(6,9,14,.95);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .chrome .top,.chrome .mktstrip,.chrome .topseg-wrap{position:static;top:auto;background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none}
 .chrome .mktstrip{background:rgba(9,14,21,.85)}
+
+/* v24 : cohérence Actions / Portefeuille */
+.ubdg.cap{color:#ffb020;background:rgba(255,176,32,.12);border:1px solid rgba(255,176,32,.45)}
+.ubdg.held{color:#38e4ff;background:rgba(56,228,255,.1);border:1px solid rgba(56,228,255,.4)}
