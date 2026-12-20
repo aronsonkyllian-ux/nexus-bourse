@@ -202,5 +202,22 @@
    "DFIN",
    "IDT"
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "etfs": {
+   "CW8.PA": "buy"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "NUE",
+   "COP",
+   "TNK",
+   "DFIN",
+   "IDT"
+  ]
  }
 ]
