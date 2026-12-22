@@ -198,7 +198,22 @@
    "score": 90,
    "rank": 2,
    "source": "radar"
+  },
+  {
+   "ticker": "XOM",
+   "name": "Exxonmobil Holdings Corporation",
+   "yahoo_symbol": "XOM",
+   "currency": "USD",
+   "first_date": "2026-12-22",
+   "first_time": null,
+   "entry_price": 158.67,
+   "entry_price_eur": 148.26,
+   "cw8_entry_eur": 707.54,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 90,
+   "rank": 1,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-20T18:14:56+01:00"
+ "updated_at": "2026-12-22T23:28:15+01:00"
 }
