@@ -240,18 +240,18 @@
  {
   "date": "2026-12-23",
   "etfs": {
-   "CW8.PA": "buy"
+   "CW8.PA": "wait"
   },
   "crypto": {
    "A": "orange",
    "B": "red"
   },
   "stocks_green": [
-   "NUE",
    "XOM",
    "STNG",
    "DFIN",
-   "IDT"
+   "IDT",
+   "SBLK"
   ]
  }
 ]
