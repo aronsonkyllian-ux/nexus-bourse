@@ -1,8 +1,8 @@
 {
  "title": "Test des règles de vente (papier)",
  "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
- "updated_at": "2026-12-22T23:28:15+01:00",
- "as_of_close": "2026-12-22",
+ "updated_at": "2026-12-23T08:24:07+01:00",
+ "as_of_close": "2026-12-21",
  "stake_eur_per_pick": 100.0,
  "rules": {
   "A": "+20 % fixe : acheter à l'entrée, garder ; vendre 1/3 quand la clôture atteint +20 % vs entrée (une seule fois) ; tout vendre quand le verdict de vente du radar est « Tout vendre » (thèse cassée : Piotroski ≤ 3, Altman Z < 1,8 ou qualité au rouge).",
@@ -19,53 +19,53 @@
  "totals": {
   "A": {
    "invested_eur": 1500.0,
-   "value_eur": 1539.52,
-   "gain_eur": 39.52,
-   "gain_pct": 2.6,
+   "value_eur": 1525.55,
+   "gain_eur": 25.55,
+   "gain_pct": 1.7,
    "fees_eur": 15.0,
    "realized_after_fees_eur": 0.0,
    "tax_eur": 0.0,
-   "net_gain_eur": 24.52,
-   "net_gain_pct": 1.6,
+   "net_gain_eur": 10.55,
+   "net_gain_pct": 0.7,
    "n_sales": 0,
    "n_open": 15
   },
   "B": {
    "invested_eur": 1500.0,
-   "value_eur": 1541.01,
-   "gain_eur": 41.01,
-   "gain_pct": 2.7,
-   "fees_eur": 18.0,
-   "realized_after_fees_eur": 24.31,
-   "tax_eur": 7.29,
-   "net_gain_eur": 15.72,
-   "net_gain_pct": 1.0,
-   "n_sales": 3,
-   "n_open": 12
+   "value_eur": 1530.59,
+   "gain_eur": 30.59,
+   "gain_pct": 2.0,
+   "fees_eur": 17.0,
+   "realized_after_fees_eur": 15.3,
+   "tax_eur": 4.59,
+   "net_gain_eur": 9.0,
+   "net_gain_pct": 0.6,
+   "n_sales": 2,
+   "n_open": 13
   },
   "C": {
    "invested_eur": 1500.0,
-   "value_eur": 1539.52,
-   "gain_eur": 39.52,
-   "gain_pct": 2.6,
+   "value_eur": 1525.55,
+   "gain_eur": 25.55,
+   "gain_pct": 1.7,
    "fees_eur": 15.0,
    "realized_after_fees_eur": 0.0,
    "tax_eur": 0.0,
-   "net_gain_eur": 24.52,
-   "net_gain_pct": 1.6,
+   "net_gain_eur": 10.55,
+   "net_gain_pct": 0.7,
    "n_sales": 0,
    "n_open": 15
   },
   "CW8": {
    "invested_eur": 1500.0,
-   "value_eur": 1530.52,
-   "gain_eur": 30.52,
-   "gain_pct": 2.0,
+   "value_eur": 1499.91,
+   "gain_eur": -0.09,
+   "gain_pct": -0.0,
    "fees_eur": 15.0,
    "realized_after_fees_eur": 0.0,
    "tax_eur": 0.0,
-   "net_gain_eur": 15.52,
-   "net_gain_pct": 1.0,
+   "net_gain_eur": -15.09,
+   "net_gain_pct": -1.0,
    "n_sales": 0,
    "n_open": 15
   }
@@ -79,9 +79,9 @@
    "first_time": "11:00",
    "entry_price": 18.18,
    "entry_price_eur": 16.75,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 18.59,
-   "pct_vs_entry": 11.0,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 17.96,
+   "pct_vs_entry": 7.2,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -181,6 +181,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "TradingView, recherche directe (hors univers liquide du jour ; étape 1, sans le critère dilution)",
+     "piotroski": 8,
+     "altman": 6.52747263993288,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -190,11 +199,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 111.01,
+    "open_value_eur": 107.21,
     "cash_eur": 0.0,
-    "value_eur": 111.01,
-    "gain_eur": 11.01,
-    "gain_pct": 11.0,
+    "value_eur": 107.21,
+    "gain_eur": 7.21,
+    "gain_pct": 7.2,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -202,41 +211,27 @@
     "sales": []
    },
    "B": {
-    "status": "vendue",
-    "remaining_frac": 0.0,
-    "open_value_eur": 0.0,
-    "cash_eur": 111.01,
-    "value_eur": 111.01,
-    "gain_eur": 11.01,
-    "gain_pct": 11.0,
-    "realized_gain_eur": 11.01,
-    "realized_after_fees_eur": 9.01,
-    "fees_eur": 2.0,
-    "n_sales": 1,
-    "sales": [
-     {
-      "date": "2026-12-22",
-      "reason": "+8 % atteint : tout vendre",
-      "fraction": 1.0,
-      "fraction_label": "tout",
-      "close_eur": 18.59,
-      "pct_vs_entry": 11.0,
-      "proceeds_eur": 111.01,
-      "cost_eur": 100.0,
-      "gain_eur": 11.01,
-      "gain_after_fees_eur": 9.01,
-      "fee_eur": 2.0
-     }
-    ]
+    "status": "ouverte",
+    "remaining_frac": 1.0,
+    "open_value_eur": 107.21,
+    "cash_eur": 0.0,
+    "value_eur": 107.21,
+    "gain_eur": 7.21,
+    "gain_pct": 7.2,
+    "realized_gain_eur": 0,
+    "realized_after_fees_eur": 0.0,
+    "fees_eur": 1.0,
+    "n_sales": 0,
+    "sales": []
    },
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 111.01,
+    "open_value_eur": 107.21,
     "cash_eur": 0.0,
-    "value_eur": 111.01,
-    "gain_eur": 11.01,
-    "gain_pct": 11.0,
+    "value_eur": 107.21,
+    "gain_eur": 7.21,
+    "gain_pct": 7.2,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -245,10 +240,10 @@
    },
    "CW8": {
     "entry_eur": 701.87,
-    "now_eur": 707.54,
-    "value_eur": 100.81,
-    "gain_eur": 0.81,
-    "gain_pct": 0.8
+    "now_eur": 693.86,
+    "value_eur": 98.86,
+    "gain_eur": -1.14,
+    "gain_pct": -1.1
    }
   },
   {
@@ -259,9 +254,9 @@
    "first_time": "14:59",
    "entry_price": 46.42,
    "entry_price_eur": 42.69,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 46.13,
-   "pct_vs_entry": 8.1,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 45.03,
+   "pct_vs_entry": 5.5,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -361,6 +356,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 4.16,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -370,11 +374,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 108.06,
+    "open_value_eur": 105.47,
     "cash_eur": 0.0,
-    "value_eur": 108.06,
-    "gain_eur": 8.06,
-    "gain_pct": 8.1,
+    "value_eur": 105.47,
+    "gain_eur": 5.47,
+    "gain_pct": 5.5,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -412,11 +416,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 108.06,
+    "open_value_eur": 105.47,
     "cash_eur": 0.0,
-    "value_eur": 108.06,
-    "gain_eur": 8.06,
-    "gain_pct": 8.1,
+    "value_eur": 105.47,
+    "gain_eur": 5.47,
+    "gain_pct": 5.5,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -425,10 +429,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 693.86,
+    "value_eur": 99.54,
+    "gain_eur": -0.46,
+    "gain_pct": -0.5
    }
   },
   {
@@ -439,9 +443,9 @@
    "first_time": "14:59",
    "entry_price": 356.38,
    "entry_price_eur": 327.77,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 341.7,
-   "pct_vs_entry": 4.3,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 337.98,
+   "pct_vs_entry": 3.1,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -541,6 +545,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 9.0,
+     "altman": 6.38,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -550,11 +563,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 104.25,
+    "open_value_eur": 103.11,
     "cash_eur": 0.0,
-    "value_eur": 104.25,
-    "gain_eur": 4.25,
-    "gain_pct": 4.3,
+    "value_eur": 103.11,
+    "gain_eur": 3.11,
+    "gain_pct": 3.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -564,11 +577,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 104.25,
+    "open_value_eur": 103.11,
     "cash_eur": 0.0,
-    "value_eur": 104.25,
-    "gain_eur": 4.25,
-    "gain_pct": 4.3,
+    "value_eur": 103.11,
+    "gain_eur": 3.11,
+    "gain_pct": 3.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -578,11 +591,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 104.25,
+    "open_value_eur": 103.11,
     "cash_eur": 0.0,
-    "value_eur": 104.25,
-    "gain_eur": 4.25,
-    "gain_pct": 4.3,
+    "value_eur": 103.11,
+    "gain_eur": 3.11,
+    "gain_pct": 3.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -591,10 +604,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 693.86,
+    "value_eur": 99.54,
+    "gain_eur": -0.46,
+    "gain_pct": -0.5
    }
   },
   {
@@ -605,9 +618,9 @@
    "first_time": "14:59",
    "entry_price": 274.16,
    "entry_price_eur": 252.15,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 251.76,
-   "pct_vs_entry": -0.2,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 248.77,
+   "pct_vs_entry": -1.3,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -707,6 +720,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 5.25,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -716,11 +738,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.84,
+    "open_value_eur": 98.66,
     "cash_eur": 0.0,
-    "value_eur": 99.84,
-    "gain_eur": -0.16,
-    "gain_pct": -0.2,
+    "value_eur": 98.66,
+    "gain_eur": -1.34,
+    "gain_pct": -1.3,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -730,11 +752,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.84,
+    "open_value_eur": 98.66,
     "cash_eur": 0.0,
-    "value_eur": 99.84,
-    "gain_eur": -0.16,
-    "gain_pct": -0.2,
+    "value_eur": 98.66,
+    "gain_eur": -1.34,
+    "gain_pct": -1.3,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -744,11 +766,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.84,
+    "open_value_eur": 98.66,
     "cash_eur": 0.0,
-    "value_eur": 99.84,
-    "gain_eur": -0.16,
-    "gain_pct": -0.2,
+    "value_eur": 98.66,
+    "gain_eur": -1.34,
+    "gain_pct": -1.3,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -757,10 +779,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 693.86,
+    "value_eur": 99.54,
+    "gain_eur": -0.46,
+    "gain_pct": -0.5
    }
   },
   {
@@ -771,9 +793,9 @@
    "first_time": "14:59",
    "entry_price": 90.4,
    "entry_price_eur": 83.14,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 87.57,
-   "pct_vs_entry": 5.3,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 84.95,
+   "pct_vs_entry": 2.2,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -873,6 +895,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 10.81,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -882,11 +913,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 105.33,
+    "open_value_eur": 102.18,
     "cash_eur": 0.0,
-    "value_eur": 105.33,
-    "gain_eur": 5.33,
-    "gain_pct": 5.3,
+    "value_eur": 102.18,
+    "gain_eur": 2.18,
+    "gain_pct": 2.2,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -896,11 +927,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 105.33,
+    "open_value_eur": 102.18,
     "cash_eur": 0.0,
-    "value_eur": 105.33,
-    "gain_eur": 5.33,
-    "gain_pct": 5.3,
+    "value_eur": 102.18,
+    "gain_eur": 2.18,
+    "gain_pct": 2.2,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -910,11 +941,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 105.33,
+    "open_value_eur": 102.18,
     "cash_eur": 0.0,
-    "value_eur": 105.33,
-    "gain_eur": 5.33,
-    "gain_pct": 5.3,
+    "value_eur": 102.18,
+    "gain_eur": 2.18,
+    "gain_pct": 2.2,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -923,10 +954,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 693.86,
+    "value_eur": 99.54,
+    "gain_eur": -0.46,
+    "gain_pct": -0.5
    }
   },
   {
@@ -937,9 +968,9 @@
    "first_time": "14:59",
    "entry_price": 376.21,
    "entry_price_eur": 346.0,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 343.15,
-   "pct_vs_entry": -0.8,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 339.4,
+   "pct_vs_entry": -1.9,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1039,6 +1070,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+     "piotroski": 9,
+     "altman": 4.16520298389415,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -1048,11 +1088,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.18,
+    "open_value_eur": 98.09,
     "cash_eur": 0.0,
-    "value_eur": 99.18,
-    "gain_eur": -0.82,
-    "gain_pct": -0.8,
+    "value_eur": 98.09,
+    "gain_eur": -1.91,
+    "gain_pct": -1.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1062,11 +1102,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.18,
+    "open_value_eur": 98.09,
     "cash_eur": 0.0,
-    "value_eur": 99.18,
-    "gain_eur": -0.82,
-    "gain_pct": -0.8,
+    "value_eur": 98.09,
+    "gain_eur": -1.91,
+    "gain_pct": -1.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1076,11 +1116,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 99.18,
+    "open_value_eur": 98.09,
     "cash_eur": 0.0,
-    "value_eur": 99.18,
-    "gain_eur": -0.82,
-    "gain_pct": -0.8,
+    "value_eur": 98.09,
+    "gain_eur": -1.91,
+    "gain_pct": -1.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1089,10 +1129,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 693.86,
+    "value_eur": 99.54,
+    "gain_eur": -0.46,
+    "gain_pct": -0.5
    }
   },
   {
@@ -1103,9 +1143,9 @@
    "first_time": "20:40",
    "entry_price": 101.91,
    "entry_price_eur": 93.75,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 92.15,
-   "pct_vs_entry": -1.7,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 92.93,
+   "pct_vs_entry": -0.9,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1205,6 +1245,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+     "piotroski": 7,
+     "altman": 3.4331876124763,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 26,
@@ -1214,11 +1263,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.29,
+    "open_value_eur": 99.12,
     "cash_eur": 0.0,
-    "value_eur": 98.29,
-    "gain_eur": -1.71,
-    "gain_pct": -1.7,
+    "value_eur": 99.12,
+    "gain_eur": -0.88,
+    "gain_pct": -0.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1228,11 +1277,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.29,
+    "open_value_eur": 99.12,
     "cash_eur": 0.0,
-    "value_eur": 98.29,
-    "gain_eur": -1.71,
-    "gain_pct": -1.7,
+    "value_eur": 99.12,
+    "gain_eur": -0.88,
+    "gain_pct": -0.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1242,11 +1291,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.29,
+    "open_value_eur": 99.12,
     "cash_eur": 0.0,
-    "value_eur": 98.29,
-    "gain_eur": -1.71,
-    "gain_pct": -1.7,
+    "value_eur": 99.12,
+    "gain_eur": -0.88,
+    "gain_pct": -0.9,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1255,10 +1304,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 707.54,
-    "value_eur": 101.98,
-    "gain_eur": 1.98,
-    "gain_pct": 2.0
+    "now_eur": 693.86,
+    "value_eur": 100.01,
+    "gain_eur": 0.01,
+    "gain_pct": 0.0
    }
   },
   {
@@ -1269,9 +1318,9 @@
    "first_time": "20:40",
    "entry_price": 64.62,
    "entry_price_eur": 59.45,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 54.49,
-   "pct_vs_entry": -8.3,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 55.85,
+   "pct_vs_entry": -6.1,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1371,6 +1420,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 4.67,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 24,
@@ -1380,11 +1438,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 91.66,
+    "open_value_eur": 93.94,
     "cash_eur": 0.0,
-    "value_eur": 91.66,
-    "gain_eur": -8.34,
-    "gain_pct": -8.3,
+    "value_eur": 93.94,
+    "gain_eur": -6.06,
+    "gain_pct": -6.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1394,11 +1452,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 91.66,
+    "open_value_eur": 93.94,
     "cash_eur": 0.0,
-    "value_eur": 91.66,
-    "gain_eur": -8.34,
-    "gain_pct": -8.3,
+    "value_eur": 93.94,
+    "gain_eur": -6.06,
+    "gain_pct": -6.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1408,11 +1466,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 91.66,
+    "open_value_eur": 93.94,
     "cash_eur": 0.0,
-    "value_eur": 91.66,
-    "gain_eur": -8.34,
-    "gain_pct": -8.3,
+    "value_eur": 93.94,
+    "gain_eur": -6.06,
+    "gain_pct": -6.1,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1421,10 +1479,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 707.54,
-    "value_eur": 101.98,
-    "gain_eur": 1.98,
-    "gain_pct": 2.0
+    "now_eur": 693.86,
+    "value_eur": 100.01,
+    "gain_eur": 0.01,
+    "gain_pct": 0.0
    }
   },
   {
@@ -1435,9 +1493,9 @@
    "first_time": null,
    "entry_price": 82.38,
    "entry_price_eur": 75.81,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 74.96,
-   "pct_vs_entry": -1.1,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 73.83,
+   "pct_vs_entry": -2.6,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1537,6 +1595,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 8.0,
+     "altman": 4.94,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -1546,11 +1613,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.88,
+    "open_value_eur": 97.38,
     "cash_eur": 0.0,
-    "value_eur": 98.88,
-    "gain_eur": -1.12,
-    "gain_pct": -1.1,
+    "value_eur": 97.38,
+    "gain_eur": -2.62,
+    "gain_pct": -2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1560,11 +1627,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.88,
+    "open_value_eur": 97.38,
     "cash_eur": 0.0,
-    "value_eur": 98.88,
-    "gain_eur": -1.12,
-    "gain_pct": -1.1,
+    "value_eur": 97.38,
+    "gain_eur": -2.62,
+    "gain_pct": -2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1574,11 +1641,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 98.88,
+    "open_value_eur": 97.38,
     "cash_eur": 0.0,
-    "value_eur": 98.88,
-    "gain_eur": -1.12,
-    "gain_pct": -1.1,
+    "value_eur": 97.38,
+    "gain_eur": -2.62,
+    "gain_pct": -2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1587,10 +1654,10 @@
    },
    "CW8": {
     "entry_eur": 692.67,
-    "now_eur": 707.54,
-    "value_eur": 102.15,
-    "gain_eur": 2.15,
-    "gain_pct": 2.1
+    "now_eur": 693.86,
+    "value_eur": 100.17,
+    "gain_eur": 0.17,
+    "gain_pct": 0.2
    }
   },
   {
@@ -1601,9 +1668,9 @@
    "first_time": null,
    "entry_price": 35.1,
    "entry_price_eur": 32.24,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 33.19,
-   "pct_vs_entry": 2.9,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 33.65,
+   "pct_vs_entry": 4.4,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1694,6 +1761,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 9.0,
+     "altman": 4.23,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 22,
@@ -1703,11 +1779,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 102.95,
+    "open_value_eur": 104.37,
     "cash_eur": 0.0,
-    "value_eur": 102.95,
-    "gain_eur": 2.95,
-    "gain_pct": 2.9,
+    "value_eur": 104.37,
+    "gain_eur": 4.37,
+    "gain_pct": 4.4,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1717,11 +1793,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 102.95,
+    "open_value_eur": 104.37,
     "cash_eur": 0.0,
-    "value_eur": 102.95,
-    "gain_eur": 2.95,
-    "gain_pct": 2.9,
+    "value_eur": 104.37,
+    "gain_eur": 4.37,
+    "gain_pct": 4.4,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1731,11 +1807,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 102.95,
+    "open_value_eur": 104.37,
     "cash_eur": 0.0,
-    "value_eur": 102.95,
-    "gain_eur": 2.95,
-    "gain_pct": 2.9,
+    "value_eur": 104.37,
+    "gain_eur": 4.37,
+    "gain_pct": 4.4,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1744,10 +1820,10 @@
    },
    "CW8": {
     "entry_eur": 696.53,
-    "now_eur": 707.54,
-    "value_eur": 101.58,
-    "gain_eur": 1.58,
-    "gain_pct": 1.6
+    "now_eur": 693.86,
+    "value_eur": 99.62,
+    "gain_eur": -0.38,
+    "gain_pct": -0.4
    }
   },
   {
@@ -1758,9 +1834,9 @@
    "first_time": null,
    "entry_price": 229.95,
    "entry_price_eur": 213.97,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 234.82,
-   "pct_vs_entry": 9.7,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 232.76,
+   "pct_vs_entry": 8.8,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1806,6 +1882,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 9.0,
+     "altman": 4.57,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -1815,11 +1900,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 109.75,
+    "open_value_eur": 108.78,
     "cash_eur": 0.0,
-    "value_eur": 109.75,
-    "gain_eur": 9.75,
-    "gain_pct": 9.7,
+    "value_eur": 108.78,
+    "gain_eur": 8.78,
+    "gain_pct": 8.8,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1857,11 +1942,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 109.75,
+    "open_value_eur": 108.78,
     "cash_eur": 0.0,
-    "value_eur": 109.75,
-    "gain_eur": 9.75,
-    "gain_pct": 9.7,
+    "value_eur": 108.78,
+    "gain_eur": 8.78,
+    "gain_pct": 8.8,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1870,10 +1955,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 693.86,
+    "value_eur": 101.18,
+    "gain_eur": 1.18,
+    "gain_pct": 1.2
    }
   },
   {
@@ -1884,9 +1969,9 @@
    "first_time": null,
    "entry_price": 41.73,
    "entry_price_eur": 38.83,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 40.24,
-   "pct_vs_entry": 3.6,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 39.84,
+   "pct_vs_entry": 2.6,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -1932,6 +2017,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 7.0,
+     "altman": 3.21,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -1941,11 +2035,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 103.64,
+    "open_value_eur": 102.6,
     "cash_eur": 0.0,
-    "value_eur": 103.64,
-    "gain_eur": 3.64,
-    "gain_pct": 3.6,
+    "value_eur": 102.6,
+    "gain_eur": 2.6,
+    "gain_pct": 2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1955,11 +2049,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 103.64,
+    "open_value_eur": 102.6,
     "cash_eur": 0.0,
-    "value_eur": 103.64,
-    "gain_eur": 3.64,
-    "gain_pct": 3.6,
+    "value_eur": 102.6,
+    "gain_eur": 2.6,
+    "gain_pct": 2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1969,11 +2063,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 103.64,
+    "open_value_eur": 102.6,
     "cash_eur": 0.0,
-    "value_eur": 103.64,
-    "gain_eur": 3.64,
-    "gain_pct": 3.6,
+    "value_eur": 102.6,
+    "gain_eur": 2.6,
+    "gain_pct": 2.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -1982,10 +2076,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 693.86,
+    "value_eur": 101.18,
+    "gain_eur": 1.18,
+    "gain_pct": 1.2
    }
   },
   {
@@ -2057,10 +2151,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 693.86,
+    "value_eur": 101.18,
+    "gain_eur": 1.18,
+    "gain_pct": 1.2
    }
   },
   {
@@ -2071,9 +2165,9 @@
    "first_time": null,
    "entry_price": 127.07,
    "entry_price_eur": 118.46,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 126.37,
-   "pct_vs_entry": 6.7,
+   "last_close_date": "2026-12-21",
+   "last_close_eur": 123.94,
+   "pct_vs_entry": 4.6,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -2101,6 +2195,15 @@
      "quality": "green",
      "reasons": [],
      "checked_at": "2026-12-22T23:28:15+01:00"
+    },
+    "2026-12-21": {
+     "sell_all": false,
+     "source": "liste publique du jour (dossier complet)",
+     "piotroski": 9.0,
+     "altman": 3.37,
+     "quality": "green",
+     "reasons": [],
+     "checked_at": "2026-12-23T08:24:07+01:00"
     }
    },
    "adapted_target_pct": 16,
@@ -2110,11 +2213,11 @@
    "A": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 106.68,
+    "open_value_eur": 104.62,
     "cash_eur": 0.0,
-    "value_eur": 106.68,
-    "gain_eur": 6.68,
-    "gain_pct": 6.7,
+    "value_eur": 104.62,
+    "gain_eur": 4.62,
+    "gain_pct": 4.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -2124,11 +2227,11 @@
    "B": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 106.68,
+    "open_value_eur": 104.62,
     "cash_eur": 0.0,
-    "value_eur": 106.68,
-    "gain_eur": 6.68,
-    "gain_pct": 6.7,
+    "value_eur": 104.62,
+    "gain_eur": 4.62,
+    "gain_pct": 4.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -2138,11 +2241,11 @@
    "C": {
     "status": "ouverte",
     "remaining_frac": 1.0,
-    "open_value_eur": 106.68,
+    "open_value_eur": 104.62,
     "cash_eur": 0.0,
-    "value_eur": 106.68,
-    "gain_eur": 6.68,
-    "gain_pct": 6.7,
+    "value_eur": 104.62,
+    "gain_eur": 4.62,
+    "gain_pct": 4.6,
     "realized_gain_eur": 0,
     "realized_after_fees_eur": 0.0,
     "fees_eur": 1.0,
@@ -2151,10 +2254,10 @@
    },
    "CW8": {
     "entry_eur": 673.99,
-    "now_eur": 707.54,
-    "value_eur": 104.98,
-    "gain_eur": 4.98,
-    "gain_pct": 5.0
+    "now_eur": 673.99,
+    "value_eur": 100.0,
+    "gain_eur": 0.0,
+    "gain_pct": 0.0
    }
   },
   {
@@ -2165,9 +2268,9 @@
    "first_time": null,
    "entry_price": 158.67,
    "entry_price_eur": 148.26,
-   "last_close_date": "2026-12-22",
-   "last_close_eur": 148.26,
-   "pct_vs_entry": 0.0,
+   "last_close_date": null,
+   "last_close_eur": null,
+   "pct_vs_entry": null,
    "radar_sell_today": {
     "known": true,
     "sell_all": false,
@@ -2238,10 +2341,10 @@
     "entry_eur": 707.54,
     "now_eur": 707.54,
     "value_eur": 100.0,
-    "gain_eur": -0.0,
-    "gain_pct": -0.0
+    "gain_eur": 0.0,
+    "gain_pct": 0.0
    }
   }
  ],
- "summary": "Test des règles de vente (papier) : A « +20 % fixe » +39,52 € brut (+24,52 € net) ; B « Ta règle +8 % » +41,01 € brut (+15,72 € net) ; C « Objectif adapté » +39,52 € brut (+24,52 € net) ; CW8 +30,52 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+ "summary": "Test des règles de vente (papier) : A « +20 % fixe » +25,55 € brut (+10,55 € net) ; B « Ta règle +8 % » +30,59 € brut (+9,00 € net) ; C « Objectif adapté » +25,55 € brut (+10,55 € net) ; CW8 −0,09 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
 }

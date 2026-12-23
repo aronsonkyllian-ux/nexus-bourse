@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-22T23:28:15+01:00",
+ "updated_at": "2026-12-23T08:24:07+01:00",
  "paper": true,
  "disclaimer": "Radar papier : aucun ordre, aucun accès à un compte. Ce n'est pas un conseil en investissement.",
  "broker": {
@@ -11,44 +11,44 @@
  "budget_eur": null,
  "market": {
   "vix": {
-   "last": 17.35,
-   "chg5d": -31.7
+   "last": 17.0,
+   "chg5d": -30.9
   },
-  "eurusd": 1.0702,
+  "eurusd": 1.0689,
   "fng_crypto": {
-   "value": 12,
+   "value": 10,
    "label": "Extreme Fear"
   },
   "ticker_strip": [
    {
     "id": "SPX",
     "label": "S&P 500",
-    "price": 7318.0,
-    "chg_pct": -0.42,
+    "price": 7349.0,
+    "chg_pct": 0.66,
     "decimals": 0,
     "unit": ""
    },
    {
     "id": "VIX",
     "label": "VIX",
-    "price": 17.4,
-    "chg_pct": 2.06,
+    "price": 17.0,
+    "chg_pct": -2.24,
     "decimals": 1,
     "unit": ""
    },
    {
     "id": "OIL",
     "label": "WTI",
-    "price": 84.52,
-    "chg_pct": 3.15,
+    "price": 83.19,
+    "chg_pct": -1.36,
     "decimals": 2,
     "unit": "$"
    },
    {
     "id": "EURUSD",
     "label": "EUR/USD",
-    "price": 1.0702,
-    "chg_pct": 0.2,
+    "price": 1.0689,
+    "chg_pct": -0.16,
     "decimals": 4,
     "unit": ""
    }
@@ -67,17 +67,18 @@
    "pea_note": null,
    "broker": "Trade Republic (PEA ou compte-titres) — à confirmer dans l'appli",
    "replication": "Synthétique (swap) — risque de contrepartie encadré",
-   "price": 707.54,
+   "price": 693.86,
    "currency": "EUR",
-   "sma50": 699.86,
-   "sma200": 674.82,
-   "perf_1m": 2.7,
-   "perf_3m": 0.5,
-   "perf_12m": 16.4,
-   "perf_5d": 2.9,
-   "from_52w_high": -1.6,
-   "from_3m_high": -1.6,
+   "sma50": 700.02,
+   "sma200": 674.37,
+   "perf_1m": 0.4,
+   "perf_3m": -0.8,
+   "perf_12m": 14.5,
+   "perf_5d": 0.6,
+   "from_52w_high": -3.5,
+   "from_3m_high": -3.5,
    "spark": [
+    679.2,
     680.56,
     674.7,
     679.25,
@@ -206,14 +207,13 @@
     685.79,
     675.91,
     673.99,
-    693.86,
-    707.54
+    693.86
    ],
-   "signal": "wait",
-   "signal_label": "🟠 Attendre",
+   "signal": "buy",
+   "signal_label": "🟢 Acheter",
    "last_signal": "2026-12-04",
    "last_signal_kind": "buy",
-   "days_since_signal": 18,
+   "days_since_signal": 13,
    "signal_history": [
     {
      "date": "2025-04-28",
@@ -271,13 +271,13 @@
      "source": "Yahoo chart"
     },
     "valeur": {
-     "light": "orange",
-     "text": "-1.6 % sous le plus haut 3 mois (seuil d'achat : −3 à −8 %)",
+     "light": "green",
+     "text": "petite baisse : -3.5 % sous le plus haut 3 mois",
      "source": "Yahoo chart"
     },
     "sentiment": {
      "light": "green",
-     "text": "VIX 17.35 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
+     "text": "VIX 17.0 ; presse 4 j : 0 titres négatifs / 1 positifs sur 15",
      "source": "Yahoo ^VIX + Google News"
     },
     "risque": {
@@ -286,10 +286,15 @@
      "source": "Yahoo chart"
     }
    },
-   "light": "orange",
-   "blocked_by": "wait",
-   "reason": "Pas de nouveau signal : le dernier date du 04/12/2026 (18 j). Prochain signal possible dans environ 27 j, rattrapage à 60 j. Aujourd'hui : -1.6 % sous le plus haut 3 mois, 4.8 % vs la moyenne 200 j.",
+   "light": "green",
+   "blocked_by": null,
+   "reason": "Petite baisse favorable : -3.5 % sous le plus haut 3 mois, -0.9 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite.",
    "news": [
+    {
+     "title": "TECHNIP ENERGIES Cours Action TE, Cotation Bourse Euronext Paris - Boursorama",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wMExpbk5zQUNLNEJpaUtlczNubWYwTXV0S1FMamVmR1VkSV9jc3V4dVIzR1JqeEFLOHAxZ1BOVTZZbE51ZExySlYtZHRVWElf?oc=5",
+     "date": "2026-12-23T04:04:49+00:00"
+    },
     {
      "title": "ETF en 2026 : collecte record, frais, gestion active - Andlil",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYYzltN2hDbkRnN3hCa25vT0lUSkhTcjRNY1pXWm55NE92VEFpZWs2M0NVV19PTFRaeUFQYkVwZ3Q3OWtBempUNzQtSzZlTWRIRUlxOHBBa3k5MmNCdlZSb052Q3FLLUxCVkZpR3ItbEJXbUxDMkE?oc=5",
@@ -309,14 +314,9 @@
      "title": "Combien d’ETF en portefeuille ? Repérer les recoupements - Andlil",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HOHlRZlJYdjFRRktldWRvdmEtUGN1M3lSRGJkZkE4bDRxVXhyQU5ZaHUxd0tPLUYxVHVvSXlXZkg1WkFIZWZyZjMwRTZtcUNPZkdLZFFOV1BZd1RZZGJkeklvY2pXTHpEM01GN2t3cmJFSjZSTVpOeHltQQ?oc=5",
      "date": "2026-12-22T10:42:32+00:00"
-    },
-    {
-     "title": "A3GZV6 Prix de l'action et Graphique - LSX:A3GZV6 - TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KbGtoRkdGZjUwY21ZZGxOcHQzLU92QzhlWXFQMXVGeVV3djVGM2xRRngwQUZQWThFUUQwV3hxS2tiUFRVT0pidVVkZGNRaDBNVTNueHdILThSdw?oc=5",
-     "date": "2026-12-19T03:02:18+00:00"
     }
    ],
-   "dca_pct": null,
+   "dca_pct": 100,
    "dca_eur": null,
    "pros": {
     "analysts": [
@@ -327,6 +327,12 @@
      }
     ],
     "news": [
+     {
+      "title": "TECHNIP ENERGIES Cours Action TE, Cotation Bourse Euronext Paris - Boursorama",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9wMExpbk5zQUNLNEJpaUtlczNubWYwTXV0S1FMamVmR1VkSV9jc3V4dVIzR1JqeEFLOHAxZ1BOVTZZbE51ZExySlYtZHRVWElf?oc=5",
+      "date": "2026-12-23T04:04:49+00:00",
+      "source": "Google News"
+     },
      {
       "title": "ETF en 2026 : collecte record, frais, gestion active - Andlil",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYYzltN2hDbkRnN3hCa25vT0lUSkhTcjRNY1pXWm55NE92VEFpZWs2M0NVV19PTFRaeUFQYkVwZ3Q3OWtBempUNzQtSzZlTWRIRUlxOHBBa3k5MmNCdlZSb052Q3FLLUxCVkZpR3ItbEJXbUxDMkE?oc=5",
@@ -349,12 +355,6 @@
       "title": "Combien d’ETF en portefeuille ? Repérer les recoupements - Andlil",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HOHlRZlJYdjFRRktldWRvdmEtUGN1M3lSRGJkZkE4bDRxVXhyQU5ZaHUxd0tPLUYxVHVvSXlXZkg1WkFIZWZyZjMwRTZtcUNPZkdLZFFOV1BZd1RZZGJkeklvY2pXTHpEM01GN2t3cmJFSjZSTVpOeHltQQ?oc=5",
       "date": "2026-12-22T10:42:32+00:00",
-      "source": "Google News"
-     },
-     {
-      "title": "A3GZV6 Prix de l'action et Graphique - LSX:A3GZV6 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KbGtoRkdGZjUwY21ZZGxOcHQzLU92QzhlWXFQMXVGeVV3djVGM2xRRngwQUZQWThFUUQwV3hxS2tiUFRVT0pidVVkZGNRaDBNVTNueHdILThSdw?oc=5",
-      "date": "2026-12-19T03:02:18+00:00",
       "source": "Google News"
      }
     ],
@@ -403,25 +403,25 @@
     ]
    },
    "adapted_target": {
-    "pct": 7,
-    "vol_pct": 13.0,
+    "pct": 6,
+    "vol_pct": 12.9,
     "months": 3,
     "basis": "cours actuel",
-    "price_eur": 757.07
+    "price_eur": 735.49
    }
   }
  ],
  "etfs_hidden": 0,
  "dca": {
-  "invested_pct": 0,
-  "reserve_pct": 100,
+  "invested_pct": 100,
+  "reserve_pct": 0,
   "note": "Le CW8 contient déjà ~1 500 grandes entreprises du monde (USA, Nasdaq, Europe…) : un seul ETF suffit. Acheter seulement sur signal, en groupant 40 à 50 € pour limiter le frais de 1 € chez Trade Republic. Ce n'est pas un ordre d'achat automatique."
  },
  "crypto": {
   "available": true,
-  "updated_at": "2026-12-20T07:24:46.729970+00:00",
-  "age_h": 63.0,
-  "stale": true,
+  "updated_at": "2026-12-23T07:23:10.443426+00:00",
+  "age_h": 0.0,
+  "stale": false,
   "items": [
    {
     "key": "A",
@@ -431,11 +431,11 @@
     "summary": "ETH a bien baissé, mais pas encore de stabilisation.",
     "coin": null,
     "reasons": [
-     "ETH 1543.92 USDT (≈ 1447.47 EUR) : +4.9 % sur 7 j, -13.4 % sur 30 j, -45.0 % sous le plus haut 90 j (2807.67), -68.9 % sous son record de 4957.98",
-     "Stabilisation ETH : 4/5 critères (✅ pas de nouveau plus bas 30 j depuis ≥ 5 j; ❌ volatilité qui se calme (7 j/30 j = 0.94 ≤ 0.8); ✅ plus bas plus haut (bas 7 j 1304.61 > bas 7 j précédents 1272.54); ✅ prix au-dessus de l'EMA20 4h (1501.51); ✅ variation 7 j contenue (|+4.9 %| ≤ 8 %))",
-     "Fear & Greed 13 (« Extreme Fear »), il y a 7 j : 7, plus bas 30 j : 5",
-     "ETF ETH US : +43.0 M$ le 18 Dec 2026, +47.7 M$ sur 5 jours de bourse",
-     "Funding ETH moy. 3 j 0.0036 % / 8 h ; OI contrats +7.5 % sur 7 j ; ratio comptes long/short 1.76"
+     "ETH 1529.57 USDT (≈ 1430.28 EUR) : +10.4 % sur 7 j, -11.0 % sur 30 j, -45.0 % sous le plus haut 90 j (2778.6), -69.1 % sous son record de 4957.98",
+     "Stabilisation ETH : 2/5 critères (✅ pas de nouveau plus bas 30 j depuis ≥ 5 j; ❌ volatilité qui se calme (7 j/30 j = 0.92 ≤ 0.8); ❌ plus bas plus haut (bas 7 j 1304.61 > bas 7 j précédents 1351.37); ✅ prix au-dessus de l'EMA20 4h (1502.22); ❌ variation 7 j contenue (|+10.4 %| ≤ 8 %))",
+     "Fear & Greed 10 (« Extreme Fear »), il y a 7 j : 6, plus bas 30 j : 5",
+     "ETF ETH US : -32.5 M$ le 22 Dec 2026, +74.3 M$ sur 5 jours de bourse",
+     "Funding ETH moy. 3 j 0.0028 % / 8 h ; OI contrats +4.9 % sur 7 j ; ratio comptes long/short 2.67"
     ]
    },
    {
@@ -446,38 +446,28 @@
     "summary": "Marché en stabilisation : ne pas lancer le bot maintenant. Crypto prévue le moment venu : PEPE-USDT.",
     "coin": "PEPE-USDT",
     "reasons": [
-     "Régime marché (BTC) : stabilisation — BTC 46450 USDT, -3.4 % sur 7 j, -26.4 % sur 30 j, -46.9 % sous le plus haut 90 j ; stabilisation 5/5",
-     "Dominance BTC 54.1 %, capitalisation totale -5.5 % sur 24 h",
-     "ETF BTC US : +12.6 M$ le 18 Dec 2026, -902.4 M$ sur 5 jours de bourse",
-     "Liquidations BTC sur OKX (100 derniers ordres, 0.8 h) : longs 0.0 M$, shorts 0.2 M$",
-     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, ARB-USDT, HYPE-USDT, SUI-USDT, UNI-USDT, MORPHO-USDT, XRP-USDT, XLM-USDT, BNB-USDT, OKB-USDT, DOGE-USDT, LTC-USDT, SOL-USDT, WLD-USDT) ; rapport du 20/12 08:23"
+     "Régime marché (BTC) : stabilisation — BTC 47480 USDT, +5.4 % sur 7 j, -22.0 % sur 30 j, -45.6 % sous le plus haut 90 j ; stabilisation 4/5",
+     "Dominance BTC 54.0 %, capitalisation totale +2.7 % sur 24 h",
+     "ETF BTC US : -77.3 M$ le 22 Dec 2026, -652.3 M$ sur 5 jours de bourse",
+     "Liquidations BTC sur OKX (100 derniers ordres, 1.0 h) : longs 0.0 M$, shorts 0.6 M$",
+     "Sélectionneur DCA : 14 crypto(s) passent le filtre anti-chute (PEPE-USDT, ARB-USDT, SUI-USDT, HYPE-USDT, LINK-USDT, ADA-USDT, UNI-USDT, BCH-USDT, XRP-USDT, LTC-USDT, BNB-USDT, OKB-USDT, DOGE-USDT, SOL-USDT) ; rapport du 23/12 08:22"
     ]
    }
   ],
   "market": {
-   "btc": 46449.9,
-   "eth": 1543.92,
-   "fng": 13,
+   "btc": 47480.0,
+   "eth": 1529.57,
+   "fng": 10,
    "regime": "stabilisation"
   },
-  "eth_eur": 1474.29,
+  "eth_eur": 1429.36,
   "vetoes": [
-   "V3 hack ≥ 100 M$ : « Binance’s $6.3 billion hack puts a fake blockchain startup in the spotlight - Crypto News »",
-   "V3 hack ≥ 100 M$ : « State-sponsored North Korean hackers stole 83% of all crypto taken in 2026, or $7.4 billion — a single heist a »",
-   "V3 hack ≥ 100 M$ : « Crypto Hacks Surge to Record $10B in 2026, North Korea Behind 86% of Losses - CoinCodex »",
-   "V3 hack ≥ 100 M$ : « Binance Founder CZ Warns of Recruiter Scams After $6.3B Hack - Cryptonews.net »",
-   "V3 hack ≥ 100 M$ : « Crypto Hacks Hit All-Time High: Over $9 Billion Stolen in 2026 - Tekedia »",
-   "V3 hack ≥ 100 M$ : « At least $9 billion in cryptocurrency was stolen in 2026, more than double the amount recorded the previous ye »",
-   "V3 hack ≥ 100 M$ : « Bloomberg Links CITA Lab to $6.3 Billion Binance Hack - The Defiant »",
-   "V3 hack ≥ 100 M$ : « Crypto News Today: Bitcoin Devs Soften Quantum Plan, Crypto Hacks Hit $10B - CoinMarketCap »",
-   "V3 hack ≥ 100 M$ : « Crypto Security Losses Near $10B as Major Hacks Hit Exchanges and Wallets - TradingView »",
-   "V3 hack ≥ 100 M$ : « Crypto Industry Lost Record $10 Billion in 2026: Chainalysis Assessed Role of AI and North Korean Hackers - In »",
-   "V3 hack ≥ 100 M$ : « Chainalysis Crypto Crime Report: Annual Stolen Funds Exceed $10 Billion, with Rising Threats from State-Sponso »",
-   "V3 hack ≥ 100 M$ : « North Korean hackers stole record $7.4 billion in crypto in 2026, TRM Labs reports - CEO Economy »",
-   "V3 hack ≥ 100 M$ : « Chainalysis Attributes $8.6 Billion Of 2026 Crypto Theft To North Korean Hackers - OneBullEx »",
-   "V3 hack ≥ 100 M$ : « Binance $6.3B hack began with a fake coding task from someone claiming to be CITA Lab’s CEO - The Cryptonomist »",
-   "V3 hack ≥ 100 M$ : « Binance Founder CZ Points to North Korea’s CITA Lab Behind $6.3B Hack - The Crypto Times »",
-   "V3 hack ≥ 100 M$ : « Binance Hack: $6.3B Theft and the Mystery Firm Behind It - CoinGabbar »"
+   "V3 hack ≥ 100 M$ : « North Korea Crypto Hacks: $8B Stolen, 86% of Losses - shattered.io »",
+   "V3 hack ≥ 100 M$ : « Crypto hacks hit record $9.62B in 2026: CertiK - CoinGeek »",
+   "V3 hack ≥ 100 M$ : « North Korea-Linked Hackers Accounted for 86% of Crypto Hacking Losses This Year, Stealing $8 Billion - bloomin »",
+   "V3 hack ≥ 100 M$ : « A $6.36 billion Binance hack drove North Korea's record year of crypto theft, researchers say - The Cool Down »",
+   "V3 hack ≥ 100 M$ : « Chainalysis Crypto Crime Report 2027: $10 billion stolen - Observatorio Blockchain »",
+   "V3 hack ≥ 100 M$ : « Michael Saylor Says Satoshi Nakamoto's $50 Billion Bitcoin Fortune Cannot Be Stolen: Here's Why - CoinCodex »"
   ],
   "A": {
    "light": "orange",
@@ -507,7 +497,15 @@
   "where": "OKX (ETH en staking BETH + bot DCA)",
   "site": "https://aronsonkyllian-ux.github.io/systeme-leveling/radar/"
  },
- "etf_signals": [],
+ "etf_signals": [
+  {
+   "ticker": "CW8.PA",
+   "name": "Amundi MSCI World (CW8)",
+   "signal": "buy",
+   "label": "🟢 Acheter",
+   "reason": "Petite baisse favorable : -3.5 % sous le plus haut 3 mois, -0.9 % vs la moyenne 50 j. Tendance de fond haussière (cours au-dessus de la moyenne 200 j, ou moyenne 200 j encore croissante). Pour limiter le frais de 1 €, groupe un achat d'environ 40 à 50 € plutôt que 10 €. Signal encore valable depuis le 04/12/2026 : si tu as déjà acheté sur cette baisse, pas besoin de racheter tout de suite."
+  }
+ ],
  "stocks": {
   "max_price_eur": null,
   "fractions": true,
@@ -525,7 +523,7 @@
     "sector_family": "Matériaux de base",
     "price": 269.43,
     "currency": "USD",
-    "price_eur": 251.76,
+    "price_eur": 252.06,
     "market_cap_musd": 59768.0,
     "pe": 17.2,
     "target_upside_pct": 15.0,
@@ -736,6 +734,12 @@
     "altman": 5.25,
     "news": [
      {
+      "title": "Nucor’s 54-Year Dividend Streak Sends a Powerful Signal as Buybacks Top $500 Million",
+      "source": "Barchart",
+      "date": "2026-12-23",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-54-dividend-streak-sends-003002046.html"
+     },
+     {
       "title": "Nucor Insider Sold Shares Worth $1,977,129, According to a Recent SEC Filing",
       "source": "MT Newswires",
       "date": "2026-12-22",
@@ -746,12 +750,6 @@
       "source": "Zacks",
       "date": "2026-12-22",
       "link": "https://finance.yahoo.com/markets/stocks/articles/makes-nucor-nue-strong-momentum-160003176.html"
-     },
-     {
-      "title": "Can These 4 Relative Price Strength Stocks Lead in 2027?",
-      "source": "Zacks",
-      "date": "2026-12-22",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/4-relative-price-strength-stocks-125300317.html"
      }
     ],
     "reddit": null,
@@ -762,10 +760,11 @@
      "vol_pct": 34.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 294.56,
+     "price_eur": 294.91,
      "price_local": 315.23
     },
     "spark": [
+     227.8021,
      225.5102,
      218.4376,
      226.1763,
@@ -787,10 +786,14 @@
      226.4576,
      237.7602,
      248.5031,
-     248.7696,
-     251.7554
+     248.7696
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      214.98,
+      1172400
+     ],
      [
       "2026-09-29",
       208.309,
@@ -1085,37 +1088,32 @@
       "2026-12-21",
       248.77,
       2011300
-     ],
-     [
-      "2026-12-22",
-      251.755,
-      1596803
      ]
     ],
     "entry": {
      "too_high": true,
-     "price_eur": 251.76,
+     "price_eur": 248.77,
      "high_52w_eur": 253.54,
-     "ma50_eur": 234.5,
-     "pct_from_high": -0.7,
-     "pct_vs_ma50": 7.4,
+     "ma50_eur": 233.98,
+     "pct_from_high": -1.9,
+     "pct_vs_ma50": 6.3,
      "entry_eur": 240.87,
-     "entry_gap_pct": -4.3,
+     "entry_gap_pct": -3.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 257.78
+     "entry_local": 257.47
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +11,8 % (5j) · vol. ×1,0",
-     "ret_5d": 11.8,
+     "note": "au-dessus MM10 · +8,5 % (5j) · vol. ×1,2",
+     "ret_5d": 8.5,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 1.03
+     "rel_vol": 1.24
     },
     "earnings": {
      "date": "2027-01-27",
-     "days": 36,
+     "days": 35,
      "soon": false
     },
     "isin": "US6703461052",
@@ -1134,6 +1132,12 @@
      ],
      "news": [
       {
+       "title": "Nucor’s 54-Year Dividend Streak Sends a Powerful Signal as Buybacks Top $500 Million",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-54-dividend-streak-sends-003002046.html",
+       "date": "2026-12-23",
+       "source": "Google News"
+      },
+      {
        "title": "Nucor Insider Sold Shares Worth $1,977,129, According to a Recent SEC Filing",
        "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-211016823.html",
        "date": "2026-12-22",
@@ -1142,12 +1146,6 @@
       {
        "title": "What Makes Nucor (NUE) a Strong Momentum Stock: Buy Now?",
        "url": "https://finance.yahoo.com/markets/stocks/articles/makes-nucor-nue-strong-momentum-160003176.html",
-       "date": "2026-12-22",
-       "source": "Google News"
-      },
-      {
-       "title": "Can These 4 Relative Price Strength Stocks Lead in 2027?",
-       "url": "https://finance.yahoo.com/markets/stocks/articles/4-relative-price-strength-stocks-125300317.html",
        "date": "2026-12-22",
        "source": "Google News"
       }
@@ -1223,7 +1221,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 158.67,
     "currency": "USD",
-    "price_eur": 148.26,
+    "price_eur": 148.44,
     "market_cap_musd": 635951.0,
     "pe": 16.3,
     "target_upside_pct": 16.0,
@@ -1453,10 +1451,11 @@
      "vol_pct": 28.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 169.02,
+     "price_eur": 169.22,
      "price_local": 180.88
     },
     "spark": [
+     146.0764,
      144.8504,
      145.8469,
      143.0065,
@@ -1478,10 +1477,14 @@
      136.5289,
      140.6808,
      143.803,
-     145.966,
-     148.2613
+     145.966
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      142.904,
+      12809500
+     ],
      [
       "2026-09-29",
       142.274,
@@ -1776,37 +1779,32 @@
       "2026-12-21",
       145.966,
       13446700
-     ],
-     [
-      "2026-12-22",
-      148.261,
-      13775830
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 148.26,
+     "price_eur": 145.97,
      "high_52w_eur": 167.44,
-     "ma50_eur": 151.19,
-     "pct_from_high": -11.5,
-     "pct_vs_ma50": -1.9,
-     "entry_eur": 158.75,
-     "entry_gap_pct": 7.1,
+     "ma50_eur": 151.31,
+     "pct_from_high": -12.8,
+     "pct_vs_ma50": -3.5,
+     "entry_eur": 158.88,
+     "entry_gap_pct": 8.8,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 169.9
+     "entry_local": 169.83
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +8,2 % (5j) · vol. ×0,9",
-     "ret_5d": 8.2,
+     "note": "au-dessus MM10 · +3,1 % (5j) · vol. ×0,9",
+     "ret_5d": 3.1,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.91
+     "rel_vol": 0.88
     },
     "earnings": {
      "date": "2027-01-29",
-     "days": 38,
+     "days": 37,
      "soon": false
     },
     "isin": "US30233Q1085",
@@ -1845,7 +1843,7 @@
      ],
      "forum": [
       {
-       "text": "Stocktwits : 4 messages haussiers / 1 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
+       "text": "Stocktwits : 3 messages haussiers / 1 baissiers sur les 30 derniers messages (messages publics, pas un conseil).",
        "source": "Stocktwits",
        "url": "https://stocktwits.com/symbol/XOM"
       }
@@ -1914,7 +1912,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 80.22,
     "currency": "USD",
-    "price_eur": 74.96,
+    "price_eur": 75.05,
     "market_cap_musd": 4028.0,
     "pe": 4.3,
     "target_upside_pct": 36.0,
@@ -2144,10 +2142,11 @@
      "vol_pct": 39.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 89.95,
+     "price_eur": 90.06,
      "price_local": 96.26
     },
     "spark": [
+     71.6737,
      71.9285,
      71.1595,
      72.0501,
@@ -2169,10 +2168,14 @@
      68.5247,
      71.3571,
      73.9564,
-     73.8257,
-     74.9576
+     73.8257
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      73.149,
+      962100
+     ],
      [
       "2026-09-29",
       73.69,
@@ -2467,37 +2470,32 @@
       "2026-12-21",
       73.826,
       529700
-     ],
-     [
-      "2026-12-22",
-      74.958,
-      761201
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 74.96,
+     "price_eur": 73.83,
      "high_52w_eur": 85.22,
-     "ma50_eur": 74.02,
-     "pct_from_high": -12.0,
-     "pct_vs_ma50": 1.3,
-     "entry_eur": 77.72,
-     "entry_gap_pct": 3.7,
+     "ma50_eur": 74.09,
+     "pct_from_high": -13.4,
+     "pct_vs_ma50": -0.4,
+     "entry_eur": 77.8,
+     "entry_gap_pct": 5.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 83.17
+     "entry_local": 83.16
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +11,9 % (5j) · vol. ×1,1",
-     "ret_5d": 11.9,
+     "note": "au-dessus MM10 · +8,8 % (5j) · vol. ×0,7",
+     "ret_5d": 8.8,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 1.06
+     "rel_vol": 0.74
     },
     "earnings": {
      "date": "2027-02-11",
-     "days": 51,
+     "days": 50,
      "soon": false
     },
     "isin": "MHY7542C1306",
@@ -2605,7 +2603,7 @@
     "sector_family": "Technologie",
     "price": 58.32,
     "currency": "USD",
-    "price_eur": 54.49,
+    "price_eur": 54.56,
     "market_cap_musd": 1453.0,
     "pe": 15.4,
     "target_upside_pct": 25.0,
@@ -2748,7 +2746,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "0 nég. / 0 pos."
+       "value": "1 nég. / 0 pos."
       }
      ],
      "smart": [
@@ -2835,10 +2833,11 @@
      "vol_pct": 48.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 67.57,
+     "price_eur": 67.65,
      "price_local": 72.32
     },
     "spark": [
+     60.5938,
      59.6153,
      58.8255,
      59.7273,
@@ -2860,10 +2859,14 @@
      54.2677,
      56.2236,
      55.1877,
-     55.8491,
-     54.4942
+     55.8491
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      41.925,
+      191800
+     ],
      [
       "2026-09-29",
       41.39,
@@ -3158,37 +3161,32 @@
       "2026-12-21",
       55.849,
       578100
-     ],
-     [
-      "2026-12-22",
-      54.494,
-      325100
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 54.49,
+     "price_eur": 55.85,
      "high_52w_eur": 63.55,
-     "ma50_eur": 56.12,
-     "pct_from_high": -14.2,
-     "pct_vs_ma50": -2.9,
-     "entry_eur": 58.93,
-     "entry_gap_pct": 8.1,
+     "ma50_eur": 55.9,
+     "pct_from_high": -12.1,
+     "pct_vs_ma50": -0.1,
+     "entry_eur": 58.7,
+     "entry_gap_pct": 5.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 63.07
+     "entry_local": 62.75
     },
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · +2,1 % (5j) · vol. ×1,0",
-     "ret_5d": 2.1,
-     "above_ma5": false,
+     "note": "sous MM10 · −0,1 % (5j) · vol. ×1,9",
+     "ret_5d": -0.1,
+     "above_ma5": true,
      "above_ma10": false,
-     "rel_vol": 0.99
+     "rel_vol": 1.88
     },
     "earnings": {
      "date": "2027-02-17",
-     "days": 57,
+     "days": 56,
      "soon": false
     },
     "isin": "US25787G1004",
@@ -3296,7 +3294,7 @@
     "sector_family": "Communication",
     "price": 78.35,
     "currency": "USD",
-    "price_eur": 73.21,
+    "price_eur": 73.3,
     "market_cap_musd": 1967.0,
     "pe": 21.3,
     "target_upside_pct": 11.0,
@@ -3523,13 +3521,14 @@
     "tv_symbol": "NYSE:IDT",
     "adapted_target": {
      "pct": 14,
-     "vol_pct": 28.1,
+     "vol_pct": 28.0,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 83.46,
+     "price_eur": 83.56,
      "price_local": 89.32
     },
     "spark": [
+     69.6178,
      68.2555,
      67.2032,
      67.7299,
@@ -3551,10 +3550,14 @@
      72.0006,
      73.9059,
      74.2546,
-     74.0972,
-     73.2102
+     74.0972
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      61.164,
+      373100
+     ],
      [
       "2026-09-29",
       66.627,
@@ -3849,37 +3852,32 @@
       "2026-12-21",
       74.097,
       276600
-     ],
-     [
-      "2026-12-22",
-      73.21,
-      176535
      ]
     ],
     "entry": {
      "too_high": true,
-     "price_eur": 73.21,
+     "price_eur": 74.1,
      "high_52w_eur": 75.23,
-     "ma50_eur": 72.0,
-     "pct_from_high": -2.7,
-     "pct_vs_ma50": 1.7,
+     "ma50_eur": 71.99,
+     "pct_from_high": -1.5,
+     "pct_vs_ma50": 2.9,
      "entry_eur": 71.47,
-     "entry_gap_pct": -2.4,
+     "entry_gap_pct": -3.5,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 76.49
+     "entry_local": 76.39
     },
     "timing": {
      "state": "neutre",
      "label": "Neutre",
-     "note": "sous MM10 · +1,5 % (5j) · vol. ×0,7",
-     "ret_5d": 1.5,
-     "above_ma5": false,
-     "above_ma10": false,
-     "rel_vol": 0.71
+     "note": "au-dessus MM10 · −0,4 % (5j) · vol. ×1,1",
+     "ret_5d": -0.4,
+     "above_ma5": true,
+     "above_ma10": true,
+     "rel_vol": 1.12
     },
     "earnings": {
      "date": "2027-03-10",
-     "days": 78,
+     "days": 77,
      "soon": false
     },
     "isin": "US4489475073",
@@ -3987,7 +3985,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 93.72,
     "currency": "USD",
-    "price_eur": 87.57,
+    "price_eur": 87.68,
     "market_cap_musd": 3149.0,
     "pe": 4.7,
     "target_upside_pct": 18.0,
@@ -4214,13 +4212,14 @@
     "tv_symbol": "NYSE:TNK",
     "adapted_target": {
      "pct": 21,
-     "vol_pct": 42.5,
+     "vol_pct": 42.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 105.96,
+     "price_eur": 106.09,
      "price_local": 113.4
     },
     "spark": [
+     78.0687,
      78.6638,
      77.8689,
      80.2805,
@@ -4242,10 +4241,14 @@
      78.5901,
      81.5804,
      84.1701,
-     84.9487,
-     87.572
+     84.9487
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      84.158,
+      312100
+     ],
      [
       "2026-09-29",
       85.364,
@@ -4540,37 +4543,32 @@
       "2026-12-21",
       84.949,
       237900
-     ],
-     [
-      "2026-12-22",
-      87.572,
-      258868
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 87.57,
+     "price_eur": 84.95,
      "high_52w_eur": 97.16,
-     "ma50_eur": 82.98,
-     "pct_from_high": -9.9,
-     "pct_vs_ma50": 5.5,
-     "entry_eur": 87.13,
-     "entry_gap_pct": -0.5,
+     "ma50_eur": 83.17,
+     "pct_from_high": -12.6,
+     "pct_vs_ma50": 2.1,
+     "entry_eur": 87.33,
+     "entry_gap_pct": 2.8,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 93.25
+     "entry_local": 93.35
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +14,2 % (5j) · vol. ×0,8",
-     "ret_5d": 14.2,
+     "note": "au-dessus MM10 · +8,7 % (5j) · vol. ×0,7",
+     "ret_5d": 8.7,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.82
+     "rel_vol": 0.73
     },
     "earnings": {
      "date": "2027-02-24",
-     "days": 64,
+     "days": 63,
      "soon": false
     },
     "isin": "BMG8726X1065"
@@ -4585,7 +4583,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 41.36,
     "currency": "USD",
-    "price_eur": 38.65,
+    "price_eur": 38.69,
     "market_cap_musd": 13706.0,
     "pe": 6.7,
     "target_upside_pct": 20.0,
@@ -4815,10 +4813,11 @@
      "vol_pct": 45.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 47.54,
+     "price_eur": 47.59,
      "price_local": 50.87
     },
     "spark": [
+     41.4086,
      40.6671,
      41.0493,
      40.1585,
@@ -4840,10 +4839,14 @@
      35.3637,
      36.6765,
      37.5373,
-     38.2189,
-     38.6468
+     38.2189
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      37.221,
+      8029300
+     ],
      [
       "2026-09-29",
       37.202,
@@ -5138,37 +5141,32 @@
       "2026-12-21",
       38.219,
       4889700
-     ],
-     [
-      "2026-12-22",
-      38.647,
-      5027934
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 38.65,
+     "price_eur": 38.22,
      "high_52w_eur": 47.23,
-     "ma50_eur": 41.71,
-     "pct_from_high": -18.2,
-     "pct_vs_ma50": -7.4,
-     "entry_eur": 43.8,
-     "entry_gap_pct": 13.3,
+     "ma50_eur": 41.78,
+     "pct_from_high": -19.1,
+     "pct_vs_ma50": -8.5,
+     "entry_eur": 43.87,
+     "entry_gap_pct": 14.8,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 46.87
+     "entry_local": 46.9
     },
     "timing": {
-     "state": "reprise",
-     "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +8,7 % (5j) · vol. ×0,9",
-     "ret_5d": 8.7,
+     "state": "neutre",
+     "label": "Neutre",
+     "note": "sous MM10 · +3,1 % (5j) · vol. ×0,8",
+     "ret_5d": 3.1,
      "above_ma5": true,
-     "above_ma10": true,
-     "rel_vol": 0.88
+     "above_ma10": false,
+     "rel_vol": 0.85
     },
     "earnings": {
      "date": "2027-02-24",
-     "days": 64,
+     "days": 63,
      "soon": false
     },
     "isin": "US03743Q1085"
@@ -5183,7 +5181,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 49.37,
     "currency": "USD",
-    "price_eur": 46.13,
+    "price_eur": 46.19,
     "market_cap_musd": 2066.0,
     "pe": 4.4,
     "target_upside_pct": 14.0,
@@ -5413,10 +5411,11 @@
      "vol_pct": 45.0,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 56.28,
+     "price_eur": 56.35,
      "price_local": 60.23
     },
     "spark": [
+     41.0175,
      40.9952,
      40.2927,
      41.7809,
@@ -5438,10 +5437,14 @@
      42.6223,
      44.4448,
      45.6822,
-     45.0257,
-     46.1313
+     45.0257
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      47.799,
+      715300
+     ],
      [
       "2026-09-29",
       47.818,
@@ -5736,37 +5739,32 @@
       "2026-12-21",
       45.026,
       561600
-     ],
-     [
-      "2026-12-22",
-      46.131,
-      1043902
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 46.13,
+     "price_eur": 45.03,
      "high_52w_eur": 52.19,
-     "ma50_eur": 44.57,
-     "pct_from_high": -11.6,
-     "pct_vs_ma50": 3.5,
-     "entry_eur": 46.8,
-     "entry_gap_pct": 1.4,
+     "ma50_eur": 44.69,
+     "pct_from_high": -13.7,
+     "pct_vs_ma50": 0.7,
+     "entry_eur": 46.93,
+     "entry_gap_pct": 4.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 50.09
+     "entry_local": 50.16
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +15,1 % (5j) · vol. ×1,9",
-     "ret_5d": 15.1,
+     "note": "au-dessus MM10 · +7,0 % (5j) · vol. ×1,0",
+     "ret_5d": 7.0,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 1.85
+     "rel_vol": 0.99
     },
     "earnings": {
      "date": "2027-02-04",
-     "days": 44,
+     "days": 43,
      "soon": false
     },
     "isin": "MHY2106R1100"
@@ -5781,7 +5779,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 208.29,
     "currency": "USD",
-    "price_eur": 194.63,
+    "price_eur": 194.86,
     "market_cap_musd": 401516.0,
     "pe": 15.2,
     "target_upside_pct": 18.0,
@@ -5992,6 +5990,12 @@
     "altman": 3.83,
     "news": [
      {
+      "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+      "source": "TheStreet",
+      "date": "2026-12-23",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/strategist-picks-chevron-pfizer-dividends-012127969.html"
+     },
+     {
       "title": "Goldman Sachs Sees Oil Prices Defying Wall Street",
       "source": "GuruFocus.com",
       "date": "2026-12-22",
@@ -6002,12 +6006,6 @@
       "source": "24/7 Wall St.",
       "date": "2026-12-22",
       "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-gone-berkshire-hathaway-163212146.html"
-     },
-     {
-      "title": "Where Does Your Gas Money Go?",
-      "source": "Trefis",
-      "date": "2026-12-22",
-      "link": "https://finance.yahoo.com/energy/articles/where-does-gas-money-152016333.html"
      }
     ],
     "reddit": null,
@@ -6015,13 +6013,14 @@
     "tv_symbol": "NYSE:CVX",
     "adapted_target": {
      "pct": 13,
-     "vol_pct": 26.5,
+     "vol_pct": 26.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 219.93,
+     "price_eur": 220.19,
      "price_local": 235.37
     },
     "spark": [
+     187.2849,
      188.2062,
      189.9501,
      187.9137,
@@ -6043,10 +6042,14 @@
      179.1976,
      184.3572,
      186.9132,
-     191.2726,
-     194.6262
+     191.2726
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      181.461,
+      9529800
+     ],
      [
       "2026-09-29",
       180.216,
@@ -6341,37 +6344,32 @@
       "2026-12-21",
       191.273,
       6577500
-     ],
-     [
-      "2026-12-22",
-      194.626,
-      6987348
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 194.63,
+     "price_eur": 191.27,
      "high_52w_eur": 210.61,
-     "ma50_eur": 194.87,
-     "pct_from_high": -7.6,
-     "pct_vs_ma50": -0.1,
+     "ma50_eur": 194.83,
+     "pct_from_high": -9.2,
+     "pct_vs_ma50": -1.8,
      "entry_eur": 200.08,
-     "entry_gap_pct": 2.8,
+     "entry_gap_pct": 4.6,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 214.12
+     "entry_local": 213.87
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +8,8 % (5j) · vol. ×0,8",
-     "ret_5d": 8.8,
+     "note": "au-dessus MM10 · +3,8 % (5j) · vol. ×0,8",
+     "ret_5d": 3.8,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.82
+     "rel_vol": 0.75
     },
     "earnings": {
      "date": "2027-01-29",
-     "days": 38,
+     "days": 37,
      "soon": false
     },
     "isin": "US1667641005"
@@ -6386,7 +6384,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 107.22,
     "currency": "USD",
-    "price_eur": 100.19,
+    "price_eur": 100.31,
     "market_cap_musd": 5319.0,
     "pe": 5.1,
     "target_upside_pct": 21.0,
@@ -6613,13 +6611,14 @@
     "tv_symbol": "NYSE:INSW",
     "adapted_target": {
      "pct": 22,
-     "vol_pct": 43.4,
+     "vol_pct": 43.3,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 122.23,
+     "price_eur": 122.38,
      "price_local": 130.81
     },
     "spark": [
+     88.903,
      88.7896,
      88.5164,
      91.2999,
@@ -6641,10 +6640,14 @@
      87.2614,
      91.86,
      96.0333,
-     97.345,
-     100.1864
+     97.345
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      95.237,
+      678600
+     ],
      [
       "2026-09-29",
       97.206,
@@ -6939,37 +6942,32 @@
       "2026-12-21",
       97.345,
       651300
-     ],
-     [
-      "2026-12-22",
-      100.186,
-      729481
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 100.19,
+     "price_eur": 97.35,
      "high_52w_eur": 111.6,
-     "ma50_eur": 94.69,
-     "pct_from_high": -10.2,
-     "pct_vs_ma50": 5.8,
-     "entry_eur": 99.42,
-     "entry_gap_pct": -0.8,
+     "ma50_eur": 94.91,
+     "pct_from_high": -12.8,
+     "pct_vs_ma50": 2.6,
+     "entry_eur": 99.66,
+     "entry_gap_pct": 2.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 106.4
+     "entry_local": 106.53
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +19,0 % (5j) · vol. ×1,0",
-     "ret_5d": 19.0,
+     "note": "au-dessus MM10 · +12,6 % (5j) · vol. ×0,9",
+     "ret_5d": 12.6,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.99
+     "rel_vol": 0.88
     },
     "earnings": {
      "date": "2027-02-25",
-     "days": 65,
+     "days": 64,
      "soon": false
     },
     "isin": "MHY410531021"
@@ -6984,7 +6982,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 23.48,
     "currency": "USD",
-    "price_eur": 21.94,
+    "price_eur": 21.97,
     "market_cap_musd": 4000.0,
     "pe": 5.4,
     "target_upside_pct": 18.0,
@@ -7127,7 +7125,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "0 nég. / 1 pos."
+       "value": "0 nég. / 2 pos."
       }
      ],
      "smart": [
@@ -7211,13 +7209,14 @@
     "tv_symbol": "NYSE:DHT",
     "adapted_target": {
      "pct": 22,
-     "vol_pct": 43.9,
+     "vol_pct": 43.7,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 26.77,
+     "price_eur": 26.8,
      "price_local": 28.65
     },
     "spark": [
+     18.9213,
      19.6044,
      19.6723,
      19.0584,
@@ -7239,10 +7238,14 @@
      19.0527,
      19.6689,
      20.8189,
-     21.0195,
-     21.9397
+     21.0195
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      19.257,
+      3843900
+     ],
      [
       "2026-09-29",
       19.769,
@@ -7537,37 +7540,32 @@
       "2026-12-21",
       21.019,
       2814700
-     ],
-     [
-      "2026-12-22",
-      21.94,
-      3706951
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 21.94,
+     "price_eur": 21.02,
      "high_52w_eur": 23.73,
-     "ma50_eur": 20.42,
-     "pct_from_high": -7.6,
-     "pct_vs_ma50": 7.4,
-     "entry_eur": 21.44,
-     "entry_gap_pct": -2.3,
+     "ma50_eur": 20.45,
+     "pct_from_high": -11.4,
+     "pct_vs_ma50": 2.8,
+     "entry_eur": 21.47,
+     "entry_gap_pct": 2.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 22.94
+     "entry_local": 22.95
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +20,3 % (5j) · vol. ×0,9",
-     "ret_5d": 20.3,
+     "note": "au-dessus MM10 · +12,2 % (5j) · vol. ×0,7",
+     "ret_5d": 12.2,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.92
+     "rel_vol": 0.67
     },
     "earnings": {
      "date": "2027-02-03",
-     "days": 43,
+     "days": 42,
      "soon": false
     },
     "isin": "MHY2065G1219"
@@ -7582,7 +7580,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 88.43,
     "currency": "USD",
-    "price_eur": 82.63,
+    "price_eur": 82.73,
     "market_cap_musd": 14957.0,
     "pe": 4.5,
     "target_upside_pct": 31.0,
@@ -7812,10 +7810,11 @@
      "vol_pct": 42.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 99.98,
+     "price_eur": 100.1,
      "price_local": 107.0
     },
     "spark": [
+     82.4534,
      81.7717,
      79.6647,
      79.3326,
@@ -7837,10 +7836,14 @@
      75.9227,
      80.3435,
      80.9643,
-     81.7185,
-     82.629
+     81.7185
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      93.373,
+      2532600
+     ],
      [
       "2026-09-29",
       93.106,
@@ -8135,37 +8138,32 @@
       "2026-12-21",
       81.719,
       1854000
-     ],
-     [
-      "2026-12-22",
-      82.629,
-      1227195
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 82.63,
+     "price_eur": 81.72,
      "high_52w_eur": 114.45,
-     "ma50_eur": 91.02,
-     "pct_from_high": -27.8,
-     "pct_vs_ma50": -9.2,
-     "entry_eur": 95.57,
-     "entry_gap_pct": 15.7,
+     "ma50_eur": 91.57,
+     "pct_from_high": -28.6,
+     "pct_vs_ma50": -10.8,
+     "entry_eur": 96.15,
+     "entry_gap_pct": 17.7,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 102.28
+     "entry_local": 102.77
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +10,3 % (5j) · vol. ×0,5",
-     "ret_5d": 10.3,
+     "note": "au-dessus MM10 · +6,9 % (5j) · vol. ×0,7",
+     "ret_5d": 6.9,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.46
+     "rel_vol": 0.69
     },
     "earnings": {
      "date": "2027-02-17",
-     "days": 57,
+     "days": 56,
      "soon": false
     },
     "isin": "US4039491000"
@@ -8180,7 +8178,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 135.24,
     "currency": "USD",
-    "price_eur": 126.37,
+    "price_eur": 126.52,
     "market_cap_musd": 156506.0,
     "pe": 14.2,
     "target_upside_pct": 15.0,
@@ -8402,18 +8400,19 @@
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaTFhWU9sbTlNUlZKYnc4QjBOTG9WQzl1enBqUVl6QVBId2JWbTlLbC05cmx3N1J1cldPSjEzODh2MjhxS1JacXVUUS1PUzNCZGo2YnNNV2F3eDNNcXZLbUFMS2pfQWZLSjB0WEpSeUF6ZzJXeGpEV3JSREpPcks3c3JkVjFpLTJsdXBjNHVGeHlwMjlzQ3FMS3lJTQ?oc=5"
      }
     ],
-    "reddit": "Reddit 1 mentions/24 h (rang 181)",
+    "reddit": "Reddit 1 mentions/24 h (rang 182)",
     "yahoo_symbol": "COP",
     "tv_symbol": "NYSE:COP",
     "adapted_target": {
      "pct": 16,
-     "vol_pct": 32.3,
+     "vol_pct": 32.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 146.59,
+     "price_eur": 146.76,
      "price_local": 156.88
     },
     "spark": [
+     122.261,
      123.0312,
      124.087,
      120.4846,
@@ -8435,10 +8434,14 @@
      114.8181,
      119.0722,
      120.9712,
-     123.9354,
-     126.3683
+     123.9354
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      110.827,
+      6196900
+     ],
      [
       "2026-09-29",
       110.609,
@@ -8733,33 +8736,28 @@
       "2026-12-21",
       123.935,
       7157700
-     ],
-     [
-      "2026-12-22",
-      126.368,
-      7662196
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 126.37,
+     "price_eur": 123.94,
      "high_52w_eur": 137.74,
-     "ma50_eur": 125.83,
-     "pct_from_high": -8.3,
-     "pct_vs_ma50": 0.4,
+     "ma50_eur": 125.77,
+     "pct_from_high": -10.0,
+     "pct_vs_ma50": -1.5,
      "entry_eur": 130.85,
-     "entry_gap_pct": 3.5,
+     "entry_gap_pct": 5.6,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 140.03
+     "entry_local": 139.87
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +9,9 % (5j) · vol. ×1,1",
-     "ret_5d": 9.9,
+     "note": "au-dessus MM10 · +5,7 % (5j) · vol. ×1,0",
+     "ret_5d": 5.7,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 1.07
+     "rel_vol": 0.99
     },
     "earnings": null,
     "isin": "US20825C1045"
@@ -8774,7 +8772,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 365.69,
     "currency": "USD",
-    "price_eur": 341.7,
+    "price_eur": 342.12,
     "market_cap_musd": 100672.0,
     "pe": 8.2,
     "target_upside_pct": 11.0,
@@ -8917,7 +8915,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "0 nég. / 1 pos."
+       "value": "0 nég. / 2 pos."
       }
      ],
      "smart": [
@@ -9004,10 +9002,11 @@
      "vol_pct": 40.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 410.04,
+     "price_eur": 410.54,
      "price_local": 438.83
     },
     "spark": [
+     312.657,
      308.4758,
      304.6385,
      300.2316,
@@ -9029,10 +9028,14 @@
      309.9363,
      325.619,
      333.0273,
-     337.9784,
-     341.7007
+     337.9784
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      342.549,
+      3560400
+     ],
      [
       "2026-09-29",
       341.88,
@@ -9327,33 +9330,28 @@
       "2026-12-21",
       337.978,
       2595300
-     ],
-     [
-      "2026-12-22",
-      341.701,
-      2385380
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 341.7,
+     "price_eur": 337.98,
      "high_52w_eur": 410.7,
-     "ma50_eur": 336.65,
-     "pct_from_high": -16.8,
-     "pct_vs_ma50": 1.5,
-     "entry_eur": 353.48,
-     "entry_gap_pct": 3.4,
+     "ma50_eur": 337.63,
+     "pct_from_high": -17.7,
+     "pct_vs_ma50": 0.1,
+     "entry_eur": 354.51,
+     "entry_gap_pct": 4.9,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 378.3
+     "entry_local": 378.93
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +11,8 % (5j) · vol. ×0,9",
-     "ret_5d": 11.8,
+     "note": "au-dessus MM10 · +9,0 % (5j) · vol. ×0,9",
+     "ret_5d": 9.0,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.86
+     "rel_vol": 0.93
     },
     "earnings": null,
     "isin": "US91913Y1001"
@@ -9368,7 +9366,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 146.38,
     "currency": "USD",
-    "price_eur": 136.78,
+    "price_eur": 136.94,
     "market_cap_musd": 74439.0,
     "pe": 9.5,
     "target_upside_pct": 14.0,
@@ -9578,16 +9576,16 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU3dZWGxyVU50bE94TEJQdk1hTVFNcnQ5dElkbHJNampBSVFRMGZPQnRMd0hSVzJuMXBpV0RydnBiV0ZPUl9fbE1jMmR6b3VDb2Q4eDZoMWFsVERZWnc2a184QmdWZlFpNW8zZDh2M0RLQ3ZNYWJXaUt1WUE3N0FteEpRYzBjR3R3T04wZHFsVGp6SUpvNl84blNqQ1YzUEZVM1E?oc=5"
      },
      {
-      "title": "EOG Resources Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
+      "title": "EOG Resources Inc. stock outperforms competitors on strong trading day - MarketWatch",
       "source": null,
-      "date": "2026-12-16T21:45:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1JPbGxBX3pBeW5fN2tqQ2NOc2tpNTB3cnFudEUtcjRJRjZPaUU2WFVKREppSExWX0E1MkptalFNVm8zdjBMejZLcGlSeEs5ZWY1Qnlqc1ZDTVdRWG9zNVJSdkYyX2s3X09MaEVETXlsT1JpNFNrbFlnSDA2c2tQckpYU2owQ2NFWXJUY1ZuZko2VXVtb09sLXYtUVV1Y2t6QkNoeTVrS2FEUTEwNUFlZDItQTIyTGlZYzROcS1haGJzVlBOVHoya1g2ZGh4ZWMyeXc?oc=5"
+      "date": "2026-12-22T21:43:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYjd6OGFVbnpvYXFEQ0wtdGJXTEJRRmxBbjNCMDZtNEZIRTByRmZLZjJJeEhiaDRqRC1oMjMxUEVEVkNid1BYaWpQYndjLVY1d25hMHNSaVdfNXFHcjJjckt4aGRBXzNzSkZHVGNpbmZZcVZDLTUtVDVNMXdmbU9zQ3ItRTdGVlhxdnpLZENYRC1QZUR0YjFMXzBINjdZSE1ObV9JdjhSZTFNSE1UQU54Ym9qZXgxNWJ3ejNBX3RjaEZ4R29IZWt2YQ?oc=5"
      },
      {
-      "title": "EOG Resources, Inc. Announces Compensation Details for Incoming Chief Financial Officer Jeffrey W. Hibbard - Nasdaq",
+      "title": "EOG Resources Inc. Stock | Price | Dividend | News (877961, US26875P1012) - extraETF",
       "source": null,
-      "date": "2026-12-16T22:59:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaTBNMUgzbU9GZ2xqN3pyV003Z3VuU2xBaHBmamlvTjl1OW5pMUxMWVpKTnRJZVBxREFnLWJYV0RFbGt4UUJPbWdKWk1tMVVpbmZUMUF1RUJ6ODFjOVZ4Uzcta0tKa0hTRnptTWcxTktVMkFPQjJKR2dQQXh5LXNBREdNUnp5NWlKSUxzRV9pTzNjdzRVRXN6dVdtSjNpVTNQQjhDdnVyeDV2bGpMREo3WEdETk12ZklzbG1EX013?oc=5"
+      "date": "2026-12-22T05:25:03+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jX01HN0g0S0dEb2Y0VWV2RVA2SzRsS2dvZ2NOY2pjV2ZLLWZacjJESFFyLTRVSDR4OERxVDB6Y3ZEeHJrZWRxcHRCaWl3SFRKRmZBMDhxZFFEcE5GX29j?oc=5"
      }
     ],
     "reddit": null,
@@ -9598,10 +9596,11 @@
      "vol_pct": 31.4,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 158.66,
+     "price_eur": 158.85,
      "price_local": 169.8
     },
     "spark": [
+     136.17,
      136.2467,
      135.4638,
      132.4701,
@@ -9623,10 +9622,14 @@
      124.772,
      129.8765,
      131.8093,
-     134.4217,
-     136.7775
+     134.4217
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      123.656,
+      2746200
+     ],
      [
       "2026-09-29",
       123.148,
@@ -9921,30 +9924,25 @@
       "2026-12-21",
       134.422,
       2928600
-     ],
-     [
-      "2026-12-22",
-      136.777,
-      2862955
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 136.78,
+     "price_eur": 134.42,
      "high_52w_eur": 148.03,
-     "ma50_eur": 137.29,
-     "pct_from_high": -7.6,
-     "pct_vs_ma50": -0.4,
+     "ma50_eur": 137.26,
+     "pct_from_high": -9.2,
+     "pct_vs_ma50": -2.1,
      "entry_eur": 140.63,
-     "entry_gap_pct": 2.8,
+     "entry_gap_pct": 4.6,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 150.5
+     "entry_local": 150.32
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +7,9 % (5j) · vol. ×0,7",
-     "ret_5d": 7.9,
+     "note": "au-dessus MM10 · +3,7 % (5j) · vol. ×0,7",
+     "ret_5d": 3.7,
      "above_ma5": true,
      "above_ma10": true,
      "rel_vol": 0.69
@@ -9962,7 +9960,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 62.12,
     "currency": "USD",
-    "price_eur": 58.05,
+    "price_eur": 58.12,
     "market_cap_musd": 7322.0,
     "pe": 2.8,
     "target_upside_pct": 16.0,
@@ -10192,10 +10190,11 @@
      "vol_pct": 65.3,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 75.47,
+     "price_eur": 75.56,
      "price_local": 80.76
     },
     "spark": [
+     56.7549,
      56.1246,
      56.0269,
      54.1492,
@@ -10217,10 +10216,14 @@
      50.8754,
      54.8274,
      56.073,
-     56.5045,
-     58.0449
+     56.5045
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      65.411,
+      2464400
+     ],
      [
       "2026-09-29",
       66.336,
@@ -10515,33 +10518,28 @@
       "2026-12-21",
       56.504,
       1765900
-     ],
-     [
-      "2026-12-22",
-      58.045,
-      1672961
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 58.04,
+     "price_eur": 56.5,
      "high_52w_eur": 81.37,
-     "ma50_eur": 61.59,
-     "pct_from_high": -28.7,
-     "pct_vs_ma50": -5.7,
-     "entry_eur": 64.66,
-     "entry_gap_pct": 11.4,
+     "ma50_eur": 61.95,
+     "pct_from_high": -30.6,
+     "pct_vs_ma50": -8.8,
+     "entry_eur": 65.05,
+     "entry_gap_pct": 15.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 69.19
+     "entry_local": 69.53
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +15,8 % (5j) · vol. ×0,7",
-     "ret_5d": 15.8,
+     "note": "au-dessus MM10 · +9,4 % (5j) · vol. ×0,7",
+     "ret_5d": 9.4,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.7
+     "rel_vol": 0.73
     },
     "earnings": null,
     "isin": "US69318G1067"
@@ -10557,7 +10555,7 @@
     "price": 78.83,
     "currency": "EUR",
     "price_eur": 78.83,
-    "market_cap_musd": 186139.0,
+    "market_cap_musd": 186120.0,
     "pe": 9.1,
     "target_upside_pct": 27.0,
     "perf_3m": 1.6,
@@ -10699,7 +10697,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "1 nég. / 1 pos."
+       "value": "1 nég. / 2 pos."
       }
      ],
      "smart": [
@@ -10790,6 +10788,7 @@
      "price_local": 88.29
     },
     "spark": [
+     79.16,
      78.19,
      77.49,
      77.68,
@@ -10811,10 +10810,14 @@
      73.8,
      75.31,
      76.57,
-     77.95,
-     78.83
+     77.95
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      78.1,
+      2735426
+     ],
      [
       "2026-09-30",
       75.7,
@@ -11109,32 +11112,27 @@
       "2026-12-21",
       77.95,
       2594378
-     ],
-     [
-      "2026-12-22",
-      78.83,
-      2889708
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 78.83,
+     "price_eur": 77.95,
      "high_52w_eur": 85.43,
-     "ma50_eur": 79.97,
-     "pct_from_high": -7.7,
-     "pct_vs_ma50": -1.4,
+     "ma50_eur": 79.99,
+     "pct_from_high": -8.8,
+     "pct_vs_ma50": -2.5,
      "entry_eur": 81.16,
-     "entry_gap_pct": 3.0,
+     "entry_gap_pct": 4.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,7 % (5j) · vol. ×0,8",
-     "ret_5d": 6.7,
+     "note": "au-dessus MM10 · +2,6 % (5j) · vol. ×0,7",
+     "ret_5d": 2.6,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.79
+     "rel_vol": 0.7
     },
     "earnings": null,
     "isin": "FR0000120271"
@@ -11371,6 +11369,7 @@
      "price_local": 9.99
     },
     "spark": [
+     7.455,
      7.63,
      7.725,
      7.625,
@@ -11392,10 +11391,14 @@
      7.35,
      7.595,
      7.795,
-     8.065,
-     8.125
+     8.065
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      7.945,
+      290444
+     ],
      [
       "2026-09-30",
       8.34,
@@ -11690,32 +11693,27 @@
       "2026-12-21",
       8.065,
       217446
-     ],
-     [
-      "2026-12-22",
-      8.125,
-      139879
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 8.12,
+     "price_eur": 8.06,
      "high_52w_eur": 9.12,
-     "ma50_eur": 8.1,
-     "pct_from_high": -11.0,
-     "pct_vs_ma50": 0.3,
-     "entry_eur": 8.51,
-     "entry_gap_pct": 4.7,
+     "ma50_eur": 8.12,
+     "pct_from_high": -11.6,
+     "pct_vs_ma50": -0.7,
+     "entry_eur": 8.53,
+     "entry_gap_pct": 5.7,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +11,4 % (5j) · vol. ×0,7",
-     "ret_5d": 11.4,
+     "note": "au-dessus MM10 · +8,5 % (5j) · vol. ×1,2",
+     "ret_5d": 8.5,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.74
+     "rel_vol": 1.16
     },
     "earnings": null,
     "isin": "LU2592315662"
@@ -11730,8 +11728,8 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 86.1,
     "currency": "NOK",
-    "price_eur": 8.11,
-    "market_cap_musd": 4567.0,
+    "price_eur": 8.09,
+    "market_cap_musd": 4578.0,
     "pe": 6.1,
     "target_upside_pct": -89.0,
     "perf_3m": -0.9,
@@ -11820,7 +11818,7 @@
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "pass",
-       "value": "PEG 0.43 (croiss. 14 %)"
+       "value": "PEG 0.44 (croiss. 14 %)"
       },
       {
        "id": "marge_secu",
@@ -11954,10 +11952,11 @@
      "vol_pct": 40.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 9.73,
+     "price_eur": 9.71,
      "price_local": 103.32
     },
     "spark": [
+     86.35,
      86.7,
      86.55,
      84.8,
@@ -11979,10 +11978,14 @@
      75.9686,
      81.95,
      83.0,
-     86.1,
      86.1
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      91.15,
+      1918870
+     ],
      [
       "2026-09-30",
       96.25,
@@ -12277,32 +12280,27 @@
       "2026-12-21",
       86.1,
       577092
-     ],
-     [
-      "2026-12-22",
-      86.1,
-      609245
      ]
     ],
     "entry": {
      "too_high": false,
      "price_eur": 86.1,
      "high_52w_eur": 104.8,
-     "ma50_eur": 89.82,
+     "ma50_eur": 90.16,
      "pct_from_high": -17.8,
-     "pct_vs_ma50": -4.1,
-     "entry_eur": 94.31,
-     "entry_gap_pct": 9.5,
+     "pct_vs_ma50": -4.5,
+     "entry_eur": 94.67,
+     "entry_gap_pct": 10.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +14,2 % (5j) · vol. ×0,7",
-     "ret_5d": 14.2,
+     "note": "au-dessus MM10 · +13,7 % (5j) · vol. ×0,7",
+     "ret_5d": 13.7,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.72
+     "rel_vol": 0.67
     },
     "earnings": null,
     "isin": "SGXZ53070850"
@@ -12317,8 +12315,8 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 266.8,
     "currency": "DKK",
-    "price_eur": 35.7,
-    "market_cap_musd": 3807.0,
+    "price_eur": 35.69,
+    "market_cap_musd": 3810.0,
     "pe": 5.7,
     "target_upside_pct": -83.0,
     "perf_3m": 16.9,
@@ -12528,10 +12526,11 @@
      "vol_pct": 43.3,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 43.55,
+     "price_eur": 43.54,
      "price_local": 325.5
     },
     "spark": [
+     219.0,
      219.0,
      224.0,
      226.4,
@@ -12553,10 +12552,14 @@
      238.6,
      250.0,
      256.2,
-     260.6,
-     266.8
+     260.6
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      237.8,
+      227079
+     ],
      [
       "2026-09-30",
       252.4,
@@ -12851,32 +12854,27 @@
       "2026-12-21",
       260.6,
       298854
-     ],
-     [
-      "2026-12-22",
-      266.8,
-      320132
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 266.8,
+     "price_eur": 260.6,
      "high_52w_eur": 284.8,
-     "ma50_eur": 249.02,
-     "pct_from_high": -6.3,
-     "pct_vs_ma50": 7.1,
-     "entry_eur": 261.47,
-     "entry_gap_pct": -2.0,
+     "ma50_eur": 249.17,
+     "pct_from_high": -8.5,
+     "pct_vs_ma50": 4.6,
+     "entry_eur": 261.63,
+     "entry_gap_pct": 0.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +13,1 % (5j) · vol. ×0,8",
-     "ret_5d": 13.1,
+     "note": "au-dessus MM10 · +7,4 % (5j) · vol. ×0,8",
+     "ret_5d": 7.4,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.82
+     "rel_vol": 0.78
     },
     "earnings": null,
     "isin": "GB00BZ3CNK81"
@@ -12891,8 +12889,8 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 229.8,
     "currency": "NOK",
-    "price_eur": 21.65,
-    "market_cap_musd": 3488.0,
+    "price_eur": 21.59,
+    "market_cap_musd": 3497.0,
     "pe": 5.2,
     "target_upside_pct": -89.0,
     "perf_3m": -0.9,
@@ -12981,7 +12979,7 @@
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "pass",
-       "value": "PEG 0.29 (croiss. 18 %)"
+       "value": "PEG 0.30 (croiss. 18 %)"
       },
       {
        "id": "marge_secu",
@@ -13121,10 +13119,11 @@
      "vol_pct": 39.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 25.98,
+     "price_eur": 25.91,
      "price_local": 275.76
     },
     "spark": [
+     210.2,
      212.4,
      217.2,
      217.2,
@@ -13146,10 +13145,14 @@
      214.0,
      221.8,
      229.8,
-     230.0,
-     229.8
+     230.0
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      235.8,
+      188505
+     ],
      [
       "2026-09-30",
       241.0,
@@ -13444,32 +13447,27 @@
       "2026-12-21",
       230.0,
       238651
-     ],
-     [
-      "2026-12-22",
-      229.8,
-      267132
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 229.8,
+     "price_eur": 230.0,
      "high_52w_eur": 252.4,
-     "ma50_eur": 223.7,
-     "pct_from_high": -9.0,
+     "ma50_eur": 224.04,
+     "pct_from_high": -8.9,
      "pct_vs_ma50": 2.7,
-     "entry_eur": 234.88,
-     "entry_gap_pct": 2.2,
+     "entry_eur": 235.24,
+     "entry_gap_pct": 2.3,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +6,5 % (5j) · vol. ×0,8",
-     "ret_5d": 6.5,
+     "note": "au-dessus MM10 · +4,3 % (5j) · vol. ×0,7",
+     "ret_5d": 4.3,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.75
+     "rel_vol": 0.66
     },
     "earnings": null,
     "isin": "SGXZ69436764"
@@ -13484,7 +13482,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 251.31,
     "currency": "USD",
-    "price_eur": 234.83,
+    "price_eur": 235.11,
     "market_cap_musd": 96972.0,
     "pe": 8.0,
     "target_upside_pct": 14.0,
@@ -13627,7 +13625,7 @@
        "investor": "Presse",
        "label": "Presse 7 j sans vague négative",
        "status": "pass",
-       "value": "0 nég. / 1 pos."
+       "value": "0 nég. / 0 pos."
       }
      ],
      "smart": [
@@ -13700,10 +13698,10 @@
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFY2xEMjQyRURSanpBa0Y2SlpCdDBNWHNaVTJPQlV1YVZfa1k4OG5pcVQ2RXJ0TDFTaHR3S015dXdobVVyVTMza3ZndFd5S1R3SnBmb0ZhZ0Y?oc=5"
      },
      {
-      "title": "Phillips 66 vs. HF Sinclair: Which Refining Stock Has the Edge? - Yahoo Finance",
+      "title": "Phillips 66 (PSX) Outperforms Broader Market: What You Need to Know - Yahoo Finance",
       "source": null,
-      "date": "2026-12-18T16:21:00+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR05lQUhrS2hMejVzT1lYTUd5ejY2Q2xkbFloaDBLRlJQNmhJbm92d2ZQUHozRC1DNHVqeW94clpwU1VUWVVaUEpWQlNEaUpSX2lQMmFuSV82Uzk5c09rLXB4b2NvTUdtbmJvZGlPT3pkLWNWWU9Sa241SVZheGlCV3d2M3J4NDBnVHRr?oc=5"
+      "date": "2026-12-16T22:15:02+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5LMkp3dHVlNTItMmV1ekV6R3gteXhZT040ZUVGWENnZ0h0WDFvS0V2cExMZ2pna3hRZFlaMG5sWElZdml6VzcyLUlyQ2VSYnFtUEUwMjBvaVd1R01RRzVXc0NkbndNRnpMbHgySk1HVFZxUk5hb2JvdlJ2eko0bm5oX3dHR3NzNWYwUTNiN1dLTm1iZU1QYlF0UWtoTmphbkE?oc=5"
      }
     ],
     "reddit": null,
@@ -13714,10 +13712,11 @@
      "vol_pct": 33.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 274.75,
+     "price_eur": 275.08,
      "price_local": 294.03
     },
     "spark": [
+     222.717,
      221.2083,
      218.1732,
      216.2142,
@@ -13739,10 +13738,14 @@
      218.3904,
      226.2438,
      229.6878,
-     232.7592,
-     234.8241
+     232.7592
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      222.947,
+      3596100
+     ],
      [
       "2026-09-29",
       222.426,
@@ -14037,33 +14040,28 @@
       "2026-12-21",
       232.759,
       2165400
-     ],
-     [
-      "2026-12-22",
-      234.824,
-      1959264
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 234.82,
+     "price_eur": 232.76,
      "high_52w_eur": 265.55,
-     "ma50_eur": 235.01,
-     "pct_from_high": -11.6,
-     "pct_vs_ma50": -0.1,
-     "entry_eur": 246.76,
-     "entry_gap_pct": 5.1,
+     "ma50_eur": 235.36,
+     "pct_from_high": -12.3,
+     "pct_vs_ma50": -1.1,
+     "entry_eur": 247.13,
+     "entry_gap_pct": 6.2,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 264.08
+     "entry_local": 264.16
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +9,3 % (5j) · vol. ×0,5",
-     "ret_5d": 9.3,
+     "note": "au-dessus MM10 · +6,1 % (5j) · vol. ×0,6",
+     "ret_5d": 6.1,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.54
+     "rel_vol": 0.57
     },
     "earnings": null,
     "isin": "US7185461040"
@@ -14078,7 +14076,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 50.45,
     "currency": "USD",
-    "price_eur": 47.14,
+    "price_eur": 47.2,
     "market_cap_musd": 10773.0,
     "pe": 5.4,
     "target_upside_pct": 8.0,
@@ -14288,10 +14286,10 @@
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oQWdSa1J3LWoyY3Y2eFllQjJMSTdEUXkwci1nRzctRk1MZ2dWWDB5YVJrdkRMN0xHR2xpM3pWNTJuMjVpMGFhVlFFeFo0TUZuUHhjV1J5TzFEQmJUZ0ZldVlKcW5QRHhtRGYxbDZoSGNiUQ?oc=5"
      },
      {
-      "title": "Frontline plc (FRO) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "title": "Frontline PLC (FRO)'s True Worth: A Complete Analysis of Its Market Value - GuruFocus",
       "source": null,
-      "date": "2026-12-20T06:08:12+00:00",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNlY0ekoxT3BpcFRXclZyZ21kT2VqOUpGX0N3WmlFRWN6QUhjTDNaUEZwaVhvc0QzVmFtNENYSzIwTG5ia0tjNUZNY3R5Y1hoYXF5aHBQMmk1clRPckpuMHNKYk5WUlpkSDdvZmUxY3JaTy1TYWF3a2Fpc1QtWXpHNWRsUQ?oc=5"
+      "date": "2026-12-22T23:20:08+00:00",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaXEwM1V5aGY0bXpYeUtITjVUR0lXQ05iSHQ0UF9LX0xfSnN0Z1ZIUmlwWFlIX0YwU05PbXhmbWdadW85dGZFem4xTUFTMHZNRzZLd0Y5QjJsTzJqaTBCYUpIbUQ1TVRhWmpMcnA3VVRaOV82dEhHNDQ3bGRlLWJCNVVveVBKaWd2NUV4ckZUZkNpT3p1QkQ4YWotNG9tUnpnSndXWXZBMHI5b0ZF?oc=5"
      },
      {
       "title": "Frontline Plc Market Cap – NYSE:FRO - TradingView",
@@ -14305,13 +14303,14 @@
     "tv_symbol": "NYSE:FRO",
     "adapted_target": {
      "pct": 24,
-     "vol_pct": 48.7,
+     "vol_pct": 48.6,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 58.45,
+     "price_eur": 58.53,
      "price_local": 62.56
     },
     "spark": [
+     40.3989,
      40.7856,
      41.2134,
      42.3369,
@@ -14333,10 +14332,14 @@
      40.1687,
      42.252,
      44.4241,
-     45.3066,
-     47.1405
+     45.3066
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      42.294,
+      3353700
+     ],
      [
       "2026-09-29",
       43.145,
@@ -14631,33 +14634,28 @@
       "2026-12-21",
       45.307,
       2959300
-     ],
-     [
-      "2026-12-22",
-      47.14,
-      2176523
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 47.14,
+     "price_eur": 45.31,
      "high_52w_eur": 53.04,
-     "ma50_eur": 44.32,
-     "pct_from_high": -11.1,
-     "pct_vs_ma50": 6.4,
-     "entry_eur": 46.54,
-     "entry_gap_pct": -1.3,
+     "ma50_eur": 44.44,
+     "pct_from_high": -14.6,
+     "pct_vs_ma50": 1.9,
+     "entry_eur": 46.66,
+     "entry_gap_pct": 3.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 49.81
+     "entry_local": 49.87
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +22,0 % (5j) · vol. ×0,8",
-     "ret_5d": 22.0,
+     "note": "au-dessus MM10 · +16,4 % (5j) · vol. ×1,0",
+     "ret_5d": 16.4,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.76
+     "rel_vol": 0.99
     },
     "earnings": null,
     "isin": "CY0200352116"
@@ -14672,7 +14670,7 @@
     "sector_family": "Consommation de base",
     "price": 35.52,
     "currency": "USD",
-    "price_eur": 33.19,
+    "price_eur": 33.23,
     "market_cap_musd": 1215.0,
     "pe": 10.3,
     "target_upside_pct": 14.0,
@@ -14883,10 +14881,11 @@
      "vol_pct": 43.2,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 40.49,
+     "price_eur": 40.54,
      "price_local": 43.33
     },
     "spark": [
+     31.9116,
      31.5074,
      31.751,
      32.2836,
@@ -14908,10 +14907,14 @@
      32.4454,
      32.7128,
      33.0828,
-     33.6499,
-     33.1899
+     33.6499
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      32.1,
+      413000
+     ],
      [
       "2026-09-29",
       31.984,
@@ -15206,33 +15209,28 @@
       "2026-12-21",
       33.65,
       186700
-     ],
-     [
-      "2026-12-22",
-      33.19,
-      167173
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 33.19,
+     "price_eur": 33.65,
      "high_52w_eur": 35.79,
-     "ma50_eur": 31.01,
-     "pct_from_high": -7.3,
-     "pct_vs_ma50": 7.0,
-     "entry_eur": 32.56,
-     "entry_gap_pct": -1.9,
+     "ma50_eur": 31.0,
+     "pct_from_high": -6.0,
+     "pct_vs_ma50": 8.5,
+     "entry_eur": 32.55,
+     "entry_gap_pct": -3.3,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 34.85
+     "entry_local": 34.79
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +0,6 % (5j) · vol. ×0,5",
-     "ret_5d": 0.6,
+     "note": "au-dessus MM10 · +0,3 % (5j) · vol. ×0,6",
+     "ret_5d": 0.3,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.53
+     "rel_vol": 0.58
     },
     "earnings": null,
     "isin": "US8170705011"
@@ -15248,7 +15246,7 @@
     "price": 3811.5,
     "currency": "GBX",
     "price_eur": 3811.5,
-    "market_cap_musd": 266510.0,
+    "market_cap_musd": 266949.0,
     "pe": 8.9,
     "target_upside_pct": -98.0,
     "perf_3m": 8.3,
@@ -15474,13 +15472,14 @@
     "tv_symbol": "LSE:SHEL",
     "adapted_target": {
      "pct": 12,
-     "vol_pct": 24.8,
+     "vol_pct": 24.7,
      "months": 3,
      "basis": "cours actuel",
      "price_eur": 4268.88,
      "price_local": 4268.88
     },
     "spark": [
+     3574.5,
      3574.5,
      3567.0,
      3552.0,
@@ -15502,10 +15501,14 @@
      3490.0,
      3585.0,
      3665.0,
-     3722.5,
-     3811.5
+     3722.5
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      3594.0,
+      16369485
+     ],
      [
       "2026-09-30",
       3569.5,
@@ -15800,32 +15803,27 @@
       "2026-12-21",
       3722.5,
       11545276
-     ],
-     [
-      "2026-12-22",
-      3811.5,
-      5100855
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 3811.5,
+     "price_eur": 3722.5,
      "high_52w_eur": 4038.0,
-     "ma50_eur": 3756.96,
-     "pct_from_high": -5.6,
-     "pct_vs_ma50": 1.5,
+     "ma50_eur": 3758.04,
+     "pct_from_high": -7.8,
+     "pct_vs_ma50": -0.9,
      "entry_eur": 3836.1,
-     "entry_gap_pct": 0.6,
+     "entry_gap_pct": 3.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +8,6 % (5j) · vol. ×0,5",
-     "ret_5d": 8.6,
+     "note": "au-dessus MM10 · +3,6 % (5j) · vol. ×1,1",
+     "ret_5d": 3.6,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.52
+     "rel_vol": 1.15
     },
     "earnings": null,
     "isin": "GB00BP6MXD84"
@@ -15841,7 +15839,7 @@
     "price": 2868.0,
     "currency": "GBX",
     "price_eur": 2868.0,
-    "market_cap_musd": 2424.0,
+    "market_cap_musd": 2428.0,
     "pe": 13.0,
     "target_upside_pct": -98.0,
     "perf_3m": -11.8,
@@ -16055,6 +16053,7 @@
      "price_local": 3384.24
     },
     "spark": [
+     2956.0,
      2812.0,
      2846.0,
      2800.0,
@@ -16076,10 +16075,14 @@
      2836.0,
      2862.0,
      2874.0,
-     2876.0,
-     2868.0
+     2876.0
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      3352.0,
+      342702
+     ],
      [
       "2026-09-30",
       3340.0,
@@ -16374,32 +16377,27 @@
       "2026-12-21",
       2876.0,
       72816
-     ],
-     [
-      "2026-12-22",
-      2868.0,
-      133426
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 2868.0,
+     "price_eur": 2876.0,
      "high_52w_eur": 3444.0,
-     "ma50_eur": 2978.24,
-     "pct_from_high": -16.7,
+     "ma50_eur": 2986.16,
+     "pct_from_high": -16.5,
      "pct_vs_ma50": -3.7,
-     "entry_eur": 3127.15,
+     "entry_eur": 3135.47,
      "entry_gap_pct": 9.0,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
-     "state": "neutre",
-     "label": "Neutre",
-     "note": "sous MM10 · +1,2 % (5j) · vol. ×0,7",
-     "ret_5d": 1.2,
+     "state": "reprise",
+     "label": "Reprise en cours",
+     "note": "au-dessus MM10 · +0,1 % (5j) · vol. ×0,4",
+     "ret_5d": 0.1,
      "above_ma5": true,
-     "above_ma10": false,
-     "rel_vol": 0.73
+     "above_ma10": true,
+     "rel_vol": 0.39
     },
     "earnings": null,
     "isin": "GB0004866223"
@@ -16415,7 +16413,7 @@
     "price": 238.0,
     "currency": "GBX",
     "price_eur": 238.0,
-    "market_cap_musd": 1555.0,
+    "market_cap_musd": 1557.0,
     "pe": 15.3,
     "target_upside_pct": -99.0,
     "perf_3m": 23.3,
@@ -16629,6 +16627,7 @@
      "price_local": 276.08
     },
     "spark": [
+     209.0,
      204.6,
      204.4,
      206.6,
@@ -16650,10 +16649,14 @@
      232.2,
      233.8,
      234.0,
-     238.2,
-     238.0
+     238.2
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      175.0,
+      732929
+     ],
      [
       "2026-09-30",
       176.1,
@@ -16948,32 +16951,27 @@
       "2026-12-21",
       238.2,
       630256
-     ],
-     [
-      "2026-12-22",
-      238.0,
-      2522179
      ]
     ],
     "entry": {
      "too_high": true,
-     "price_eur": 238.0,
+     "price_eur": 238.2,
      "high_52w_eur": 240.0,
-     "ma50_eur": 212.98,
+     "ma50_eur": 212.05,
      "pct_from_high": -0.8,
-     "pct_vs_ma50": 11.7,
-     "entry_eur": 223.63,
-     "entry_gap_pct": -6.0,
+     "pct_vs_ma50": 12.3,
+     "entry_eur": 222.66,
+     "entry_gap_pct": -6.5,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +2,6 % (5j) · vol. ×2,3",
-     "ret_5d": 2.6,
+     "note": "au-dessus MM10 · +1,1 % (5j) · vol. ×0,6",
+     "ret_5d": 1.1,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 2.26
+     "rel_vol": 0.57
     },
     "earnings": null,
     "isin": "GB00B1ZBKY84"
@@ -16989,7 +16987,7 @@
     "price": 1886.0,
     "currency": "GBX",
     "price_eur": 1886.0,
-    "market_cap_musd": 1255.0,
+    "market_cap_musd": 1257.0,
     "pe": 10.7,
     "target_upside_pct": -98.0,
     "perf_3m": -12.9,
@@ -17078,7 +17076,7 @@
        "investor": "Lynch",
        "label": "PEG ≤ 1 (PER ÷ croissance attendue 5-50 %)",
        "status": "fail",
-       "value": "PEG 1.23 (croiss. 9 %)"
+       "value": "PEG 1.26 (croiss. 9 %)"
       },
       {
        "id": "marge_secu",
@@ -17210,6 +17208,7 @@
      "price_local": 2319.78
     },
     "spark": [
+     1756.0,
      1728.0,
      1716.0,
      1710.0,
@@ -17231,10 +17230,14 @@
      1866.0,
      1894.0,
      1902.0,
-     1896.0,
-     1886.0
+     1896.0
     ],
     "chart_60d": [
+     [
+      "2026-09-29",
+      2115.0,
+      41331
+     ],
      [
       "2026-09-30",
       2130.0,
@@ -17529,32 +17532,27 @@
       "2026-12-21",
       1896.0,
       46816
-     ],
-     [
-      "2026-12-22",
-      1886.0,
-      30095
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 1886.0,
+     "price_eur": 1896.0,
      "high_52w_eur": 2215.0,
-     "ma50_eur": 1828.72,
-     "pct_from_high": -14.9,
-     "pct_vs_ma50": 3.1,
-     "entry_eur": 1920.16,
-     "entry_gap_pct": 1.8,
+     "ma50_eur": 1830.24,
+     "pct_from_high": -14.4,
+     "pct_vs_ma50": 3.6,
+     "entry_eur": 1921.75,
+     "entry_gap_pct": 1.4,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)"
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +5,2 % (5j) · vol. ×0,5",
-     "ret_5d": 5.2,
-     "above_ma5": false,
+     "note": "au-dessus MM10 · +2,8 % (5j) · vol. ×0,7",
+     "ret_5d": 2.8,
+     "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.45
+     "rel_vol": 0.69
     },
     "earnings": null,
     "isin": "GB0007538100"
@@ -17569,7 +17567,7 @@
     "sector_family": "Technologie",
     "price": 43.07,
     "currency": "USD",
-    "price_eur": 40.24,
+    "price_eur": 40.29,
     "market_cap_musd": 7116.0,
     "pe": 12.6,
     "target_upside_pct": 13.0,
@@ -17768,15 +17766,15 @@
     "sma50": 41.913,
     "sma200": 35.8993,
     "reco_mark": 1.53,
-    "target_price": 48.5,
+    "target_price": 48.6667,
     "piotroski": 7.0,
     "altman": 3.21,
     "news": [
      {
-      "title": "Genpact Stock Price Forecast. Should You Buy G? - StockInvest.us",
+      "title": "Genpact's AI Transition: Can Margin Gains Outrun Investment Costs? - Nasdaq",
       "source": null,
-      "date": "2026-12-18T22:42:43+00:00",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxVk84d2JJV3JBVXV1R18wLUF0bDdSS2xySVpMbTVLeVQyempfbUsxZF93cVdHLVY0OEJfcnpmaFFTS1hl?oc=5"
+      "date": "2026-12-22T14:47:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc2NxOWtidk9GM3VIWGxWU1ZRM3ZrZXBOUzRzXzZrVm5yd200WXVHQzB6dEI5Q3A2OEMtck5DWkQ3ZWhxeEk1TTlXQnlYek5MQjVkM29hSFNfaWN2aHRyY0RpdDA5UXpDMEIxa1NwRkxMNTRDaTBSSDlqdG5ZbWpsVU1SME92VzdyNFprYnlQcVJOQVBTbUVJOGxYbw?oc=5"
      },
      {
       "title": "Genpact Limited (G) Stock forecasts - Yahoo Finance UK",
@@ -17799,10 +17797,11 @@
      "vol_pct": 38.9,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 47.89,
+     "price_eur": 47.95,
      "price_local": 51.25
     },
     "spark": [
+     38.1884,
      37.222,
      37.8314,
      38.2627,
@@ -17824,10 +17823,14 @@
      38.7095,
      38.6444,
      39.9603,
-     39.8387,
-     40.2446
+     39.8387
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      28.665,
+      1357400
+     ],
      [
       "2026-09-29",
       28.428,
@@ -18122,33 +18125,28 @@
       "2026-12-21",
       39.839,
       1636100
-     ],
-     [
-      "2026-12-22",
-      40.245,
-      1971110
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 40.24,
+     "price_eur": 39.84,
      "high_52w_eur": 42.58,
-     "ma50_eur": 38.08,
-     "pct_from_high": -5.5,
-     "pct_vs_ma50": 5.7,
-     "entry_eur": 39.98,
-     "entry_gap_pct": -0.7,
+     "ma50_eur": 37.89,
+     "pct_from_high": -6.4,
+     "pct_vs_ma50": 5.2,
+     "entry_eur": 39.78,
+     "entry_gap_pct": -0.1,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 42.79
+     "entry_local": 42.52
     },
     "timing": {
-     "state": "reprise",
-     "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +3,2 % (5j) · vol. ×0,8",
-     "ret_5d": 3.2,
+     "state": "baisse",
+     "label": "En baisse · attendre",
+     "note": "sous MM10 · −1,8 % (5j) · vol. ×0,7",
+     "ret_5d": -1.8,
      "above_ma5": true,
-     "above_ma10": true,
-     "rel_vol": 0.8
+     "above_ma10": false,
+     "rel_vol": 0.67
     },
     "earnings": null,
     "isin": "BMG3922B1072"
@@ -18163,7 +18161,7 @@
     "sector_family": "Énergie & transport pétrolier",
     "price": 87.61,
     "currency": "USD",
-    "price_eur": 81.86,
+    "price_eur": 81.96,
     "market_cap_musd": 3224.0,
     "pe": 5.0,
     "target_upside_pct": 8.0,
@@ -18392,13 +18390,14 @@
     "tv_symbol": "NYSE:ECO",
     "adapted_target": {
      "pct": 25,
-     "vol_pct": 50.2,
+     "vol_pct": 50.1,
      "months": 3,
      "basis": "cours actuel",
-     "price_eur": 102.33,
+     "price_eur": 102.45,
      "price_local": 109.51
     },
     "spark": [
+     75.3033,
      75.6653,
      77.331,
      71.722,
@@ -18420,10 +18419,14 @@
      70.969,
      73.0719,
      76.9664,
-     78.7224,
-     81.8628
+     78.7224
     ],
     "chart_60d": [
+     [
+      "2026-09-28",
+      69.614,
+      561100
+     ],
      [
       "2026-09-29",
       70.762,
@@ -18718,33 +18721,28 @@
       "2026-12-21",
       78.722,
       490000
-     ],
-     [
-      "2026-12-22",
-      81.863,
-      447319
      ]
     ],
     "entry": {
      "too_high": false,
-     "price_eur": 81.86,
+     "price_eur": 78.72,
      "high_52w_eur": 91.1,
-     "ma50_eur": 78.2,
-     "pct_from_high": -10.1,
-     "pct_vs_ma50": 4.7,
-     "entry_eur": 82.11,
-     "entry_gap_pct": 0.3,
+     "ma50_eur": 78.33,
+     "pct_from_high": -13.6,
+     "pct_vs_ma50": 0.5,
+     "entry_eur": 82.25,
+     "entry_gap_pct": 4.5,
      "rule": "trop haut si cours ≥ 95 % du plus haut 52 sem. ou > moyenne 50 j × 1,10 ; acheter en dessous de min(95 % du plus haut 52 sem., 105 % de la moyenne 50 j)",
-     "entry_local": 87.88
+     "entry_local": 87.92
     },
     "timing": {
      "state": "reprise",
      "label": "Reprise en cours",
-     "note": "au-dessus MM10 · +20,2 % (5j) · vol. ×0,7",
-     "ret_5d": 20.2,
+     "note": "au-dessus MM10 · +14,5 % (5j) · vol. ×0,7",
+     "ret_5d": 14.5,
      "above_ma5": true,
      "above_ma10": true,
-     "rel_vol": 0.69
+     "rel_vol": 0.74
     },
     "earnings": null,
     "isin": "MHY641771016"
@@ -18753,14 +18751,14 @@
   "pipeline": {
    "universe": 2874,
    "shortlist": 30,
-   "vetoed_in_universe": 1362,
+   "vetoed_in_universe": 1361,
    "veto_stats": {
     "cash libre négatif": 338,
     "comptes fragiles (Piotroski #/#)": 185,
     "bénéfices en chute (# % sur # an)": 296,
-    "volatilité journalière moyenne # % (trop": 282,
-    "dette élevée (dette/fonds propres #)": 426,
-    "risque de faillite (Altman Z # < #)": 501,
+    "volatilité journalière moyenne # % (trop": 281,
+    "dette élevée (dette/fonds propres #)": 425,
+    "risque de faillite (Altman Z # < #)": 500,
     "entreprise en perte": 499,
     "RSI > # (déjà emballée)": 9,
     "chute de # % sur # semaine": 12,
@@ -22909,7 +22907,7 @@
  "source_errors": {
   "Yahoo achats d'initiés": "HTTP Error 404: Not Found"
  },
- "duration_s": 54.0,
+ "duration_s": 47.0,
  "bilan_radar": {
   "title": "Bilan du radar",
   "note": "Chaque action entrée dans le top des vertes du radar est suivie depuis sa première apparition, avec son cours d'entrée. Performance = cours en euros (dividendes non compris), comparée au CW8 sur la même période. Papier, information seulement.",
@@ -22926,12 +22924,12 @@
     "cw8_entry_eur": 701.87,
     "source": "publication 07/12 11:00 (règles v2, univers < 20 €)",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 18.59,
+    "now_price_eur": 18.62,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 11.0,
+     "stock_pct": 11.2,
      "cw8_pct": 0.8,
-     "diff_pts": 10.2
+     "diff_pts": 10.4
     },
     "horizons": {
      "1m": {
@@ -22956,7 +22954,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "MHY0207T1001"
    },
    {
@@ -22971,12 +22969,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 46.13,
+    "now_price_eur": 46.19,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 8.1,
+     "stock_pct": 8.2,
      "cw8_pct": 1.5,
-     "diff_pts": 6.6
+     "diff_pts": 6.7
     },
     "horizons": {
      "1m": {
@@ -23001,7 +22999,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "MHY2106R1100"
    },
    {
@@ -23016,12 +23014,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 341.7,
+    "now_price_eur": 342.15,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 4.3,
+     "stock_pct": 4.4,
      "cw8_pct": 1.5,
-     "diff_pts": 2.8
+     "diff_pts": 2.9
     },
     "horizons": {
      "1m": {
@@ -23046,7 +23044,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "US91913Y1001"
    },
    {
@@ -23061,12 +23059,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Matériaux de base",
-    "now_price_eur": 251.76,
+    "now_price_eur": 252.09,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -0.2,
+     "stock_pct": -0.0,
      "cw8_pct": 1.5,
-     "diff_pts": -1.7
+     "diff_pts": -1.5
     },
     "horizons": {
      "1m": {
@@ -23091,7 +23089,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "US6703461052"
    },
    {
@@ -23106,12 +23104,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 87.57,
+    "now_price_eur": 87.69,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 5.3,
+     "stock_pct": 5.5,
      "cw8_pct": 1.5,
-     "diff_pts": 3.8
+     "diff_pts": 4.0
     },
     "horizons": {
      "1m": {
@@ -23136,7 +23134,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "BMG8726X1065"
    },
    {
@@ -23151,12 +23149,12 @@
     "cw8_entry_eur": 697.04,
     "source": "publication 07/12 14:59",
     "sector_family": "Énergie & transport pétrolier",
-    "now_price_eur": 343.15,
+    "now_price_eur": 343.6,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -0.8,
+     "stock_pct": -0.7,
      "cw8_pct": 1.5,
-     "diff_pts": -2.3
+     "diff_pts": -2.2
     },
     "horizons": {
      "1m": {
@@ -23181,7 +23179,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "US56585A1025"
    },
    {
@@ -23198,12 +23196,12 @@
     "score": 86,
     "rank": 4,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 92.15,
+    "now_price_eur": 92.27,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -1.7,
+     "stock_pct": -1.6,
      "cw8_pct": 2.0,
-     "diff_pts": -3.7
+     "diff_pts": -3.6
     },
     "horizons": {
      "1m": {
@@ -23228,7 +23226,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "BMG812761002"
    },
    {
@@ -23245,12 +23243,12 @@
     "score": 86,
     "rank": 5,
     "source": "top 5 diversifié (2 max par secteur), 07/12 20:40",
-    "now_price_eur": 54.49,
+    "now_price_eur": 54.57,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -8.3,
+     "stock_pct": -8.2,
      "cw8_pct": 2.0,
-     "diff_pts": -10.3
+     "diff_pts": -10.2
     },
     "horizons": {
      "1m": {
@@ -23275,7 +23273,7 @@
       "diff_pts": null
      }
     },
-    "days": 15,
+    "days": 16,
     "isin": "US25787G1004"
    },
    {
@@ -23292,12 +23290,12 @@
     "score": 90,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 74.96,
+    "now_price_eur": 75.06,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -1.1,
+     "stock_pct": -1.0,
      "cw8_pct": 2.1,
-     "diff_pts": -3.2
+     "diff_pts": -3.1
     },
     "horizons": {
      "1m": {
@@ -23322,7 +23320,7 @@
       "diff_pts": null
      }
     },
-    "days": 14,
+    "days": 15,
     "isin": "MHY7542C1306"
    },
    {
@@ -23339,12 +23337,12 @@
     "score": 86,
     "rank": 5,
     "source": "radar",
-    "now_price_eur": 33.19,
+    "now_price_eur": 33.23,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 2.9,
+     "stock_pct": 3.1,
      "cw8_pct": 1.6,
-     "diff_pts": 1.3
+     "diff_pts": 1.5
     },
     "horizons": {
      "1m": {
@@ -23369,7 +23367,7 @@
       "diff_pts": null
      }
     },
-    "days": 13,
+    "days": 14,
     "isin": "US8170705011"
    },
    {
@@ -23386,12 +23384,12 @@
     "score": 86,
     "rank": 1,
     "source": "radar",
-    "now_price_eur": 234.83,
+    "now_price_eur": 235.13,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 9.7,
+     "stock_pct": 9.9,
      "cw8_pct": 3.2,
-     "diff_pts": 6.5
+     "diff_pts": 6.7
     },
     "horizons": {
      "1m": {
@@ -23416,7 +23414,7 @@
       "diff_pts": null
      }
     },
-    "days": 6,
+    "days": 7,
     "isin": "US7185461040"
    },
    {
@@ -23433,12 +23431,12 @@
     "score": 82,
     "rank": 3,
     "source": "radar",
-    "now_price_eur": 40.24,
+    "now_price_eur": 40.3,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 3.6,
+     "stock_pct": 3.8,
      "cw8_pct": 3.2,
-     "diff_pts": 0.4
+     "diff_pts": 0.6
     },
     "horizons": {
      "1m": {
@@ -23463,7 +23461,7 @@
       "diff_pts": null
      }
     },
-    "days": 6,
+    "days": 7,
     "isin": "BMG3922B1072"
    },
    {
@@ -23480,12 +23478,12 @@
     "score": 81,
     "rank": 4,
     "source": "radar",
-    "now_price_eur": 8.1,
+    "now_price_eur": 8.09,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": -0.4,
+     "stock_pct": -0.6,
      "cw8_pct": 3.2,
-     "diff_pts": -3.6
+     "diff_pts": -3.8
     },
     "horizons": {
      "1m": {
@@ -23510,7 +23508,7 @@
       "diff_pts": null
      }
     },
-    "days": 6,
+    "days": 7,
     "isin": "SGXZ53070850"
    },
    {
@@ -23527,12 +23525,12 @@
     "score": 90,
     "rank": 2,
     "source": "radar",
-    "now_price_eur": 126.37,
+    "now_price_eur": 126.53,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 6.7,
+     "stock_pct": 6.8,
      "cw8_pct": 5.0,
-     "diff_pts": 1.7
+     "diff_pts": 1.8
     },
     "horizons": {
      "1m": {
@@ -23557,7 +23555,7 @@
       "diff_pts": null
      }
     },
-    "days": 4,
+    "days": 5,
     "isin": "US20825C1045"
    },
    {
@@ -23574,12 +23572,12 @@
     "score": 90,
     "rank": 1,
     "source": "radar",
-    "now_price_eur": 148.26,
+    "now_price_eur": 148.46,
     "cw8_now_eur": 707.54,
     "since": {
-     "stock_pct": 0.0,
+     "stock_pct": 0.1,
      "cw8_pct": 0.0,
-     "diff_pts": 0.0
+     "diff_pts": 0.1
     },
     "horizons": {
      "1m": {
@@ -23604,17 +23602,17 @@
       "diff_pts": null
      }
     },
-    "days": 0,
+    "days": 1,
     "isin": "US30233Q1085"
    }
   ],
   "stats": {
    "n": 15,
    "n_compared": 15,
-   "avg_stock_pct": 2.6,
+   "avg_stock_pct": 2.7,
    "avg_cw8_pct": 2.0,
-   "beat_cw8": 8,
-   "beat_cw8_pct": 53,
+   "beat_cw8": 9,
+   "beat_cw8_pct": 60,
    "1m": {
     "n": 0,
     "avg_stock_pct": null,
@@ -23634,68 +23632,66 @@
     "beat_cw8_pct": null
    }
   },
-  "summary": "Bilan du radar : 15 actions suivies ; depuis l'entrée, moyenne +2,6 % contre +2,0 % pour le CW8 ; 8 sur 15 battent le CW8 (53 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
-  "added_today": [
-   "XOM"
-  ]
+  "summary": "Bilan du radar : 15 actions suivies ; depuis l'entrée, moyenne +2,7 % contre +2,0 % pour le CW8 ; 9 sur 15 battent le CW8 (60 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "added_today": []
  },
  "briefing": {
-  "bilan_radar": "Bilan du radar : 15 actions suivies ; depuis l'entrée, moyenne +2,6 % contre +2,0 % pour le CW8 ; 8 sur 15 battent le CW8 (53 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
-  "achats": "À acheter : XOM (12 % sous son plus haut), STNG (12 % sous son plus haut), DFIN (14 % sous son plus haut) · Attendre un repli : NUE sous 240,87 € (−4,3 %), IDT sous 71,47 € (−2,4 %)",
+  "bilan_radar": "Bilan du radar : 15 actions suivies ; depuis l'entrée, moyenne +2,7 % contre +2,0 % pour le CW8 ; 9 sur 15 battent le CW8 (60 %). Bilans à 1, 3 et 6 mois : pas encore disponibles.",
+  "achats": "À acheter : XOM (13 % sous son plus haut), STNG (13 % sous son plus haut), DFIN (12 % sous son plus haut) · Attendre un repli : NUE sous 240,87 € (−3,2 %), IDT sous 71,47 € (−3,5 %)",
   "comparatif": {
-   "summary": "Test des règles de vente (papier) : A « +20 % fixe » +39,52 € brut (+24,52 € net) ; B « Ta règle +8 % » +41,01 € brut (+15,72 € net) ; C « Objectif adapté » +39,52 € brut (+24,52 € net) ; CW8 +30,52 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
+   "summary": "Test des règles de vente (papier) : A « +20 % fixe » +25,55 € brut (+10,55 € net) ; B « Ta règle +8 % » +30,59 € brut (+9,00 € net) ; C « Objectif adapté » +25,55 € brut (+10,55 € net) ; CW8 −0,09 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027).",
    "verdict_1m_from": "2027-01-07",
    "verdict_3m_from": "2027-03-07",
-   "as_of_close": "2026-12-22",
+   "as_of_close": "2026-12-21",
    "A": {
     "invested_eur": 1500.0,
-    "value_eur": 1539.52,
-    "gain_eur": 39.52,
-    "gain_pct": 2.6,
+    "value_eur": 1525.55,
+    "gain_eur": 25.55,
+    "gain_pct": 1.7,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 24.52,
-    "net_gain_pct": 1.6,
+    "net_gain_eur": 10.55,
+    "net_gain_pct": 0.7,
     "n_sales": 0,
     "n_open": 15
    },
    "B": {
     "invested_eur": 1500.0,
-    "value_eur": 1541.01,
-    "gain_eur": 41.01,
-    "gain_pct": 2.7,
-    "fees_eur": 18.0,
-    "realized_after_fees_eur": 24.31,
-    "tax_eur": 7.29,
-    "net_gain_eur": 15.72,
-    "net_gain_pct": 1.0,
-    "n_sales": 3,
-    "n_open": 12
+    "value_eur": 1530.59,
+    "gain_eur": 30.59,
+    "gain_pct": 2.0,
+    "fees_eur": 17.0,
+    "realized_after_fees_eur": 15.3,
+    "tax_eur": 4.59,
+    "net_gain_eur": 9.0,
+    "net_gain_pct": 0.6,
+    "n_sales": 2,
+    "n_open": 13
    },
    "C": {
     "invested_eur": 1500.0,
-    "value_eur": 1539.52,
-    "gain_eur": 39.52,
-    "gain_pct": 2.6,
+    "value_eur": 1525.55,
+    "gain_eur": 25.55,
+    "gain_pct": 1.7,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 24.52,
-    "net_gain_pct": 1.6,
+    "net_gain_eur": 10.55,
+    "net_gain_pct": 0.7,
     "n_sales": 0,
     "n_open": 15
    },
    "CW8": {
     "invested_eur": 1500.0,
-    "value_eur": 1530.52,
-    "gain_eur": 30.52,
-    "gain_pct": 2.0,
+    "value_eur": 1499.91,
+    "gain_eur": -0.09,
+    "gain_pct": -0.0,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 15.52,
-    "net_gain_pct": 1.0,
+    "net_gain_eur": -15.09,
+    "net_gain_pct": -1.0,
     "n_sales": 0,
     "n_open": 15
    }
@@ -23704,8 +23700,8 @@
  "comparatif_regles": {
   "title": "Test des règles de vente (papier)",
   "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
-  "updated_at": "2026-12-22T23:28:15+01:00",
-  "as_of_close": "2026-12-22",
+  "updated_at": "2026-12-23T08:24:07+01:00",
+  "as_of_close": "2026-12-21",
   "stake_eur_per_pick": 100.0,
   "rules": {
    "A": "+20 % fixe : acheter à l'entrée, garder ; vendre 1/3 quand la clôture atteint +20 % vs entrée (une seule fois) ; tout vendre quand le verdict de vente du radar est « Tout vendre » (thèse cassée : Piotroski ≤ 3, Altman Z < 1,8 ou qualité au rouge).",
@@ -23722,53 +23718,53 @@
   "totals": {
    "A": {
     "invested_eur": 1500.0,
-    "value_eur": 1539.52,
-    "gain_eur": 39.52,
-    "gain_pct": 2.6,
+    "value_eur": 1525.55,
+    "gain_eur": 25.55,
+    "gain_pct": 1.7,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 24.52,
-    "net_gain_pct": 1.6,
+    "net_gain_eur": 10.55,
+    "net_gain_pct": 0.7,
     "n_sales": 0,
     "n_open": 15
    },
    "B": {
     "invested_eur": 1500.0,
-    "value_eur": 1541.01,
-    "gain_eur": 41.01,
-    "gain_pct": 2.7,
-    "fees_eur": 18.0,
-    "realized_after_fees_eur": 24.31,
-    "tax_eur": 7.29,
-    "net_gain_eur": 15.72,
-    "net_gain_pct": 1.0,
-    "n_sales": 3,
-    "n_open": 12
+    "value_eur": 1530.59,
+    "gain_eur": 30.59,
+    "gain_pct": 2.0,
+    "fees_eur": 17.0,
+    "realized_after_fees_eur": 15.3,
+    "tax_eur": 4.59,
+    "net_gain_eur": 9.0,
+    "net_gain_pct": 0.6,
+    "n_sales": 2,
+    "n_open": 13
    },
    "C": {
     "invested_eur": 1500.0,
-    "value_eur": 1539.52,
-    "gain_eur": 39.52,
-    "gain_pct": 2.6,
+    "value_eur": 1525.55,
+    "gain_eur": 25.55,
+    "gain_pct": 1.7,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 24.52,
-    "net_gain_pct": 1.6,
+    "net_gain_eur": 10.55,
+    "net_gain_pct": 0.7,
     "n_sales": 0,
     "n_open": 15
    },
    "CW8": {
     "invested_eur": 1500.0,
-    "value_eur": 1530.52,
-    "gain_eur": 30.52,
-    "gain_pct": 2.0,
+    "value_eur": 1499.91,
+    "gain_eur": -0.09,
+    "gain_pct": -0.0,
     "fees_eur": 15.0,
     "realized_after_fees_eur": 0.0,
     "tax_eur": 0.0,
-    "net_gain_eur": 15.52,
-    "net_gain_pct": 1.0,
+    "net_gain_eur": -15.09,
+    "net_gain_pct": -1.0,
     "n_sales": 0,
     "n_open": 15
    }
@@ -23782,9 +23778,9 @@
     "first_time": "11:00",
     "entry_price": 18.18,
     "entry_price_eur": 16.75,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 18.59,
-    "pct_vs_entry": 11.0,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 17.96,
+    "pct_vs_entry": 7.2,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -23884,6 +23880,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "TradingView, recherche directe (hors univers liquide du jour ; étape 1, sans le critère dilution)",
+      "piotroski": 8,
+      "altman": 6.52747263993288,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -23893,11 +23898,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 111.01,
+     "open_value_eur": 107.21,
      "cash_eur": 0.0,
-     "value_eur": 111.01,
-     "gain_eur": 11.01,
-     "gain_pct": 11.0,
+     "value_eur": 107.21,
+     "gain_eur": 7.21,
+     "gain_pct": 7.2,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -23905,41 +23910,27 @@
      "sales": []
     },
     "B": {
-     "status": "vendue",
-     "remaining_frac": 0.0,
-     "open_value_eur": 0.0,
-     "cash_eur": 111.01,
-     "value_eur": 111.01,
-     "gain_eur": 11.01,
-     "gain_pct": 11.0,
-     "realized_gain_eur": 11.01,
-     "realized_after_fees_eur": 9.01,
-     "fees_eur": 2.0,
-     "n_sales": 1,
-     "sales": [
-      {
-       "date": "2026-12-22",
-       "reason": "+8 % atteint : tout vendre",
-       "fraction": 1.0,
-       "fraction_label": "tout",
-       "close_eur": 18.59,
-       "pct_vs_entry": 11.0,
-       "proceeds_eur": 111.01,
-       "cost_eur": 100.0,
-       "gain_eur": 11.01,
-       "gain_after_fees_eur": 9.01,
-       "fee_eur": 2.0
-      }
-     ]
+     "status": "ouverte",
+     "remaining_frac": 1.0,
+     "open_value_eur": 107.21,
+     "cash_eur": 0.0,
+     "value_eur": 107.21,
+     "gain_eur": 7.21,
+     "gain_pct": 7.2,
+     "realized_gain_eur": 0,
+     "realized_after_fees_eur": 0.0,
+     "fees_eur": 1.0,
+     "n_sales": 0,
+     "sales": []
     },
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 111.01,
+     "open_value_eur": 107.21,
      "cash_eur": 0.0,
-     "value_eur": 111.01,
-     "gain_eur": 11.01,
-     "gain_pct": 11.0,
+     "value_eur": 107.21,
+     "gain_eur": 7.21,
+     "gain_pct": 7.2,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -23948,10 +23939,10 @@
     },
     "CW8": {
      "entry_eur": 701.87,
-     "now_eur": 707.54,
-     "value_eur": 100.81,
-     "gain_eur": 0.81,
-     "gain_pct": 0.8
+     "now_eur": 693.86,
+     "value_eur": 98.86,
+     "gain_eur": -1.14,
+     "gain_pct": -1.1
     }
    },
    {
@@ -23962,9 +23953,9 @@
     "first_time": "14:59",
     "entry_price": 46.42,
     "entry_price_eur": 42.69,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 46.13,
-    "pct_vs_entry": 8.1,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 45.03,
+    "pct_vs_entry": 5.5,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24064,6 +24055,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 7.0,
+      "altman": 4.16,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -24073,11 +24073,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 108.06,
+     "open_value_eur": 105.47,
      "cash_eur": 0.0,
-     "value_eur": 108.06,
-     "gain_eur": 8.06,
-     "gain_pct": 8.1,
+     "value_eur": 105.47,
+     "gain_eur": 5.47,
+     "gain_pct": 5.5,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24115,11 +24115,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 108.06,
+     "open_value_eur": 105.47,
      "cash_eur": 0.0,
-     "value_eur": 108.06,
-     "gain_eur": 8.06,
-     "gain_pct": 8.1,
+     "value_eur": 105.47,
+     "gain_eur": 5.47,
+     "gain_pct": 5.5,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24128,10 +24128,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 707.54,
-     "value_eur": 101.51,
-     "gain_eur": 1.51,
-     "gain_pct": 1.5
+     "now_eur": 693.86,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -24142,9 +24142,9 @@
     "first_time": "14:59",
     "entry_price": 356.38,
     "entry_price_eur": 327.77,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 341.7,
-    "pct_vs_entry": 4.3,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 337.98,
+    "pct_vs_entry": 3.1,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24244,6 +24244,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 9.0,
+      "altman": 6.38,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -24253,11 +24262,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 104.25,
+     "open_value_eur": 103.11,
      "cash_eur": 0.0,
-     "value_eur": 104.25,
-     "gain_eur": 4.25,
-     "gain_pct": 4.3,
+     "value_eur": 103.11,
+     "gain_eur": 3.11,
+     "gain_pct": 3.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24267,11 +24276,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 104.25,
+     "open_value_eur": 103.11,
      "cash_eur": 0.0,
-     "value_eur": 104.25,
-     "gain_eur": 4.25,
-     "gain_pct": 4.3,
+     "value_eur": 103.11,
+     "gain_eur": 3.11,
+     "gain_pct": 3.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24281,11 +24290,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 104.25,
+     "open_value_eur": 103.11,
      "cash_eur": 0.0,
-     "value_eur": 104.25,
-     "gain_eur": 4.25,
-     "gain_pct": 4.3,
+     "value_eur": 103.11,
+     "gain_eur": 3.11,
+     "gain_pct": 3.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24294,10 +24303,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 707.54,
-     "value_eur": 101.51,
-     "gain_eur": 1.51,
-     "gain_pct": 1.5
+     "now_eur": 693.86,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -24308,9 +24317,9 @@
     "first_time": "14:59",
     "entry_price": 274.16,
     "entry_price_eur": 252.15,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 251.76,
-    "pct_vs_entry": -0.2,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 248.77,
+    "pct_vs_entry": -1.3,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24410,6 +24419,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 8.0,
+      "altman": 5.25,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -24419,11 +24437,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.84,
+     "open_value_eur": 98.66,
      "cash_eur": 0.0,
-     "value_eur": 99.84,
-     "gain_eur": -0.16,
-     "gain_pct": -0.2,
+     "value_eur": 98.66,
+     "gain_eur": -1.34,
+     "gain_pct": -1.3,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24433,11 +24451,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.84,
+     "open_value_eur": 98.66,
      "cash_eur": 0.0,
-     "value_eur": 99.84,
-     "gain_eur": -0.16,
-     "gain_pct": -0.2,
+     "value_eur": 98.66,
+     "gain_eur": -1.34,
+     "gain_pct": -1.3,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24447,11 +24465,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.84,
+     "open_value_eur": 98.66,
      "cash_eur": 0.0,
-     "value_eur": 99.84,
-     "gain_eur": -0.16,
-     "gain_pct": -0.2,
+     "value_eur": 98.66,
+     "gain_eur": -1.34,
+     "gain_pct": -1.3,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24460,10 +24478,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 707.54,
-     "value_eur": 101.51,
-     "gain_eur": 1.51,
-     "gain_pct": 1.5
+     "now_eur": 693.86,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -24474,9 +24492,9 @@
     "first_time": "14:59",
     "entry_price": 90.4,
     "entry_price_eur": 83.14,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 87.57,
-    "pct_vs_entry": 5.3,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 84.95,
+    "pct_vs_entry": 2.2,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24576,6 +24594,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 7.0,
+      "altman": 10.81,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 21,
@@ -24585,11 +24612,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 105.33,
+     "open_value_eur": 102.18,
      "cash_eur": 0.0,
-     "value_eur": 105.33,
-     "gain_eur": 5.33,
-     "gain_pct": 5.3,
+     "value_eur": 102.18,
+     "gain_eur": 2.18,
+     "gain_pct": 2.2,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24599,11 +24626,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 105.33,
+     "open_value_eur": 102.18,
      "cash_eur": 0.0,
-     "value_eur": 105.33,
-     "gain_eur": 5.33,
-     "gain_pct": 5.3,
+     "value_eur": 102.18,
+     "gain_eur": 2.18,
+     "gain_pct": 2.2,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24613,11 +24640,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 105.33,
+     "open_value_eur": 102.18,
      "cash_eur": 0.0,
-     "value_eur": 105.33,
-     "gain_eur": 5.33,
-     "gain_pct": 5.3,
+     "value_eur": 102.18,
+     "gain_eur": 2.18,
+     "gain_pct": 2.2,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24626,10 +24653,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 707.54,
-     "value_eur": 101.51,
-     "gain_eur": 1.51,
-     "gain_pct": 1.5
+     "now_eur": 693.86,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -24640,9 +24667,9 @@
     "first_time": "14:59",
     "entry_price": 376.21,
     "entry_price_eur": 346.0,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 343.15,
-    "pct_vs_entry": -0.8,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 339.4,
+    "pct_vs_entry": -1.9,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24742,6 +24769,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+      "piotroski": 9,
+      "altman": 4.16520298389415,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 20,
@@ -24751,11 +24787,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.18,
+     "open_value_eur": 98.09,
      "cash_eur": 0.0,
-     "value_eur": 99.18,
-     "gain_eur": -0.82,
-     "gain_pct": -0.8,
+     "value_eur": 98.09,
+     "gain_eur": -1.91,
+     "gain_pct": -1.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24765,11 +24801,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.18,
+     "open_value_eur": 98.09,
      "cash_eur": 0.0,
-     "value_eur": 99.18,
-     "gain_eur": -0.82,
-     "gain_pct": -0.8,
+     "value_eur": 98.09,
+     "gain_eur": -1.91,
+     "gain_pct": -1.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24779,11 +24815,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 99.18,
+     "open_value_eur": 98.09,
      "cash_eur": 0.0,
-     "value_eur": 99.18,
-     "gain_eur": -0.82,
-     "gain_pct": -0.8,
+     "value_eur": 98.09,
+     "gain_eur": -1.91,
+     "gain_pct": -1.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24792,10 +24828,10 @@
     },
     "CW8": {
      "entry_eur": 697.04,
-     "now_eur": 707.54,
-     "value_eur": 101.51,
-     "gain_eur": 1.51,
-     "gain_pct": 1.5
+     "now_eur": 693.86,
+     "value_eur": 99.54,
+     "gain_eur": -0.46,
+     "gain_pct": -0.5
     }
    },
    {
@@ -24806,9 +24842,9 @@
     "first_time": "20:40",
     "entry_price": 101.91,
     "entry_price_eur": 93.75,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 92.15,
-    "pct_vs_entry": -1.7,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 92.93,
+    "pct_vs_entry": -0.9,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -24908,6 +24944,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "univers TradingView du jour (étape 1, sans le critère dilution)",
+      "piotroski": 7,
+      "altman": 3.4331876124763,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 26,
@@ -24917,11 +24962,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.29,
+     "open_value_eur": 99.12,
      "cash_eur": 0.0,
-     "value_eur": 98.29,
-     "gain_eur": -1.71,
-     "gain_pct": -1.7,
+     "value_eur": 99.12,
+     "gain_eur": -0.88,
+     "gain_pct": -0.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24931,11 +24976,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.29,
+     "open_value_eur": 99.12,
      "cash_eur": 0.0,
-     "value_eur": 98.29,
-     "gain_eur": -1.71,
-     "gain_pct": -1.7,
+     "value_eur": 99.12,
+     "gain_eur": -0.88,
+     "gain_pct": -0.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24945,11 +24990,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.29,
+     "open_value_eur": 99.12,
      "cash_eur": 0.0,
-     "value_eur": 98.29,
-     "gain_eur": -1.71,
-     "gain_pct": -1.7,
+     "value_eur": 99.12,
+     "gain_eur": -0.88,
+     "gain_pct": -0.9,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -24958,10 +25003,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 707.54,
-     "value_eur": 101.98,
-     "gain_eur": 1.98,
-     "gain_pct": 2.0
+     "now_eur": 693.86,
+     "value_eur": 100.01,
+     "gain_eur": 0.01,
+     "gain_pct": 0.0
     }
    },
    {
@@ -24972,9 +25017,9 @@
     "first_time": "20:40",
     "entry_price": 64.62,
     "entry_price_eur": 59.45,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 54.49,
-    "pct_vs_entry": -8.3,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 55.85,
+    "pct_vs_entry": -6.1,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25074,6 +25119,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 8.0,
+      "altman": 4.67,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 24,
@@ -25083,11 +25137,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 91.66,
+     "open_value_eur": 93.94,
      "cash_eur": 0.0,
-     "value_eur": 91.66,
-     "gain_eur": -8.34,
-     "gain_pct": -8.3,
+     "value_eur": 93.94,
+     "gain_eur": -6.06,
+     "gain_pct": -6.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25097,11 +25151,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 91.66,
+     "open_value_eur": 93.94,
      "cash_eur": 0.0,
-     "value_eur": 91.66,
-     "gain_eur": -8.34,
-     "gain_pct": -8.3,
+     "value_eur": 93.94,
+     "gain_eur": -6.06,
+     "gain_pct": -6.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25111,11 +25165,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 91.66,
+     "open_value_eur": 93.94,
      "cash_eur": 0.0,
-     "value_eur": 91.66,
-     "gain_eur": -8.34,
-     "gain_pct": -8.3,
+     "value_eur": 93.94,
+     "gain_eur": -6.06,
+     "gain_pct": -6.1,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25124,10 +25178,10 @@
     },
     "CW8": {
      "entry_eur": 693.81,
-     "now_eur": 707.54,
-     "value_eur": 101.98,
-     "gain_eur": 1.98,
-     "gain_pct": 2.0
+     "now_eur": 693.86,
+     "value_eur": 100.01,
+     "gain_eur": 0.01,
+     "gain_pct": 0.0
     }
    },
    {
@@ -25138,9 +25192,9 @@
     "first_time": null,
     "entry_price": 82.38,
     "entry_price_eur": 75.81,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 74.96,
-    "pct_vs_entry": -1.1,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 73.83,
+    "pct_vs_entry": -2.6,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25240,6 +25294,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 8.0,
+      "altman": 4.94,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -25249,11 +25312,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.88,
+     "open_value_eur": 97.38,
      "cash_eur": 0.0,
-     "value_eur": 98.88,
-     "gain_eur": -1.12,
-     "gain_pct": -1.1,
+     "value_eur": 97.38,
+     "gain_eur": -2.62,
+     "gain_pct": -2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25263,11 +25326,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.88,
+     "open_value_eur": 97.38,
      "cash_eur": 0.0,
-     "value_eur": 98.88,
-     "gain_eur": -1.12,
-     "gain_pct": -1.1,
+     "value_eur": 97.38,
+     "gain_eur": -2.62,
+     "gain_pct": -2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25277,11 +25340,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 98.88,
+     "open_value_eur": 97.38,
      "cash_eur": 0.0,
-     "value_eur": 98.88,
-     "gain_eur": -1.12,
-     "gain_pct": -1.1,
+     "value_eur": 97.38,
+     "gain_eur": -2.62,
+     "gain_pct": -2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25290,10 +25353,10 @@
     },
     "CW8": {
      "entry_eur": 692.67,
-     "now_eur": 707.54,
-     "value_eur": 102.15,
-     "gain_eur": 2.15,
-     "gain_pct": 2.1
+     "now_eur": 693.86,
+     "value_eur": 100.17,
+     "gain_eur": 0.17,
+     "gain_pct": 0.2
     }
    },
    {
@@ -25304,9 +25367,9 @@
     "first_time": null,
     "entry_price": 35.1,
     "entry_price_eur": 32.24,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 33.19,
-    "pct_vs_entry": 2.9,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 33.65,
+    "pct_vs_entry": 4.4,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25397,6 +25460,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 9.0,
+      "altman": 4.23,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 22,
@@ -25406,11 +25478,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 102.95,
+     "open_value_eur": 104.37,
      "cash_eur": 0.0,
-     "value_eur": 102.95,
-     "gain_eur": 2.95,
-     "gain_pct": 2.9,
+     "value_eur": 104.37,
+     "gain_eur": 4.37,
+     "gain_pct": 4.4,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25420,11 +25492,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 102.95,
+     "open_value_eur": 104.37,
      "cash_eur": 0.0,
-     "value_eur": 102.95,
-     "gain_eur": 2.95,
-     "gain_pct": 2.9,
+     "value_eur": 104.37,
+     "gain_eur": 4.37,
+     "gain_pct": 4.4,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25434,11 +25506,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 102.95,
+     "open_value_eur": 104.37,
      "cash_eur": 0.0,
-     "value_eur": 102.95,
-     "gain_eur": 2.95,
-     "gain_pct": 2.9,
+     "value_eur": 104.37,
+     "gain_eur": 4.37,
+     "gain_pct": 4.4,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25447,10 +25519,10 @@
     },
     "CW8": {
      "entry_eur": 696.53,
-     "now_eur": 707.54,
-     "value_eur": 101.58,
-     "gain_eur": 1.58,
-     "gain_pct": 1.6
+     "now_eur": 693.86,
+     "value_eur": 99.62,
+     "gain_eur": -0.38,
+     "gain_pct": -0.4
     }
    },
    {
@@ -25461,9 +25533,9 @@
     "first_time": null,
     "entry_price": 229.95,
     "entry_price_eur": 213.97,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 234.82,
-    "pct_vs_entry": 9.7,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 232.76,
+    "pct_vs_entry": 8.8,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25509,6 +25581,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 9.0,
+      "altman": 4.57,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 17,
@@ -25518,11 +25599,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 109.75,
+     "open_value_eur": 108.78,
      "cash_eur": 0.0,
-     "value_eur": 109.75,
-     "gain_eur": 9.75,
-     "gain_pct": 9.7,
+     "value_eur": 108.78,
+     "gain_eur": 8.78,
+     "gain_pct": 8.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25560,11 +25641,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 109.75,
+     "open_value_eur": 108.78,
      "cash_eur": 0.0,
-     "value_eur": 109.75,
-     "gain_eur": 9.75,
-     "gain_pct": 9.7,
+     "value_eur": 108.78,
+     "gain_eur": 8.78,
+     "gain_pct": 8.8,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25573,10 +25654,10 @@
     },
     "CW8": {
      "entry_eur": 685.79,
-     "now_eur": 707.54,
-     "value_eur": 103.17,
-     "gain_eur": 3.17,
-     "gain_pct": 3.2
+     "now_eur": 693.86,
+     "value_eur": 101.18,
+     "gain_eur": 1.18,
+     "gain_pct": 1.2
     }
    },
    {
@@ -25587,9 +25668,9 @@
     "first_time": null,
     "entry_price": 41.73,
     "entry_price_eur": 38.83,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 40.24,
-    "pct_vs_entry": 3.6,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 39.84,
+    "pct_vs_entry": 2.6,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25635,6 +25716,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 7.0,
+      "altman": 3.21,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 19,
@@ -25644,11 +25734,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 103.64,
+     "open_value_eur": 102.6,
      "cash_eur": 0.0,
-     "value_eur": 103.64,
-     "gain_eur": 3.64,
-     "gain_pct": 3.6,
+     "value_eur": 102.6,
+     "gain_eur": 2.6,
+     "gain_pct": 2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25658,11 +25748,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 103.64,
+     "open_value_eur": 102.6,
      "cash_eur": 0.0,
-     "value_eur": 103.64,
-     "gain_eur": 3.64,
-     "gain_pct": 3.6,
+     "value_eur": 102.6,
+     "gain_eur": 2.6,
+     "gain_pct": 2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25672,11 +25762,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 103.64,
+     "open_value_eur": 102.6,
      "cash_eur": 0.0,
-     "value_eur": 103.64,
-     "gain_eur": 3.64,
-     "gain_pct": 3.6,
+     "value_eur": 102.6,
+     "gain_eur": 2.6,
+     "gain_pct": 2.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25685,10 +25775,10 @@
     },
     "CW8": {
      "entry_eur": 685.79,
-     "now_eur": 707.54,
-     "value_eur": 103.17,
-     "gain_eur": 3.17,
-     "gain_pct": 3.2
+     "now_eur": 693.86,
+     "value_eur": 101.18,
+     "gain_eur": 1.18,
+     "gain_pct": 1.2
     }
    },
    {
@@ -25760,10 +25850,10 @@
     },
     "CW8": {
      "entry_eur": 685.79,
-     "now_eur": 707.54,
-     "value_eur": 103.17,
-     "gain_eur": 3.17,
-     "gain_pct": 3.2
+     "now_eur": 693.86,
+     "value_eur": 101.18,
+     "gain_eur": 1.18,
+     "gain_pct": 1.2
     }
    },
    {
@@ -25774,9 +25864,9 @@
     "first_time": null,
     "entry_price": 127.07,
     "entry_price_eur": 118.46,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 126.37,
-    "pct_vs_entry": 6.7,
+    "last_close_date": "2026-12-21",
+    "last_close_eur": 123.94,
+    "pct_vs_entry": 4.6,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25804,6 +25894,15 @@
       "quality": "green",
       "reasons": [],
       "checked_at": "2026-12-22T23:28:15+01:00"
+     },
+     "2026-12-21": {
+      "sell_all": false,
+      "source": "liste publique du jour (dossier complet)",
+      "piotroski": 9.0,
+      "altman": 3.37,
+      "quality": "green",
+      "reasons": [],
+      "checked_at": "2026-12-23T08:24:07+01:00"
      }
     },
     "adapted_target_pct": 16,
@@ -25813,11 +25912,11 @@
     "A": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 106.68,
+     "open_value_eur": 104.62,
      "cash_eur": 0.0,
-     "value_eur": 106.68,
-     "gain_eur": 6.68,
-     "gain_pct": 6.7,
+     "value_eur": 104.62,
+     "gain_eur": 4.62,
+     "gain_pct": 4.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25827,11 +25926,11 @@
     "B": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 106.68,
+     "open_value_eur": 104.62,
      "cash_eur": 0.0,
-     "value_eur": 106.68,
-     "gain_eur": 6.68,
-     "gain_pct": 6.7,
+     "value_eur": 104.62,
+     "gain_eur": 4.62,
+     "gain_pct": 4.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25841,11 +25940,11 @@
     "C": {
      "status": "ouverte",
      "remaining_frac": 1.0,
-     "open_value_eur": 106.68,
+     "open_value_eur": 104.62,
      "cash_eur": 0.0,
-     "value_eur": 106.68,
-     "gain_eur": 6.68,
-     "gain_pct": 6.7,
+     "value_eur": 104.62,
+     "gain_eur": 4.62,
+     "gain_pct": 4.6,
      "realized_gain_eur": 0,
      "realized_after_fees_eur": 0.0,
      "fees_eur": 1.0,
@@ -25854,10 +25953,10 @@
     },
     "CW8": {
      "entry_eur": 673.99,
-     "now_eur": 707.54,
-     "value_eur": 104.98,
-     "gain_eur": 4.98,
-     "gain_pct": 5.0
+     "now_eur": 673.99,
+     "value_eur": 100.0,
+     "gain_eur": 0.0,
+     "gain_pct": 0.0
     }
    },
    {
@@ -25868,9 +25967,9 @@
     "first_time": null,
     "entry_price": 158.67,
     "entry_price_eur": 148.26,
-    "last_close_date": "2026-12-22",
-    "last_close_eur": 148.26,
-    "pct_vs_entry": 0.0,
+    "last_close_date": null,
+    "last_close_eur": null,
+    "pct_vs_entry": null,
     "radar_sell_today": {
      "known": true,
      "sell_all": false,
@@ -25941,11 +26040,11 @@
      "entry_eur": 707.54,
      "now_eur": 707.54,
      "value_eur": 100.0,
-     "gain_eur": -0.0,
-     "gain_pct": -0.0
+     "gain_eur": 0.0,
+     "gain_pct": 0.0
     }
    }
   ],
-  "summary": "Test des règles de vente (papier) : A « +20 % fixe » +39,52 € brut (+24,52 € net) ; B « Ta règle +8 % » +41,01 € brut (+15,72 € net) ; C « Objectif adapté » +39,52 € brut (+24,52 € net) ; CW8 +30,52 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+  "summary": "Test des règles de vente (papier) : A « +20 % fixe » +25,55 € brut (+10,55 € net) ; B « Ta règle +8 % » +30,59 € brut (+9,00 € net) ; C « Objectif adapté » +25,55 € brut (+10,55 € net) ; CW8 −0,09 € brut — sur 15 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
  }
 }
