@@ -1,7 +1,7 @@
 {
  "title": "Test des règles de vente (papier)",
  "paper_note": "Ce n'est pas de l'argent réel : simulation sur papier, aucun ordre.",
- "updated_at": "2026-12-24T08:25:09+01:00",
+ "updated_at": "2026-12-24T17:46:41+01:00",
  "as_of_close": "2026-12-23",
  "stake_eur_per_pick": 100.0,
  "rules": {
@@ -58,14 +58,14 @@
   },
   "CW8": {
    "invested_eur": 1600.0,
-   "value_eur": 1630.52,
-   "gain_eur": 30.52,
-   "gain_pct": 1.9,
+   "value_eur": 1652.14,
+   "gain_eur": 52.14,
+   "gain_pct": 3.3,
    "fees_eur": 16.0,
    "realized_after_fees_eur": 0.0,
    "tax_eur": 0.0,
-   "net_gain_eur": 14.52,
-   "net_gain_pct": 0.9,
+   "net_gain_eur": 36.14,
+   "net_gain_pct": 2.3,
    "n_sales": 0,
    "n_open": 16
   }
@@ -198,7 +198,7 @@
      "altman": 6.52747263993288,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -263,10 +263,10 @@
    },
    "CW8": {
     "entry_eur": 701.87,
-    "now_eur": 707.54,
-    "value_eur": 100.81,
-    "gain_eur": 0.81,
-    "gain_pct": 0.8
+    "now_eur": 717.21,
+    "value_eur": 102.19,
+    "gain_eur": 2.19,
+    "gain_pct": 2.2
    }
   },
   {
@@ -396,7 +396,7 @@
      "altman": 4.16,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -461,10 +461,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 717.21,
+    "value_eur": 102.89,
+    "gain_eur": 2.89,
+    "gain_pct": 2.9
    }
   },
   {
@@ -594,7 +594,7 @@
      "altman": 6.38,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -645,10 +645,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 717.21,
+    "value_eur": 102.89,
+    "gain_eur": 2.89,
+    "gain_pct": 2.9
    }
   },
   {
@@ -778,7 +778,7 @@
      "altman": 5.24861367976695,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -829,10 +829,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 717.21,
+    "value_eur": 102.89,
+    "gain_eur": 2.89,
+    "gain_pct": 2.9
    }
   },
   {
@@ -962,7 +962,7 @@
      "altman": 10.81,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 21,
@@ -1013,10 +1013,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 717.21,
+    "value_eur": 102.89,
+    "gain_eur": 2.89,
+    "gain_pct": 2.9
    }
   },
   {
@@ -1146,7 +1146,7 @@
      "altman": 4.16520298389415,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 20,
@@ -1197,10 +1197,10 @@
    },
    "CW8": {
     "entry_eur": 697.04,
-    "now_eur": 707.54,
-    "value_eur": 101.51,
-    "gain_eur": 1.51,
-    "gain_pct": 1.5
+    "now_eur": 717.21,
+    "value_eur": 102.89,
+    "gain_eur": 2.89,
+    "gain_pct": 2.9
    }
   },
   {
@@ -1330,7 +1330,7 @@
      "altman": 3.4331876124763,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 26,
@@ -1381,10 +1381,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 707.54,
-    "value_eur": 101.98,
-    "gain_eur": 1.98,
-    "gain_pct": 2.0
+    "now_eur": 717.21,
+    "value_eur": 103.37,
+    "gain_eur": 3.37,
+    "gain_pct": 3.4
    }
   },
   {
@@ -1514,7 +1514,7 @@
      "altman": 4.67,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 24,
@@ -1565,10 +1565,10 @@
    },
    "CW8": {
     "entry_eur": 693.81,
-    "now_eur": 707.54,
-    "value_eur": 101.98,
-    "gain_eur": 1.98,
-    "gain_pct": 2.0
+    "now_eur": 717.21,
+    "value_eur": 103.37,
+    "gain_eur": 3.37,
+    "gain_pct": 3.4
    }
   },
   {
@@ -1698,7 +1698,7 @@
      "altman": 4.94,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -1749,10 +1749,10 @@
    },
    "CW8": {
     "entry_eur": 692.67,
-    "now_eur": 707.54,
-    "value_eur": 102.15,
-    "gain_eur": 2.15,
-    "gain_pct": 2.1
+    "now_eur": 717.21,
+    "value_eur": 103.54,
+    "gain_eur": 3.54,
+    "gain_pct": 3.5
    }
   },
   {
@@ -1873,7 +1873,7 @@
      "altman": 4.23,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 22,
@@ -1924,10 +1924,10 @@
    },
    "CW8": {
     "entry_eur": 696.53,
-    "now_eur": 707.54,
-    "value_eur": 101.58,
-    "gain_eur": 1.58,
-    "gain_pct": 1.6
+    "now_eur": 717.21,
+    "value_eur": 102.97,
+    "gain_eur": 2.97,
+    "gain_pct": 3.0
    }
   },
   {
@@ -2003,7 +2003,7 @@
      "altman": 4.57,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 17,
@@ -2068,10 +2068,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 717.21,
+    "value_eur": 104.58,
+    "gain_eur": 4.58,
+    "gain_pct": 4.6
    }
   },
   {
@@ -2147,7 +2147,7 @@
      "altman": 3.21,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 19,
@@ -2198,10 +2198,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 717.21,
+    "value_eur": 104.58,
+    "gain_eur": 4.58,
+    "gain_pct": 4.6
    }
   },
   {
@@ -2273,10 +2273,10 @@
    },
    "CW8": {
     "entry_eur": 685.79,
-    "now_eur": 707.54,
-    "value_eur": 103.17,
-    "gain_eur": 3.17,
-    "gain_pct": 3.2
+    "now_eur": 717.21,
+    "value_eur": 104.58,
+    "gain_eur": 4.58,
+    "gain_pct": 4.6
    }
   },
   {
@@ -2334,7 +2334,7 @@
      "altman": 3.37,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 16,
@@ -2385,10 +2385,10 @@
    },
    "CW8": {
     "entry_eur": 673.99,
-    "now_eur": 707.54,
-    "value_eur": 104.98,
-    "gain_eur": 4.98,
-    "gain_pct": 5.0
+    "now_eur": 717.21,
+    "value_eur": 106.41,
+    "gain_eur": 6.41,
+    "gain_pct": 6.4
    }
   },
   {
@@ -2428,7 +2428,7 @@
      "altman": 3.97,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 14,
@@ -2479,10 +2479,10 @@
    },
    "CW8": {
     "entry_eur": 707.54,
-    "now_eur": 707.54,
-    "value_eur": 100.0,
-    "gain_eur": -0.0,
-    "gain_pct": -0.0
+    "now_eur": 717.21,
+    "value_eur": 101.37,
+    "gain_eur": 1.37,
+    "gain_pct": 1.4
    }
   },
   {
@@ -2513,7 +2513,7 @@
      "altman": 2.39,
      "quality": "green",
      "reasons": [],
-     "checked_at": "2026-12-24T08:25:09+01:00"
+     "checked_at": "2026-12-24T17:46:41+01:00"
     }
    },
    "adapted_target_pct": 16,
@@ -2564,12 +2564,12 @@
    },
    "CW8": {
     "entry_eur": 712.19,
-    "now_eur": 712.19,
-    "value_eur": 100.0,
-    "gain_eur": -0.0,
-    "gain_pct": -0.0
+    "now_eur": 717.21,
+    "value_eur": 100.7,
+    "gain_eur": 0.7,
+    "gain_pct": 0.7
    }
   }
  ],
- "summary": "Test des règles de vente (papier) : A « +20 % fixe » +44,27 € brut (+28,27 € net) ; B « Ta règle +8 % » +44,83 € brut (+18,55 € net) ; C « Objectif adapté » +44,27 € brut (+28,27 € net) ; CW8 +30,52 € brut — sur 16 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
+ "summary": "Test des règles de vente (papier) : A « +20 % fixe » +44,27 € brut (+28,27 € net) ; B « Ta règle +8 % » +44,83 € brut (+18,55 € net) ; C « Objectif adapté » +44,27 € brut (+28,27 € net) ; CW8 +52,14 € brut — sur 16 actions × 100 €. Verdict dans 3 mois (vers le 07/03/2027)."
 }
