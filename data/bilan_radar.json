@@ -228,7 +228,22 @@
    "score": 82,
    "rank": 4,
    "source": "radar"
+  },
+  {
+   "ticker": "APA",
+   "name": "APA Corporation",
+   "yahoo_symbol": "APA",
+   "currency": "USD",
+   "first_date": "2026-12-29",
+   "first_time": null,
+   "entry_price": 42.88,
+   "entry_price_eur": 40.28,
+   "cw8_entry_eur": 719.69,
+   "sector_family": "Énergie & transport pétrolier",
+   "score": 89,
+   "rank": 2,
+   "source": "radar"
   }
  ],
- "updated_at": "2026-12-29T08:22:43+01:00"
+ "updated_at": "2026-12-29T17:45:42+01:00"
 }
