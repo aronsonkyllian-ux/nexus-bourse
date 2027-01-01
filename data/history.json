@@ -389,5 +389,22 @@
    "IDT",
    "SBLK"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "etfs": {
+   "CW8.PA": "wait"
+  },
+  "crypto": {
+   "A": "orange",
+   "B": "red"
+  },
+  "stocks_green": [
+   "STNG",
+   "APA",
+   "DFIN",
+   "IDT",
+   "SBLK"
+  ]
  }
 ]
